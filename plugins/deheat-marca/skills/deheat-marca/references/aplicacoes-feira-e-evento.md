@@ -8,7 +8,7 @@ Banner, testeira, roll-up e material de mesa.
 
 Banner de evento e cartão de visita.
 
-> **Em decisão (proposta atual, pode mudar):** Estes exemplos mostram a regra aplicada e ainda não são template. Diga no fim da página o que funciona e o que não funciona no dia a dia.
+> **Em decisão (proposta atual, pode mudar):** Estes exemplos mostram a regra aplicada e ainda não são template.
 
 ## O que ainda entra nesta página
 

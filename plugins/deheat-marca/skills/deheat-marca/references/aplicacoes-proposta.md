@@ -8,7 +8,7 @@ Abertura, escopo, número e próximo passo.
 
 A proposta que vai ser apresentada é um deck 16:9 e segue [Montagem de slide](https://deheat-sistema.vercel.app/aplicacoes/montagem-de-slide/). A que vai ser lida ou impressa é A4 em pé: a capa leva a textura e as páginas internas ficam sem.
 
-> **Em decisão (proposta atual, pode mudar):** Estes exemplos mostram a regra aplicada e ainda não são template. Diga no fim da página o que funciona e o que não funciona no dia a dia.
+> **Em decisão (proposta atual, pode mudar):** Estes exemplos mostram a regra aplicada e ainda não são template.
 
 ## O que ainda entra nesta página
 

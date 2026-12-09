@@ -19,6 +19,6 @@ Aprovação por tipo de risco, não por tipo de peça. E o checklist antes de pu
 - [ ] Salto tipográfico respeitado
 - [ ] Bicolor só onde a frase tem virada
 - [ ] Textura certa para o contexto
-- [ ] Número antes do gráfico, dizendo se é medido ou estimado
+- [ ] Número antes do gráfico, com o selo de origem (medido, simulado ou estimado)
 - [ ] Foto não escurecida a ponto de perder o assunto
 - [ ] Nenhuma palavra proibida, e passa nos três testes do conselheiro

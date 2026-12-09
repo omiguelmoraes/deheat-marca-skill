@@ -54,10 +54,23 @@ No post 4:5 o número ocupa a largura. A textura muda de cor, de forma e de luga
 
 Os outros modelos de slide e post estão em [Variações de layout](https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/).
 
-## De onde vem o número
+## Selo de origem
 
-Resultado medido num projeto e potencial estimado num estudo são coisas diferentes, e o leitor precisa saber qual é qual. Por enquanto, isso vai escrito na frase de apoio do número: "medido em 30 dias de operação" ou "potencial identificado no estudo".
+Resultado medido num projeto e potencial estimado num estudo são coisas diferentes, e o leitor precisa saber qual é qual. O selo de origem diz isso ao lado do número. Ele usa o pixel da textura: quanto mais firme o dado, mais cheio o quadrado.
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: um selo visual, **Resultado verificado** ou **Potencial estudado**, ao lado do número. Enquanto ele não tiver desenho aprovado, não entra nas peças.
+| Selo | Quando usar |
+| --- | --- |
+| Medido, quadrado cheio | Saiu de medição no projeto, depois da entrega. É o número de case |
+| Simulado, quadrado em xadrez | Saiu de modelo ou simulação com os dados do cliente. É o número de estudo e de proposta |
+| Estimado, quadrado em contorno | Conta de referência, com premissa de mercado. Dimensiona a conversa, não promete |
+
+- Vale pra número de resultado: economia, redução de consumo ou de emissão, payback, ganho de eficiência.
+- Não vale pra preço, prazo, contagem (anos de empresa, projetos, clientes) nem dado de norma ou de catálogo.
+- Um selo por número, acima dele ou no fim da linha. Em tabela, vira uma coluna.
+- O selo é o quadrado e a palavra em DM Mono, sem caixa nem pill, na cor do texto e no tamanho do rótulo. Nunca no laranja.
+- Quando o slide inteiro tem a mesma origem, ela vai uma vez só, no rótulo de cima.
+- Com o selo, a nota de rodapé do tipo "indicadores conforme cenários estudados" deixa de ser necessária.
+
+> **Em decisão (proposta atual, pode mudar):** Falta confirmar com a DeHeat os três nomes. Se simulado e estimado forem a mesma coisa no dia a dia, o selo fica com dois estados.
 
 > **Atenção:** Qualquer número e qualquer nome de cliente passam pela [aprovação técnica](https://deheat-sistema.vercel.app/governanca/quem-aprova/).

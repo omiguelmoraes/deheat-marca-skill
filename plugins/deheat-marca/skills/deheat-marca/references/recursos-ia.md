@@ -72,10 +72,10 @@ A IA não desenha o fundo térmico. Baixe o arquivo no [gerador](https://deheat-
 
 | Assunto | Regra |
 | --- | --- |
-| Número e resultado | vem de vocês, dizendo se é medido ou estimado. A IA deixa o lugar marcado |
+| Número e resultado | vem de vocês, dizendo se é medido, simulado ou estimado. A IA deixa o lugar marcado |
 | Nome de cliente e depoimento | só com autorização, e passa pela aprovação técnica |
 | Logo | sempre o arquivo. A IA não redesenha nem reescreve o nome |
 | Imagem | nada gerado por IA. Foto real, textura ou ilustração da biblioteca |
 | Afirmação técnica nova | passa pela [aprovação técnica](https://deheat-sistema.vercel.app/governanca/quem-aprova/) |
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: a textura dentro da skill, pra não depender do gerador, modelos de slide prontos em PowerPoint e a biblioteca de ilustração. Diga no fim da página o que a IA errou, com o pedido que você fez.
+> **Em decisão (proposta atual, pode mudar):** Em definição: a textura dentro da skill, pra não depender do gerador, modelos de slide prontos em PowerPoint e a biblioteca de ilustração.

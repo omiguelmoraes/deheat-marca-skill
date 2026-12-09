@@ -123,4 +123,4 @@ Título de mais de uma linha tem as linhas com largura parecida, e nunca termina
 
 O fluxo de um sistema é montado com as peças de [Ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/), ligadas por tubulação nos bocais, na mesma grade. Ida em laranja, retorno na cor fria da própria ilustração. Onde não existe a peça, entra só o terminal da tubulação com rótulo em DM Mono.
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: as peças que faltam na biblioteca de ilustração pra montar um sistema inteiro. Diga no fim da página que regra atrapalhou na hora de montar.
+> **Em decisão (proposta atual, pode mudar):** Em definição: as peças que faltam na biblioteca de ilustração pra montar um sistema inteiro.

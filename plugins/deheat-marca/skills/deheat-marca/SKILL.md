@@ -17,7 +17,7 @@ Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app)
 
 ## O que não se decide aqui
 
-- Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Diga na frase de apoio se o número é medido ou estimado, e pergunte ao usuário quando não souber. Não desenhe selo nem marcador de origem: o selo visual ainda não existe.
+- Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Todo número de resultado (economia, redução, payback, eficiência) leva o selo de origem: um quadrado de 0,9 em e a palavra em DM Mono caixa alta, sem caixa, na cor do texto, acima do número ou no fim da linha. Medido = quadrado cheio; Simulado = quadrado em xadrez 2×2; Estimado = quadrado só em contorno. Pergunte ao usuário a origem quando não souber; não escolha por conta própria. Preço, prazo e contagem não levam selo.
 - Logo: use o arquivo. Nunca redesenhe o símbolo, nunca escreva "DeHeat" em fonte no lugar do logo, nunca mude cor ou proporção.
 - Imagem: a marca não usa imagem gerada por IA. Sem foto real enviada pelo usuário, a peça é tipográfica, com textura ou ilustração.
 - Regra marcada como "Em decisão" numa referência é a proposta atual. Aplique e avise que ela pode mudar.
@@ -28,6 +28,7 @@ Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app)
 | --- | --- |
 | `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
 | `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
+| `assets/deheat-motion.js` | movimento pra deck e página em HTML: marcação `data-m` (textura, sobe, aparece, conta, cresce, palavras). Instruções no topo do arquivo |
 | `assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro |
 | `assets/icones/` | ícones Phosphor Light em SVG, os mais usados pela marca |
 | `assets/termico.js` | o script que desenha o fundo térmico em HTML |
@@ -69,6 +70,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - Centralize o conteúdo na altura, entre o título e o rodapé. Nada colado em cima com vazio embaixo.
 - Evolução em estágios pode usar a mesma ilustração em estados diferentes, do apagado ao vivo.
 - Quando um exemplo do guia e a regra escrita divergirem, vale a regra escrita.
+- Movimento, só em deck HTML apresentado ao vivo e quando o usuário pedir ou o deck já tiver: inclua `assets/deheat-motion.js` e marque com `data-m`. Ordem: textura, título, apoio, detalhe. No máximo cinco elementos por slide; tabela e parágrafo longo ficam parados. Nunca escreva animação própria (giro, quique, zoom, letra a letra).
 
 ## Índice das referências
 
@@ -89,6 +91,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - `references/fundamentos-grid-e-composicao.md` · Grid e composição [A fazer]. Margem, grade e zonas de conteúdo, em proporção, para slide, post e vídeo.
 - `references/fundamentos-imagem.md` · Imagem [Em decisão]. O que qualifica uma foto para a marca, e quando a peça é tipográfica.
 - `references/fundamentos-texturas.md` · Fundo térmico [Em decisão]. A textura da marca. Um mapa de temperatura em pixel, do frio ao quente.
+- `references/fundamentos-movimento.md` · Movimento [Em decisão]. Como a marca se move no site e em vídeo. O calor sobe, o pixel fica nítido, uma coisa de cada vez.
 - `references/fundamentos-o-numero.md` · O número [Pronto]. O número vem antes do gráfico, e diz de onde veio.
 - `references/fundamentos-tabela-e-grafico.md` · Tabela e gráfico [Em decisão]. Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
 - `references/fundamentos-icones.md` · Ícones [Em decisão]. Família, traço e como o ícone entra junto de um dado.
@@ -129,7 +132,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - [ ] DM Sans e DM Mono, mono só em dado e rótulo
 - [ ] Logo do arquivo, na versão certa pro fundo, com a área livre
 - [ ] Em deck: textura em no máximo metade dos slides, número de página no canto inferior direito, sem cabeçalho repetido
-- [ ] Número antes do gráfico, dizendo se é medido ou estimado, e nenhum número inventado
+- [ ] Número antes do gráfico, com o selo de origem (medido, simulado ou estimado), e nenhum número inventado
 - [ ] Tabela sem caixa e gráfico com uma série em destaque
 - [ ] Nenhuma palavra proibida, e o texto passa nos três testes do conselheiro (`references/marca-personalidade-e-tom.md`)
 - [ ] O que ficou marcado pro usuário preencher está listado na resposta

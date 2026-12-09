@@ -56,4 +56,4 @@ Depois escolha o elemento de cada slide pela tabela "Do objetivo ao elemento" do
 Não use caixa com texto dentro quando existir um elemento pra aquele objetivo.
 ```
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: a mesma tabela pro editorial, dizendo quando vai carrossel, foto, fundo com texto ou enquete. Diga no fim da página que situação do dia a dia não está aqui.
+> **Em decisão (proposta atual, pode mudar):** Em definição: a mesma tabela pro editorial, dizendo quando vai carrossel, foto, fundo com texto ou enquete.

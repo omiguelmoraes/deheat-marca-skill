@@ -35,6 +35,6 @@ Comece por [Posicionamento](https://deheat-sistema.vercel.app/marca/posicionamen
 
 ## Quando a regra não cobre
 
-Use a página mais próxima, monte a peça e diga o que faltou no "Esta página foi útil?", no fim da página. É por ali que o guia cresce.
+Use a página mais próxima, monte a peça e comente o que faltou. É por ali que o guia cresce.
 
 > **Por quê:** Um guia para decidir menos. Cada regra aqui é uma discussão que não se repete.

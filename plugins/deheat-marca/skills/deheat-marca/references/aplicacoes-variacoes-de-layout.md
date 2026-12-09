@@ -38,4 +38,4 @@ A textura divide o espaço com foto, ícone e ilustração. O texto segue o mesm
 
 A régua é fina e fica junto do texto. A textura acompanha em painel ou faixa.
 
-> **Em decisão (proposta atual, pode mudar):** Estes modelos ainda não são template. Em definição: um elemento de cor pros layouts de imagem em fundo branco, sem textura. Diga no fim da página quais variações fazem sentido no dia a dia.
+> **Em decisão (proposta atual, pode mudar):** Estes modelos ainda não são template. Em definição: um elemento de cor pros layouts de imagem em fundo branco, sem textura.

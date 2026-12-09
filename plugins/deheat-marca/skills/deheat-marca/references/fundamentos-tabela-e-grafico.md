@@ -126,4 +126,4 @@ Nunca pizza, rosca, 3D, sombra, degradê ou dois eixos verticais. Fonte embaixo,
 Fundo escuro #0f1b24: série base #b4c7d3, contexto #3f6077, fios #26394a.
 ```
 
-> **Em decisão (proposta atual, pode mudar):** Os dados dos exemplos são fictícios. Diga no fim da página que tipo de tabela ou gráfico faz falta.
+> **Em decisão (proposta atual, pode mudar):** Os dados dos exemplos são fictícios.
