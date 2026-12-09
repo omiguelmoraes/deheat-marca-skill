@@ -99,6 +99,10 @@ Quando o exemplo desta central e a tabela de medidas divergirem, vale a tabela. 
 
 Slide não tem botão nem link sublinhado. Contato vai em texto.
 
+## Quebra de linha
+
+Título de mais de uma linha tem as linhas com largura parecida, e nunca termina com uma palavra sozinha. No HTML isso é `text-wrap: balance` no título e `text-wrap: pretty` no parágrafo. No PowerPoint e no Figma, a quebra é ajustada à mão. Pills que não cabem numa linha quebram em duas linhas de tamanho parecido, sem sobrar uma sozinha.
+
 ## Diagrama de sistema
 
 O fluxo de um sistema é montado com as peças de [Ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/), ligadas por tubulação nos bocais, na mesma grade. Ida em laranja, retorno na cor fria da própria ilustração. Onde não existe a peça, entra só o terminal da tubulação com rótulo em DM Mono.

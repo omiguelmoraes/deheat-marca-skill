@@ -61,6 +61,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - Número da página no canto inferior direito, `03 / 14`. Sem cabeçalho repetido, sem logo nos slides internos, rodapé só pra ressalva.
 - Símbolo de fundo só onde o logo não aparece.
 - Print não entra. Gráfico é refeito com os dados; sem os dados, fica a conclusão em texto e o número, e a figura é listada como pendência na resposta, nunca como caixa no slide.
+- Título com linhas de largura parecida, sem palavra sozinha na última linha: `text-wrap: balance` no título e `text-wrap: pretty` no texto, em HTML; quebra ajustada à mão em PowerPoint.
 - Slide não tem botão nem link sublinhado. Não copie barra de navegação nem botão do material de origem.
 - Quando um exemplo do guia e a tabela de medidas divergirem, vale a tabela.
 
