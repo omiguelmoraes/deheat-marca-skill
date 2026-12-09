@@ -28,6 +28,7 @@ Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app)
 | --- | --- |
 | `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
 | `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
+| `assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro |
 | `assets/icones/` | ícones Phosphor Light em SVG, os mais usados pela marca |
 | `assets/termico.js` | o script que desenha o fundo térmico em HTML |
 | `assets/fontes/` | DM Sans (variável) e DM Mono, licença aberta. Registre ao gerar imagem ou PDF. Em PPTX e DOCX, defina a fonte pelo nome "DM Sans" e "DM Mono" |
@@ -63,7 +64,11 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - Print não entra. Gráfico é refeito com os dados; sem os dados, fica a conclusão em texto e o número, e a figura é listada como pendência na resposta, nunca como caixa no slide.
 - Título com linhas de largura parecida, sem palavra sozinha na última linha: `text-wrap: balance` no título e `text-wrap: pretty` no texto, em HTML; quebra ajustada à mão em PowerPoint.
 - Slide não tem botão nem link sublinhado. Não copie barra de navegação nem botão do material de origem.
-- Quando um exemplo do guia e a tabela de medidas divergirem, vale a tabela.
+- Slide de case: foto da instalação ou logo do cliente no painel de imagem, pedidos ao usuário. Sem a imagem, textura no lugar, e a foto entra como pendência na resposta. Nunca busque logo de terceiro por conta própria.
+- No máximo três níveis de texto por bloco (rótulo, nome, descrição). Passou disso, divida em mais slides.
+- Centralize o conteúdo na altura, entre o título e o rodapé. Nada colado em cima com vazio embaixo.
+- Evolução em estágios pode usar a mesma ilustração em estados diferentes, do apagado ao vivo.
+- Quando um exemplo do guia e a regra escrita divergirem, vale a regra escrita.
 
 ## Índice das referências
 

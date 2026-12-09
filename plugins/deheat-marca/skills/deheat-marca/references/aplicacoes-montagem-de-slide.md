@@ -67,6 +67,22 @@ Palavra-chave e público vão em pill: contorno fino, fundo branco a 10% e um po
 
 Uma placa leva título, até duas listas curtas e uma nota. Passou disso, divide em dois slides.
 
+## Slide de case
+
+Quando o slide fala de um cliente, o painel de imagem leva a foto da instalação ou o logo da empresa, com autorização. A textura só entra enquanto a imagem não chega. O nome do cliente é o título, e os números ficam em lista, do mesmo tamanho.
+
+## Quanto cabe num slide
+
+Cada bloco tem no máximo três níveis de texto: rótulo, nome e descrição. Duas frentes com rótulo, nome, subtítulo, descrição e lista no mesmo slide é informação demais: vira um slide de abertura com a comparação curta e um slide por frente.
+
+## Alinhamento vertical
+
+O conteúdo ocupa o meio da área entre o título e o rodapé. Slide com pouco conteúdo não fica com tudo colado em cima e um vazio embaixo: o bloco é centralizado na altura.
+
+## Estágios com ilustração
+
+Evolução em estágios pode usar a mesma peça de [Ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/) em estados diferentes, do mais apagado ao mais vivo, uma por estágio, com seta no acento entre elas.
+
 ## Sequência numerada
 
 Em etapas lado a lado, número e texto ficam centralizados em cada coluna, e a linha vai do primeiro ao último número. Assim não sobra linha vazia depois do último.
@@ -85,7 +101,7 @@ Print de software, de planilha ou de outro material não entra no slide. O gráf
 
 ## Medidas
 
-Quando o exemplo desta central e a tabela de medidas divergirem, vale a tabela. Os exemplos são reduzidos pra caber na página.
+Quando um exemplo desta central e a regra escrita divergirem, vale a regra escrita. Os exemplos são reduzidos pra caber na página, e alguns ainda são de estudo.
 
 | Medida, num slide de 1920 | Valor |
 | --- | --- |
