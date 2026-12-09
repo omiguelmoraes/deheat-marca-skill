@@ -98,7 +98,7 @@ No máximo três séries com cor. A quarta em diante vira contexto, ou o gráfic
 | Eixo | DM Mono pequeno, na cor de apoio. A unidade vai no subtítulo |
 | Rótulo | o nome vai junto da série, sem caixa de legenda. Valor escrito só no destaque e no último ponto |
 | Texto | sempre na cor de texto. Quem leva a cor é a barra ou a linha |
-| Fonte | embaixo, com o [selo de origem](https://deheat-sistema.vercel.app/fundamentos/o-numero/) |
+| Fonte | embaixo, dizendo se o dado é [medido ou estimado](https://deheat-sistema.vercel.app/fundamentos/o-numero/) |
 
 ### Cada régua no seu assunto
 
@@ -122,7 +122,7 @@ Gráfico DeHeat: título é a conclusão em frase. Uma série em destaque #ef7c3
 Série única sem destaque: #2c4e64. Simulado ou previsto: #40c3b2. No máximo três séries com cor.
 Barras finas com ponta de raio 4, linha de 2 px, grade só horizontal #e2e5e6, sem moldura.
 Eixos em DM Mono na cor #5f6c73, textos em DM Sans na cor #0f1b24. Sem legenda em caixa: nome ao lado da série.
-Nunca pizza, rosca, 3D, sombra, degradê ou dois eixos verticais. Fonte e selo de origem embaixo.
+Nunca pizza, rosca, 3D, sombra, degradê ou dois eixos verticais. Fonte embaixo, dizendo se o dado é medido ou estimado.
 Fundo escuro #0f1b24: série base #b4c7d3, contexto #3f6077, fios #26394a.
 ```
 

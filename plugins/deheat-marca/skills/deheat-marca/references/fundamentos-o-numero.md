@@ -2,7 +2,7 @@
 
 Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/o-numero/
 
-O número vem antes do gráfico, sempre com o selo de origem.
+O número vem antes do gráfico, e diz de onde veio.
 
 1. **O número primeiro, grande.** É o único formato que sobrevive a um print no WhatsApp.
 2. **Uma linha dizendo o que ele é.** Sem ela, o número é ruído.
@@ -54,10 +54,10 @@ No post 4:5 o número ocupa a largura. A textura muda de cor, de forma e de luga
 
 Os outros modelos de slide e post estão em [Variações de layout](https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/).
 
-## Selo de origem
+## De onde vem o número
 
-Todo número leva o selo **Resultado verificado** ou **Potencial estudado**, e os dois nunca têm o mesmo peso visual.
+Resultado medido num projeto e potencial estimado num estudo são coisas diferentes, e o leitor precisa saber qual é qual. Por enquanto, isso vai escrito na frase de apoio do número: "medido em 30 dias de operação" ou "potencial identificado no estudo".
 
-> **Por quê:** A marca promete "verificamos se economizou". Sem o selo, a prova trabalha contra a promessa.
+> **Em decisão (proposta atual, pode mudar):** Em definição: um selo visual, **Resultado verificado** ou **Potencial estudado**, ao lado do número. Enquanto ele não tiver desenho aprovado, não entra nas peças.
 
 > **Atenção:** Qualquer número e qualquer nome de cliente passam pela [aprovação técnica](https://deheat-sistema.vercel.app/governanca/quem-aprova/).

@@ -17,7 +17,7 @@ Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app)
 
 ## O que não se decide aqui
 
-- Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Todo número leva o selo "Resultado verificado" ou "Potencial estudado", e o usuário diz qual.
+- Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Diga na frase de apoio se o número é medido ou estimado, e pergunte ao usuário quando não souber. Não desenhe selo nem marcador de origem: o selo visual ainda não existe.
 - Logo: use o arquivo. Nunca redesenhe o símbolo, nunca escreva "DeHeat" em fonte no lugar do logo, nunca mude cor ou proporção.
 - Imagem: a marca não usa imagem gerada por IA. Sem foto real enviada pelo usuário, a peça é tipográfica, com textura ou ilustração.
 - Regra marcada como "Em decisão" numa referência é a proposta atual. Aplique e avise que ela pode mudar.
@@ -28,9 +28,14 @@ Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app)
 | --- | --- |
 | `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
 | `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
+| `assets/icones/` | ícones Phosphor Light em SVG, os mais usados pela marca |
+| `assets/termico.js` | o script que desenha o fundo térmico em HTML |
 | `assets/fontes/` | DM Sans (variável) e DM Mono, licença aberta. Registre ao gerar imagem ou PDF. Em PPTX e DOCX, defina a fonte pelo nome "DM Sans" e "DM Mono" |
 
-O fundo térmico, que é em pixel, sai do gerador do guia: https://deheat-sistema.vercel.app/recursos/gerador/. Se a peça pede textura e o usuário não mandou o arquivo, monte com fundo azul 900 liso no lugar, deixe o espaço previsto e peça que ele baixe a textura no gerador, dizendo formato, rampa e forma. Não tente desenhar a textura.
+O fundo térmico é em pixel e nunca é desenhado à mão nem imitado com gradiente.
+
+- Peça em HTML: use `assets/termico.js`. Um `<canvas data-t data-campo="encosta" data-ramp="temp" data-g="14">` dentro de um bloco com tamanho definido já desenha a textura. Formas em `data-campo`: `encosta`, `grad`, `vale`, `pico`, `tex`, `lateral`, `faixa`, `mancha`. Rampas em `data-ramp`: `temp`, `frio`, `quente`. `data-flip="x"` espelha.
+- Peça em PowerPoint, Word ou imagem: gere a textura em PNG a partir do mesmo script (renderize o canvas num navegador sem interface) ou peça ao usuário o arquivo do gerador, https://deheat-sistema.vercel.app/recursos/gerador/. Sem nenhum dos dois, use fundo azul 900 liso e avise onde a textura entra.
 
 ## Valores de bolso
 
@@ -39,8 +44,25 @@ O fundo térmico, que é em pixel, sai do gerador do guia: https://deheat-sistem
 - Destaque de dado: laranja `#ef7c3d`. Temperatura, do frio ao quente: `#152d50 #5a3a6a #9c3150 #ef7c3d #f0c060`, só quando o assunto é temperatura.
 - Maturidade, D a A+, em blocos: `#dfe7ec #b4c7d3 #7f9fb3 #2c4e64 #0f1b24`.
 - DM Sans em título e texto. DM Mono só em número, unidade e no rótulo curto em caixa alta acima do título.
-- Reais sem espaço: `R$678 mil`. Raio de 4 px. Ícones Phosphor, peso Light.
+- Reais sem espaço: `R$678 mil`. Ícones Phosphor, peso Light, em `assets/icones/`; se faltar um, baixe o mesmo peso do Phosphor.
+- Num slide de 1920: raio 16 em cartão, placa e quadrado de ícone, 24 em painel de textura e foto, 4 em chip e barra. Título de capa 80 a 110 px, título de conteúdo 64 a 72 px.
 - Slide 1920 × 1080: margem 120, 12 colunas, calha 24. Post 1080 × 1350: margem 72, 6 colunas.
+- Peso: título DM Sans 500, texto 400, rótulo e número em DM Mono 500. Segunda metade do título bicolor em `#2c4e64` no fundo claro; em fundo escuro o título fica todo branco.
+
+## Deck, em resumo
+
+Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qualquer apresentação.
+
+- Mantenha o formato do material de origem. Apresentação é 16:9, mesmo sendo proposta.
+- Textura em no máximo metade dos slides: capa, fechamento, número, frase, placas. Lista longa, etapas, tabela e matriz ficam lisas.
+- Capa com texto à esquerda e textura à direita. Palavra-chave em pill, não em eyebrow.
+- Título centralizado em composição simétrica, à esquerda nas outras.
+- Um acento laranja por slide liso, num só tipo de elemento.
+- Número da página no canto inferior direito, `03 / 14`. Sem cabeçalho repetido, sem logo nos slides internos, rodapé só pra ressalva.
+- Símbolo de fundo só onde o logo não aparece.
+- Print não entra. Gráfico é refeito com os dados; sem os dados, fica a conclusão em texto e o número, e a figura é listada como pendência na resposta, nunca como caixa no slide.
+- Slide não tem botão nem link sublinhado. Não copie barra de navegação nem botão do material de origem.
+- Quando um exemplo do guia e a tabela de medidas divergirem, vale a tabela.
 
 ## Índice das referências
 
@@ -61,7 +83,7 @@ O fundo térmico, que é em pixel, sai do gerador do guia: https://deheat-sistem
 - `references/fundamentos-grid-e-composicao.md` · Grid e composição [A fazer]. Margem, grade e zonas de conteúdo, em proporção, para slide, post e vídeo.
 - `references/fundamentos-imagem.md` · Imagem [Em decisão]. O que qualifica uma foto para a marca, e quando a peça é tipográfica.
 - `references/fundamentos-texturas.md` · Fundo térmico [Em decisão]. A textura da marca. Um mapa de temperatura em pixel, do frio ao quente.
-- `references/fundamentos-o-numero.md` · O número [Pronto]. O número vem antes do gráfico, sempre com o selo de origem.
+- `references/fundamentos-o-numero.md` · O número [Pronto]. O número vem antes do gráfico, e diz de onde veio.
 - `references/fundamentos-tabela-e-grafico.md` · Tabela e gráfico [Em decisão]. Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
 - `references/fundamentos-icones.md` · Ícones [Em decisão]. Família, traço e como o ícone entra junto de um dado.
 - `references/fundamentos-ilustracao.md` · Ilustração e diagrama [Em decisão]. Biblioteca própria de equipamentos térmicos, em traço isométrico.
@@ -74,6 +96,7 @@ O fundo térmico, que é em pixel, sai do gerador do guia: https://deheat-sistem
 
 - `references/aplicacoes-que-formato-usar.md` · Que formato usar [Em decisão]. Do que você quer comunicar até o elemento e o layout. O primeiro passo de qualquer peça.
 - `references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com quatro variações cada.
+- `references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Em decisão]. As regras que valem pra todo slide de um deck, do alinhamento ao número da página.
 - `references/aplicacoes-deck-comercial.md` · Deck comercial [Em decisão]. A apresentação de reunião e a de e-mail.
 - `references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
 - `references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.
@@ -99,7 +122,8 @@ O fundo térmico, que é em pixel, sai do gerador do guia: https://deheat-sistem
 - [ ] Só cores dos tokens, com o azul presente
 - [ ] DM Sans e DM Mono, mono só em dado e rótulo
 - [ ] Logo do arquivo, na versão certa pro fundo, com a área livre
-- [ ] Número antes do gráfico, com selo de origem, e nenhum número inventado
+- [ ] Em deck: textura em no máximo metade dos slides, número de página no canto inferior direito, sem cabeçalho repetido
+- [ ] Número antes do gráfico, dizendo se é medido ou estimado, e nenhum número inventado
 - [ ] Tabela sem caixa e gráfico com uma série em destaque
 - [ ] Nenhuma palavra proibida, e o texto passa nos três testes do conselheiro (`references/marca-personalidade-e-tom.md`)
 - [ ] O que ficou marcado pro usuário preencher está listado na resposta

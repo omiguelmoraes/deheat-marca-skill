@@ -72,7 +72,7 @@ A IA não desenha o fundo térmico. Baixe o arquivo no [gerador](https://deheat-
 
 | Assunto | Regra |
 | --- | --- |
-| Número e resultado | vem de vocês, com o selo de origem. A IA deixa o lugar marcado |
+| Número e resultado | vem de vocês, dizendo se é medido ou estimado. A IA deixa o lugar marcado |
 | Nome de cliente e depoimento | só com autorização, e passa pela aprovação técnica |
 | Logo | sempre o arquivo. A IA não redesenha nem reescreve o nome |
 | Imagem | nada gerado por IA. Foto real, textura ou ilustração da biblioteca |
