@@ -20,6 +20,7 @@ Logo, símbolo, fontes e templates.
 
 ## Pra IA
 
+- [Skill da marca pra Claude (GitHub)](https://github.com/omiguelmoraes/deheat-marca-skill)
 - [Skill da marca pra Claude (ZIP)](https://deheat-sistema.vercel.app/skill/deheat-marca.zip)
 - [Guia em texto puro](https://deheat-sistema.vercel.app/llms.txt)
 - [Tokens (JSON)](https://deheat-sistema.vercel.app/tokens.json)

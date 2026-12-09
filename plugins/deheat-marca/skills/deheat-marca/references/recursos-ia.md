@@ -8,7 +8,7 @@ A IA só acerta a marca quando recebe a regra antes do pedido. Este guia inteiro
 
 | Você usa | Caminho | Esforço |
 | --- | --- | --- |
-| Claude | instalar a skill, uma vez | 2 minutos |
+| Claude | instalar a skill pelo GitHub, uma vez | 2 minutos |
 | ChatGPT | criar um projeto com o guia, uma vez | 5 minutos |
 | Qualquer IA, ou uma conversa avulsa | colar o link do guia | a cada conversa |
 
@@ -16,12 +16,16 @@ A IA só acerta a marca quando recebe a regra antes do pedido. Este guia inteiro
 
 A skill é um pacote com as regras, as cores, as fontes e o logo. Depois de instalada, o Claude usa sozinho sempre que o pedido for material da DeHeat, sem ninguém colar nada.
 
-1. Baixe [deheat-marca.zip](https://deheat-sistema.vercel.app/skill/deheat-marca.zip).
-2. No Claude, abra **Personalizar**, depois **Skills**, e escolha **Adicionar** e **Enviar skill**.
-3. Envie o arquivo e ligue a skill.
+A skill mora num repositório no GitHub: [github.com/omiguelmoraes/deheat-marca-skill](https://github.com/omiguelmoraes/deheat-marca-skill). Não precisa de conta no GitHub.
+
+1. No Claude, abra **Personalizar**, depois **Plugins**.
+2. Escolha **Adicionar** e **Adicionar marketplace**, e cole o endereço do repositório.
+3. Instale o plugin **deheat-marca** e deixe a sincronização automática ligada.
 4. Em **Configurações**, **Recursos**, deixe ligada a execução de código e criação de arquivos. É o que permite gerar PowerPoint, PDF e imagem.
 
-Quando o guia mudar, baixe o arquivo de novo e substitua. Ele é montado a partir destas páginas, então sai sempre igual ao guia.
+Quando o guia mudar, o repositório é atualizado e o Claude puxa a versão nova sozinho. A skill é montada a partir destas páginas, então sai sempre igual ao guia.
+
+Se preferir instalar por arquivo, baixe [deheat-marca.zip](https://deheat-sistema.vercel.app/skill/deheat-marca.zip) e envie em **Personalizar**, **Skills**, **Adicionar**, **Enviar skill**. Nesse caminho, a cada mudança do guia é preciso baixar e enviar de novo.
 
 > **Por quê:** É uma skill só, e não uma por tipo de peça. Cor, tipografia, logo e tom valem pra toda peça, e várias skills teriam que repetir essa base e sair do passo entre si. Dentro dela, cada assunto é um arquivo separado, e o Claude abre só o que a peça pede.
 
