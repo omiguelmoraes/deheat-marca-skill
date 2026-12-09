@@ -1,0 +1,11 @@
+{
+  "name": "deheat",
+  "owner": { "name": "DeHeat" },
+  "plugins": [
+    {
+      "name": "deheat-marca",
+      "source": "./plugins/deheat-marca",
+      "description": "Guia de marca da DeHeat pra gerar apresentação, proposta, post, tabela e gráfico dentro da identidade."
+    }
+  ]
+}

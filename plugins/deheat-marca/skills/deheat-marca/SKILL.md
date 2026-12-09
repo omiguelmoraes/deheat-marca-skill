@@ -1,0 +1,105 @@
+---
+name: deheat-marca
+description: Aplica a identidade visual e o tom da DeHeat em apresentações, propostas, relatórios, posts, tabelas e gráficos. Use sempre que o pedido citar DeHeat, GAT, Vita, ativos térmicos da DeHeat ou pedir material "na marca", "no guia" ou "no padrão" da empresa, mesmo sem dizer a palavra marca.
+---
+
+# DeHeat · marca
+
+Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app), gerado em 09/12/2026. O guia online é a fonte. Se o usuário disser que uma regra mudou, vale o que ele disser e o guia online.
+
+## Como trabalhar
+
+1. **Objetivo antes de formato.** Liste cada slide, página ou post com uma linha dizendo o que ele precisa comunicar. Em peça com mais de três partes, mostre essa lista e espere o ok antes de montar.
+2. **Escolha o elemento** de cada parte por `references/aplicacoes-que-formato-usar.md`. Caixa com texto dentro é o último recurso, não o padrão.
+3. **Leia só as referências que a peça pede** (índice abaixo). Cor e tipografia valem pra toda peça: leia `references/fundamentos-cor.md` e `references/fundamentos-tipografia.md` na primeira peça da conversa.
+4. **Monte com os arquivos de `assets/`.** Cores de `assets/tokens.json`, fontes de `assets/fontes/`, logo de `assets/logo/`.
+5. **Confira** pelo checklist no fim deste arquivo e diga ao usuário o que ficou marcado pra ele preencher.
+
+## O que não se decide aqui
+
+- Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Todo número leva o selo "Resultado verificado" ou "Potencial estudado", e o usuário diz qual.
+- Logo: use o arquivo. Nunca redesenhe o símbolo, nunca escreva "DeHeat" em fonte no lugar do logo, nunca mude cor ou proporção.
+- Imagem: a marca não usa imagem gerada por IA. Sem foto real enviada pelo usuário, a peça é tipográfica, com textura ou ilustração.
+- Regra marcada como "Em decisão" numa referência é a proposta atual. Aplique e avise que ela pode mudar.
+
+## Arquivos
+
+| Pasta | O que tem |
+| --- | --- |
+| `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
+| `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
+| `assets/fontes/` | DM Sans (variável) e DM Mono, licença aberta. Registre ao gerar imagem ou PDF. Em PPTX e DOCX, defina a fonte pelo nome "DM Sans" e "DM Mono" |
+
+O fundo térmico, que é em pixel, sai do gerador do guia: https://deheat-sistema.vercel.app/recursos/gerador/. Se a peça pede textura e o usuário não mandou o arquivo, monte com fundo azul 900 liso no lugar, deixe o espaço previsto e peça que ele baixe a textura no gerador, dizendo formato, rampa e forma. Não tente desenhar a textura.
+
+## Valores de bolso
+
+- Fundo claro: branco `#ffffff` ou azul 50 `#eef3f6`. Fundo escuro: azul 900 `#0f1b24`. Areia não é fundo de peça.
+- Azul da marca `#2c4e64`. Texto em fundo claro `#0f1b24`, texto de apoio `#5f6c73`, fio `#e2e5e6`.
+- Destaque de dado: laranja `#ef7c3d`. Temperatura, do frio ao quente: `#152d50 #5a3a6a #9c3150 #ef7c3d #f0c060`, só quando o assunto é temperatura.
+- Maturidade, D a A+, em blocos: `#dfe7ec #b4c7d3 #7f9fb3 #2c4e64 #0f1b24`.
+- DM Sans em título e texto. DM Mono só em número, unidade e no rótulo curto em caixa alta acima do título.
+- Reais sem espaço: `R$678 mil`. Raio de 4 px. Ícones Phosphor, peso Light.
+- Slide 1920 × 1080: margem 120, 12 colunas, calha 24. Post 1080 × 1350: margem 72, 6 colunas.
+
+## Índice das referências
+
+**Marca**
+
+- `references/marca-como-usar.md` · Como usar este guia [Em decisão]. Para quem monta uma peça, para quem escreve, para quem aprova e para a IA. E o que fazer quando a regra não cobre o caso.
+- `references/marca-posicionamento.md` · Posicionamento [Em decisão]. Categoria, papel, promessa e assinatura. O que a DeHeat é e o que ela não faz.
+- `references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
+- `references/marca-palavras-proibidas.md` · Palavras proibidas [Em decisão]. O que a marca nunca escreve, e por quê.
+- `references/marca-submarcas.md` · Submarcas e parceria [Em decisão]. Como assinar produto, método e comunidade, e como o logo fica ao lado de outra marca.
+
+**Fundamentos**
+
+- `references/fundamentos-logo.md` · Logo [Em decisão]. Anatomia, versões por fundo, área de não-interferência, redução e usos proibidos.
+- `references/fundamentos-simbolo.md` · Símbolo [Pronto]. Quando o símbolo aparece sozinho e como ele vira imagem.
+- `references/fundamentos-cor.md` · Cor [Em decisão]. Paleta institucional, fundos, escala tonal e as cores de temperatura.
+- `references/fundamentos-tipografia.md` · Tipografia [Em decisão]. DM Sans em tudo, DM Mono no dado e no rótulo.
+- `references/fundamentos-grid-e-composicao.md` · Grid e composição [A fazer]. Margem, grade e zonas de conteúdo, em proporção, para slide, post e vídeo.
+- `references/fundamentos-imagem.md` · Imagem [Em decisão]. O que qualifica uma foto para a marca, e quando a peça é tipográfica.
+- `references/fundamentos-texturas.md` · Fundo térmico [Em decisão]. A textura da marca. Um mapa de temperatura em pixel, do frio ao quente.
+- `references/fundamentos-o-numero.md` · O número [Pronto]. O número vem antes do gráfico, sempre com o selo de origem.
+- `references/fundamentos-tabela-e-grafico.md` · Tabela e gráfico [Em decisão]. Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
+- `references/fundamentos-icones.md` · Ícones [Em decisão]. Família, traço e como o ícone entra junto de um dado.
+- `references/fundamentos-ilustracao.md` · Ilustração e diagrama [Em decisão]. Biblioteca própria de equipamentos térmicos, em traço isométrico.
+
+**Registros**
+
+- `references/registros-registros.md` · Os três registros [Em decisão]. Cada peça usa um só. O registro decide cor, peso, densidade e respiro.
+
+**Aplicações**
+
+- `references/aplicacoes-que-formato-usar.md` · Que formato usar [Em decisão]. Do que você quer comunicar até o elemento e o layout. O primeiro passo de qualquer peça.
+- `references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com quatro variações cada.
+- `references/aplicacoes-deck-comercial.md` · Deck comercial [Em decisão]. A apresentação de reunião e a de e-mail.
+- `references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
+- `references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.
+- `references/aplicacoes-post-instagram.md` · Post e carrossel [A fazer]. 1080×1350, capa, miolo e fechamento.
+- `references/aplicacoes-linkedin.md` · LinkedIn [Em decisão]. Post, capa dos sócios e artigo.
+- `references/aplicacoes-video-e-curso.md` · Vídeo e curso [A fazer]. Abertura, crédito de fala, cartela de dado e encerramento.
+- `references/aplicacoes-site.md` · Site [Em decisão]. Como o site herda o sistema. A ordem da história e o registro de Clareza.
+
+**Recursos**
+
+- `references/recursos-downloads.md` · Downloads [A fazer]. Logo, símbolo, fontes e templates.
+- `references/recursos-gerador.md` · Gerador de textura e imagem [Em decisão]. Escolha o formato, a cor e o modelo, escreva o texto e baixe o arquivo pronto.
+- `references/recursos-tokens.md` · Tokens [A fazer]. Cor e tipografia em JSON, para dev, ferramenta e IA.
+- `references/recursos-ia.md` · Guia para IA [Em decisão]. Três jeitos de pôr a marca dentro do Claude e do ChatGPT, e o que a IA nunca decide sozinha.
+
+**Governança**
+
+- `references/governanca-quem-aprova.md` · Quem aprova o quê [Pronto]. Aprovação por tipo de risco, não por tipo de peça. E o checklist antes de publicar.
+
+## Checklist antes de entregar
+
+- [ ] Cada parte tem um objetivo e o elemento certo pra ele
+- [ ] Só cores dos tokens, com o azul presente
+- [ ] DM Sans e DM Mono, mono só em dado e rótulo
+- [ ] Logo do arquivo, na versão certa pro fundo, com a área livre
+- [ ] Número antes do gráfico, com selo de origem, e nenhum número inventado
+- [ ] Tabela sem caixa e gráfico com uma série em destaque
+- [ ] Nenhuma palavra proibida, e o texto passa nos três testes do conselheiro (`references/marca-personalidade-e-tom.md`)
+- [ ] O que ficou marcado pro usuário preencher está listado na resposta
