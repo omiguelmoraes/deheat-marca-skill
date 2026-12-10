@@ -56,13 +56,14 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 
 - O formato é o de uso, não o de origem. Vai ser apresentado: 16:9, mesmo sendo proposta. Vai ser lido ou impresso (proposta enviada, leave behind, relatório, contrato): A4 em pé, como em `references/aplicacoes-proposta.md`.
 - Textura em no máximo metade dos slides: capa, fechamento, número, frase, placas. Lista longa, etapas, tabela e matriz ficam lisas.
-- Capa com texto à esquerda e textura à direita. Palavra-chave em pill, não em eyebrow.
+- Capa com texto à esquerda e textura à direita. Na capa e no fechamento a textura sangra até as bordas do slide (topo, base e lado de fora), sem moldura, raio nem margem; painel com raio só em slide interno.
+- Palavra-chave em pill, não em eyebrow. Cada pill tem a largura do próprio texto (`width: fit-content`, em linha com `flex-wrap`), nunca numa grade de colunas iguais.
 - Título centralizado em composição simétrica, à esquerda nas outras.
 - Um acento laranja por slide liso, num só tipo de elemento.
 - Número da página no canto inferior direito, `03 / 14`. Sem cabeçalho repetido, sem logo nos slides internos, rodapé só pra ressalva.
 - Símbolo de fundo só onde o logo não aparece.
 - Print não entra. Gráfico é refeito com os dados; sem os dados, fica a conclusão em texto e o número, e a figura é listada como pendência na resposta, nunca como caixa no slide.
-- Título com linhas de largura parecida, sem palavra sozinha na última linha: `text-wrap: balance` no título e `text-wrap: pretty` no texto, em HTML; quebra ajustada à mão em PowerPoint.
+- Título com linhas de largura parecida, sem palavra sozinha na última linha: `text-wrap: balance` em todo título e `text-wrap: pretty` no texto, em HTML, sem `<br>` forçando a quebra; quebra ajustada à mão em PowerPoint.
 - Slide não tem botão nem link sublinhado. Não copie barra de navegação nem botão do material de origem.
 - Slide de case: foto da instalação ou logo do cliente no painel de imagem, pedidos ao usuário. Sem a imagem, textura no lugar, e a foto entra como pendência na resposta. Nunca busque logo de terceiro por conta própria.
 - No máximo três níveis de texto por bloco (rótulo, nome, descrição). Passou disso, divida em mais slides.

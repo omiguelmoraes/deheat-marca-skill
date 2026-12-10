@@ -52,9 +52,13 @@ Sobre textura clara, o número da página vai numa aba escura encostada na borda
 
 Texto à esquerda e textura à direita, com o logo no alto à esquerda. Eyebrow, título, uma frase e, se houver, as palavras-chave em pill.
 
+Na capa e no fechamento, a textura sangra até as bordas do slide: encosta no topo, na base e no lado de fora, sem moldura, sem raio e sem margem. Painel de textura com raio fica pros slides internos.
+
 ## Pill
 
 Palavra-chave e público vão em pill: contorno fino, fundo branco a 10% e um ponto antes da palavra. É o que diferencia a palavra-chave do eyebrow, que continua em DM Mono caixa alta, sem contorno.
+
+Cada pill tem a largura do próprio texto. Elas seguem em linha e quebram quando não cabem, nunca numa grade de colunas iguais que estica a pill menor.
 
 ## Cartões e placas
 
@@ -117,7 +121,7 @@ Slide não tem botão nem link sublinhado. Contato vai em texto.
 
 ## Quebra de linha
 
-Título de mais de uma linha tem as linhas com largura parecida, e nunca termina com uma palavra sozinha. No HTML isso é `text-wrap: balance` no título e `text-wrap: pretty` no parágrafo. No PowerPoint e no Figma, a quebra é ajustada à mão. Pills que não cabem numa linha quebram em duas linhas de tamanho parecido, sem sobrar uma sozinha.
+Título de mais de uma linha tem as linhas com largura parecida, e nunca termina com uma palavra sozinha. No HTML isso é `text-wrap: balance` em todo título e `text-wrap: pretty` no parágrafo, sem `<br>` forçando a quebra. No PowerPoint e no Figma, a quebra é ajustada à mão. Pills que não cabem numa linha quebram em duas linhas de tamanho parecido, sem sobrar uma sozinha.
 
 ## Diagrama de sistema
 
