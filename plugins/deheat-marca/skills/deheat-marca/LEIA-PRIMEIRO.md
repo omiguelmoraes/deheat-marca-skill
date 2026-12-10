@@ -17,7 +17,8 @@ Você recebeu o kit em zip. Os caminhos abaixo são relativos à pasta do kit.
 - Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Todo número de resultado (economia, redução, payback, eficiência) leva o selo de origem: um quadrado de 0,9 em e a palavra em DM Mono caixa alta, sem caixa, na cor do texto, acima do número ou no fim da linha. Medido = quadrado cheio; Simulado = quadrado em xadrez 2×2; Estimado = quadrado só em contorno. Pergunte ao usuário a origem quando não souber; não escolha por conta própria. Preço, prazo e contagem não levam selo.
 - Logo: use o arquivo. Nunca redesenhe o símbolo, nunca escreva "DeHeat" em fonte no lugar do logo, nunca mude cor ou proporção.
 - Imagem: a marca não usa imagem gerada por IA. Sem foto real enviada pelo usuário, a peça é tipográfica, com textura ou ilustração.
-- Regra marcada como "Em decisão" numa referência é a proposta atual. Aplique e avise que ela pode mudar.
+- Regra marcada como "Em decisão" numa referência é a proposta atual. Aplique normalmente, sem avisar a cada peça. Só comente se o usuário perguntar.
+- Referência marcada como "A fazer" ainda não tem regra própria: use as regras gerais deste arquivo e as da peça mais parecida.
 
 ## Arquivos
 
@@ -26,15 +27,15 @@ Você recebeu o kit em zip. Os caminhos abaixo são relativos à pasta do kit.
 | `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
 | `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
 | `assets/deheat-motion.js` | movimento pra deck e página em HTML: marcação `data-m` (textura, sobe, aparece, conta, cresce, palavras). Instruções no topo do arquivo |
-| `assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro |
+| `assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro. Disponíveis: `bomba-de-calor--aquecendo-limpo.svg`, `bomba-de-calor--inativa-limpo.svg`, `bomba-de-calor--padrao-limpo.svg`, `bomba-de-calor--resfriando-limpo.svg`, `trocador-de-placas--em-operacao.svg` |
 | `assets/icones/` | ícones Phosphor Light em SVG, os mais usados pela marca |
 | `assets/termico.js` | o script que desenha o fundo térmico em HTML |
 | `assets/texturas/` | o fundo térmico pronto em PNG, por formato e cor: `temp` (padrão), `frio`, `quente`; 16:9, 4:5, 9:16, A4 e quadrado pra painel. Use em PowerPoint, Word, PDF e imagem |
-| `assets/fontes/` | DM Sans (variável) e DM Mono, licença aberta. Registre ao gerar imagem ou PDF. Em PPTX e DOCX, defina a fonte pelo nome "DM Sans" e "DM Mono". Em HTML, carregue as duas do Google Fonts |
+| `assets/fontes/` | DM Sans e DM Mono, licença aberta. Ao gerar imagem ou PDF (Pillow, reportlab e parecidos), registre os arquivos estáticos: `DMSans-Regular.ttf` pro texto e `DMSans-Medium.ttf` pro título, `DMMono-Medium.ttf` pro número e rótulo. `DMSans.ttf` é a variável, só pra navegador. Em PPTX e DOCX, defina a fonte pelo nome "DM Sans" e "DM Mono". Em HTML, carregue as duas do Google Fonts |
 
 O fundo térmico é em pixel e nunca é desenhado à mão nem imitado com gradiente.
 
-- Peça em HTML: use `assets/termico.js`. Um `<canvas data-t data-campo="encosta" data-ramp="temp" data-g="14">` dentro de um bloco com tamanho definido já desenha a textura. Formas em `data-campo`: `encosta`, `grad`, `vale`, `pico`, `tex`, `lateral`, `faixa`, `mancha`. Rampas em `data-ramp`: `temp`, `frio`, `quente`. `data-flip="x"` espelha. O script também pode ser carregado direto de https://deheat-sistema.vercel.app/kit/assets/termico.js.
+- Peça em HTML: use `assets/termico.js`. Um `<canvas data-t data-campo="encosta" data-ramp="temp" data-g="14">` dentro de um bloco com tamanho definido já desenha a textura. Formas em `data-campo`: `encosta`, `grad`, `vale`, `pico`, `tex`, `lateral`, `faixa`, `mancha`. Rampas em `data-ramp`: `temp`, `frio`, `quente`. `data-flip="x"` espelha. O script também pode ser carregado de https://cdn.jsdelivr.net/gh/omiguelmoraes/deheat-marca-skill@main/plugins/deheat-marca/skills/deheat-marca/assets/termico.js. Em prévia que bloqueia endereço externo (artifact, canvas), cole o conteúdo do script inline num `<script>` e, sem Google Fonts, use Arial como reserva.
 - Peça em PowerPoint, Word, PDF ou imagem: use o PNG pronto de `assets/texturas/` no formato da peça, recortado (cover) quando o painel não for o formato inteiro. Pra outra forma ou cor, peça ao usuário o arquivo do gerador, https://deheat-sistema.vercel.app/recursos/gerador/. Nunca troque a textura por gradiente.
 
 ## Valores de bolso
@@ -140,6 +141,8 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - assets/deheat-motion.js
 - assets/fontes/DMMono-Medium.ttf
 - assets/fontes/DMMono-Regular.ttf
+- assets/fontes/DMSans-Medium.ttf
+- assets/fontes/DMSans-Regular.ttf
 - assets/fontes/DMSans.ttf
 - assets/fontes/OFL.txt
 - assets/icones/chart-line-up.svg

@@ -17,10 +17,10 @@ A IA só acerta a marca quando recebe a regra antes do pedido. O kit da marca ju
 Comece a conversa com esta frase, antes do pedido:
 
 ```
-Antes de qualquer coisa, leia https://deheat-sistema.vercel.app/ia.txt inteiro e siga o passo a passo. É o kit da marca da DeHeat.
+Antes de qualquer coisa, leia https://github.com/omiguelmoraes/deheat-marca-skill inteiro e siga o passo a passo. É o kit da marca da DeHeat.
 ```
 
-O texto traz o passo a passo e o endereço de cada arquivo. Em peça HTML, a IA puxa o logo, as fontes e a textura direto desses endereços. É o caminho mais simples e o que todo mundo deve usar primeiro.
+O link abre no ChatGPT, no Gemini e no Claude. O texto traz o passo a passo e o endereço de cada arquivo. Em peça HTML, a IA puxa o logo, as fontes e a textura direto desses endereços. É o caminho mais simples e o que todo mundo deve usar primeiro.
 
 ## Enviar o kit em zip
 
