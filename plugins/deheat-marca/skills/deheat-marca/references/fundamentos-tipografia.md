@@ -47,6 +47,9 @@ A escala acima é a do slide. Cada formato tem a sua, porque a distância de lei
 | Site no computador (1440) | 12 a 13 px | topo 56 a 72, seção 40 a 48 px | 17 a 18 px | 64 a 96 px |
 | Site no celular (390) | 11 a 12 px | topo 36 a 40, seção 28 a 32 px | 16 px | 48 a 64 px |
 | Tela de produto e painel | 11 a 12 px | tela 28 a 32, bloco 20 a 24 px | 14 a 15 px | indicador 32 a 48 px |
+| Vídeo 1920 × 1080 | 28 a 32 px | 96 a 120 px | 44 a 56 px, legenda 44 px | 200 a 280 px |
+| Vídeo 9:16 (1080 × 1920) | 28 a 32 px | 88 a 104 px, até 4 linhas | 44 a 52 px | 220 a 300 px |
+| E-mail (600 de largura) | 12 px | 26 a 30 px | 16 px, altura de linha 1,5 | 40 a 48 px |
 | Impresso de feira | pela distância, em [Feira e evento](https://deheat-sistema.vercel.app/aplicacoes/feira-e-evento/) | | | |
 
 > **Por quê:** O post é visto no celular, a um terço do tamanho: 72 px no arquivo viram 26 px na tela. Por isso o corpo do post é maior que o do slide em proporção.

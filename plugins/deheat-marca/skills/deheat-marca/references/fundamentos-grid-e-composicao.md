@@ -42,6 +42,9 @@ No vertical a grade cai pra 6 colunas. Duas colunas de texto lado a lado não ca
 | Site no celular | 24 px | 4, calha 16 | uma coluna de texto; imagem acima ou abaixo |
 | Tela de produto | 32 px, 16 no celular | 12, calha 16 | blocos em cartão com raio 16 |
 | Impresso de feira | 1/16 da largura, como no slide | 6 a 12 | o terço de baixo pode ficar escondido por balcão ou pessoas |
+| Vídeo 16:9 | 120 px, como o slide | 12, calha 24 | texto nunca fora da margem; crédito de fala no canto inferior esquerdo |
+| Vídeo 9:16 | 64 px nas laterais, 260 no topo, 380 na base | 4, calha 16 | topo e base ficam embaixo da interface do app |
+| E-mail | 32 px, 24 no celular | 1 | 600 px de largura, uma coluna |
 
 ## Como compor
 

@@ -19,12 +19,25 @@ O azul é a cor da marca. O verde entra em usos pontuais, como sustentabilidade 
 
 ## Fundos
 
-Peça clara em branco ou azul 50. Peça escura em azul 900.
+Peça clara em branco ou azul 50. Peça escura em azul 900. O quente escuro só onde a textura quente cobre a peça.
 - branco: #ffffff
 - azul-50: #eef3f6
 - azul-900: #0f1b24
+- quente-escuro: #2a1411 (Só quando a textura quente cobre a peça, no fechamento e na chamada)
 
 Claro e escuro convivem na mesma marca. O que muda de uma peça pra outra é o fundo, não a paleta.
+
+O quente escuro, `#2a1411`, é o tom mais escuro da rampa quente. Ele só vira fundo quando a textura quente cobre a peça, no fechamento e na chamada, pra a textura não terminar num corte contra o azul. Fora disso, o fundo escuro é o azul 900.
+
+## Texto em cada fundo
+
+| Uso | Fundo claro | Fundo escuro |
+| --- | --- | --- |
+| Título e texto | `#0f1b24` | `#ffffff` |
+| Texto de apoio, legenda, rótulo | `#5f6c73` | `#a9b6bd` |
+| Fio de tabela, divisória, contorno | `#e2e5e6` | `#2c3943` |
+
+No fundo escuro, o texto de apoio nunca é o branco com transparência: a cor muda conforme o que está atrás. Os valores estão nos grupos `texto` e `texto-escuro` dos tokens.
 
 > **Por quê:** Branco e azul passam tecnologia e deixam o dado em primeiro plano. A areia não é fundo de peça: entra como apoio pontual, em faixa, card ou fundo de foto.
 

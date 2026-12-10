@@ -58,6 +58,13 @@ Na capa e no fechamento, a textura sangra até as bordas do slide: encosta no to
 
 Palavra-chave e público vão em pill: contorno fino, fundo branco a 10% e um ponto antes da palavra. É o que diferencia a palavra-chave do eyebrow, que continua em DM Mono caixa alta, sem contorno.
 
+| Elemento | O que leva | Onde fica |
+| --- | --- | --- |
+| Eyebrow (rótulo) | a categoria ou a seção: `DIAGNÓSTICO`, `CASE`, `03 SINAIS` | um só, acima do título |
+| Pill | as palavras-chave ou o público: `Hospitais`, `Vapor`, `Gestor de manutenção` | abaixo do título ou da frase, de uma a quatro |
+
+Os dois podem aparecer na mesma peça. A mesma palavra nunca vai nos dois, e eyebrow não vira pill. Vale também pra post, site e documento.
+
 Cada pill tem a largura do próprio texto. Elas seguem em linha e quebram quando não cabem, nunca numa grade de colunas iguais que estica a pill menor.
 
 ## Cartões e placas

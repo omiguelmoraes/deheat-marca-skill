@@ -23,6 +23,7 @@ Fechamento de apresentação, última página de proposta, assinatura de e-mail 
 ## Como entra na peça
 
 - Pergunte quem vai apresentar ou enviar. Entra o contato dessa pessoa: nome, cargo e e-mail. Se for os dois, os dois lado a lado.
+- Post, carrossel e página publicados em nome da empresa não têm quem apresenta: o fechamento leva só o site, e o LinkedIn quando couber. Nome de pessoa só entra quando o post é assinado por ela.
 - O site entra sempre, escrito sem `https://` e sem `www`: `deheat.com.br`.
 - O LinkedIn entra em material digital: post, deck enviado por link, página.
 - Telefone só entra quando a pessoa pedir, e quem informa é ela.

@@ -38,4 +38,17 @@ O ícone entra quando ajuda a reconhecer o item mais rápido que a palavra: uma 
 - Lista em que cada ícone seria escolhido só pra ter um, sem relação firme com o item, fica sem ícone.
 - Número e ícone juntos no mesmo item, nunca. É um marcador ou o outro.
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: a lista de ícones das quatro dimensões e da oferta.
+## As quatro lentes
+
+Cada lente da governança de ativos térmicos tem um ícone fixo. Sempre o mesmo ícone com o mesmo nome, em toda peça.
+
+| Lente | Ícone | Arquivo |
+| --- | --- | --- |
+| Dados | gráfico subindo | `chart-line-up` |
+| Manutenção | chave inglesa | `wrench` |
+| Investimento | cifrão | `currency-circle-dollar` |
+| Sustentabilidade | folha | `leaf` |
+
+Até a decisão das cores, o ícone e o nome vão na cor do texto, sem cor própria por lente.
+
+> **Em decisão (proposta atual, pode mudar):** Em definição: confirmar os quatro ícones das lentes e a lista de ícones da oferta.

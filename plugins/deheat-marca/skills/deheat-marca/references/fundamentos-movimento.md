@@ -57,6 +57,12 @@ Deck e página em HTML podem ter o mesmo movimento. O arquivo [`deheat-motion.js
 - Seção mais alta que a tela anima quando 40% da altura da tela está nela.
 - No máximo cinco elementos com movimento por slide. Tabela, parágrafo longo e número de página entram parados.
 - Movimento só na primeira vez que o slide aparece numa apresentação ao vivo. Em material enviado pra ler, sem movimento.
+- Tela que troca de estado sem trocar de seção (pergunta do quiz, resultado, aba de painel): monte o estado novo e chame `DeHeatMotion.roda(secao)`. As entradas rodam de novo, na mesma ordem. Nunca escreva uma transição própria pra isso.
+- Saída não tem animação. O elemento sai junto com a seção, e entre cenas de vídeo a troca é a cortina de pixel.
+
+## Em vídeo
+
+Vale o mesmo movimento, nos mesmos tempos: vinheta, cartela, crédito de fala e reel usam as cenas desta página. Se o vídeo é montado a partir de HTML gravado, use as mesmas marcações `data-m`. No editor de vídeo (Premiere, After Effects, CapCut), reproduza à mão: entrada de baixo pra cima, desacelerando, uma coisa por vez, sem os efeitos prontos do editor.
 
 ## Tempos
 
