@@ -56,21 +56,25 @@ Os outros modelos de slide e post estão em [Variações de layout](https://dehe
 
 ## Selo de origem
 
-Resultado medido num projeto e potencial calculado num estudo são coisas diferentes, e o leitor precisa saber qual é qual. O selo de origem diz isso ao lado do número. Ele usa o pixel da textura: quanto mais firme o dado, mais cheio o quadrado.
+Dado medido e potencial calculado são coisas diferentes, e o leitor precisa saber qual é qual. O selo de origem diz isso ao lado do número. Ele usa o pixel da textura: quanto mais firme o dado, mais cheio o quadrado.
 
 | Selo | Quando usar |
 | --- | --- |
-| Medido, quadrado cheio | Saiu de medição no projeto, depois da entrega. É o número de case |
+| Medido, quadrado cheio | Saiu de medição feita pela DeHeat: no diagnóstico, antes da obra, ou depois da entrega. Inclui a conta direta sobre a medição, como o −70% de CAPEX calculado depois de 30 dias medindo. É o número de case e de diagnóstico |
 | Simulado, quadrado em xadrez | Saiu de modelo ou simulação com os dados do cliente. É o número de estudo e de proposta. Na dúvida entre simulado e estimado, pergunte a quem fez a conta |
 | Estimado, quadrado em contorno | Conta de referência, com premissa de mercado. Dimensiona a conversa, não promete |
 
-- Vale pra número de resultado: economia, redução de consumo ou de emissão, payback, ganho de eficiência.
+- Vale pra número de resultado e de desempenho: economia, redução de consumo ou de emissão, payback, eficiência, COP, disponibilidade, custo por tonelada.
+- Dado que veio do cliente (conta de energia, consumo do sistema dele, orçamento) não leva selo: leva a fonte numa nota curta, como `Fonte: sistema do cliente, 2025`.
+- Meta não leva selo: é escrita como meta (`meta 98%`).
+- Conta feita a partir de números com selo (payback, percentual) leva o selo mais fraco entre eles: medido com simulado vira simulado.
+- Origem desconhecida: o número entra com `[ORIGEM]` no lugar do selo, e a pergunta vai pro usuário. Nunca escolha o selo por conta própria.
 - Não vale pra preço, prazo, contagem (anos de empresa, projetos, clientes) nem dado de norma ou de catálogo.
 - Um selo por número, acima dele ou no fim da linha. Em tabela, vira uma coluna.
 - O selo é o quadrado e a palavra em DM Mono, sem caixa nem pill, na cor do texto e no tamanho do rótulo. Nunca no laranja.
 - Quando o slide inteiro tem a mesma origem, ela vai uma vez só, no rótulo de cima.
 - Com o selo, a nota de rodapé do tipo "indicadores conforme cenários estudados" deixa de ser necessária.
 
-> **Em decisão (proposta atual, pode mudar):** Falta confirmar com a DeHeat os três nomes. Se simulado e estimado forem a mesma coisa no dia a dia, o selo fica com dois estados.
+> **Em decisão (proposta atual, pode mudar):** Falta confirmar com a DeHeat os três nomes e o medido valendo também pro diagnóstico. Se simulado e estimado forem a mesma coisa no dia a dia, o selo fica com dois estados.
 
 > **Atenção:** Qualquer número e qualquer nome de cliente passam pela [aprovação técnica](https://deheat-sistema.vercel.app/governanca/quem-aprova/).

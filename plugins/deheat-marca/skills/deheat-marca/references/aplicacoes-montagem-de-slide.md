@@ -35,7 +35,7 @@ Um deck inteiro alinhado à esquerda fica monótono. Alterne conforme o conteúd
 
 ## Cor de destaque
 
-Slide liso leva um acento em laranja `#ef7c3d`, num só tipo de elemento: a linha das etapas, os ícones, um número ou as setas. Nunca em texto corrido, e nunca em dois tipos de elemento no mesmo slide. Tabela e matriz densas ficam sem acento.
+Slide liso, e página de documento, leva um acento em laranja `#ef7c3d`, num só tipo de elemento. O destaque laranja de um gráfico ou de uma tabela conta como esse acento: com ele na página, nada mais fica laranja. Os tipos de elemento: a linha das etapas, os ícones, um número ou as setas. Nunca em texto corrido, e nunca em dois tipos de elemento no mesmo slide. Tabela e matriz densas ficam sem acento.
 
 ## O que se repete
 

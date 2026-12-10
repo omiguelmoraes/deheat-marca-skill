@@ -1,5 +1,6 @@
 // DeHeat · fundo térmico em dither (08/12/2026)
 // Mesma forma do fundo térmico aprovado (semente 44), lida em pixel com trama ordenada.
+// Em tela estreita (menos de 700 px) o pixel nunca fica menor que 5 px na tela, senão vira degradê.
 // Uso: <canvas data-t data-ramp="temp" data-g="10" data-z="1.4" data-flip="x" data-campo="vale" data-pulso></canvas>
 (function(){
 const RAMP={
@@ -56,7 +57,7 @@ function campo(nome,x,y,w,h,sd){if(CONT[nome])return CONT[nome](x,y,w,h,sd||0);c
 const B8=(()=>{let m=[[0]];for(let n=1;n<8;n*=2){const r=[];for(let y=0;y<2*n;y++){r.push([]);for(let x=0;x<2*n;x++)r[y].push(4*m[y%n][x%n]+[[0,2],[3,1]][y<n?0:1][x<n?0:1]);}m=r;}return m.map(r=>r.map(v=>(v+.5)/64));})();
 function dims(c){return c._fix||{w:c.clientWidth,h:c.clientHeight,dpr:Math.min(2,devicePixelRatio||1)};}
 const chave=c=>c.width+'x'+c.height+Object.entries(c.dataset).join();
-function prepara(c){const d=c.dataset,w=1920,e=c.width/w,h=c.height/e,g=+d.g||10,fr=!c._fix&&c.clientWidth&&c.closest('.fr'),ep=fr?fr.clientWidth*c.width/c.clientWidth/w:e,px=Math.max(1,Math.round(g*ep)),z=+d.z||1,fl=d.flip||'',nx=Math.ceil(c.width/px),ny=Math.ceil(c.height/px),V=new Float32Array(nx*ny),r0=+d.r0||.3,r1=+d.r1||.7;
+function prepara(c){const d=c.dataset,w=1920,e=c.width/w,h=c.height/e,g=+d.g||10,fr=!c._fix&&c.clientWidth&&c.closest('.fr'),ep=fr?fr.clientWidth*c.width/c.clientWidth/w:e,px=Math.max(1,Math.round(g*ep),!c._fix&&c.clientWidth&&innerWidth<700?Math.round(5*c.width/c.clientWidth):1),z=+d.z||1,fl=d.flip||'',nx=Math.ceil(c.width/px),ny=Math.ceil(c.height/px),V=new Float32Array(nx*ny),r0=+d.r0||.3,r1=+d.r1||.7;
   for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const sx=(i+.5)*px/e,sy=(j+.5)*px/e,x=fl.includes('x')?w-sx:sx,y=fl.includes('y')?h-sy:sy;
     let v=campo(d.campo||'tex',w-(w-x)/z,h-(h-y)/z,w,h,+d.seed||0);
     if(d.respiro==='esq')v*=cl((sx/w-r0)/(r1-r0));if(d.respiro==='cima')v*=cl((sy/h-r0)/(r1-r0));

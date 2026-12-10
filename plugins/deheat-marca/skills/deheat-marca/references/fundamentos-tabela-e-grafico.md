@@ -21,7 +21,7 @@ Tabela e gráfico seguem a mesma ordem de [O número](https://deheat-sistema.ver
 | Uma medida ao longo do tempo | linha |
 | Uma medida por período, com um pico | colunas |
 
-Se o gráfico tem menos de quatro valores, ele vira número. Se a tabela tem mais de sete linhas num slide, ela se divide em dois slides ou vai pro relatório.
+Se o gráfico tem menos de quatro valores, ele vira número. Quando quem pediu a peça pediu o gráfico, vale o pedido: o gráfico entra, com o número principal no título. Se a tabela tem mais de sete linhas num slide, ela se divide em dois slides ou vai pro relatório.
 
 ## Tabela de dados
 

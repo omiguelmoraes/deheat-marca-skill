@@ -26,6 +26,7 @@ Antes de escolher layout, diga em uma linha o que aquele slide ou post precisa c
 | Itens comparados entre si | barras deitadas | [Tabela e gráfico](https://deheat-sistema.vercel.app/fundamentos/tabela-e-grafico/) |
 | Uma ideia ou uma crença | título de duas metades, sem imagem | [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/) |
 | Uma lista de pontos paralelos | ícone e uma linha por ponto, sem caixa | [Ícones](https://deheat-sistema.vercel.app/fundamentos/icones/) |
+| Sumário, roteiro, agenda | só o número e uma linha por item, sem ícone | [Ícones](https://deheat-sistema.vercel.app/fundamentos/icones/) |
 | Abertura, capa, chamada | título curto sobre a textura grande | [Fundo térmico](https://deheat-sistema.vercel.app/fundamentos/texturas/) |
 | Uma pessoa, um lugar, um evento | foto real | [Imagem](https://deheat-sistema.vercel.app/fundamentos/imagem/) |
 

@@ -17,7 +17,7 @@ Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app)
 
 ## O que não se decide aqui
 
-- Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Todo número de resultado (economia, redução, payback, eficiência) leva o selo de origem: um quadrado de 0,9 em e a palavra em DM Mono caixa alta, sem caixa, na cor do texto, acima do número ou no fim da linha. Medido = quadrado cheio; Simulado = quadrado em xadrez 2×2; Estimado = quadrado só em contorno. Pergunte ao usuário a origem quando não souber; não escolha por conta própria. Preço, prazo e contagem não levam selo.
+- Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Todo número de resultado e de desempenho (economia, redução, payback, eficiência, COP, disponibilidade) leva o selo de origem: um quadrado de 0,9 em e a palavra em DM Mono caixa alta, sem caixa, na cor do texto, acima do número ou no fim da linha. Medido = quadrado cheio, qualquer medição feita pela DeHeat, no diagnóstico ou depois da obra; Simulado = quadrado em xadrez 2×2; Estimado = quadrado só em contorno. Conta feita sobre números com selo leva o selo mais fraco deles. Origem desconhecida: `[ORIGEM]` no lugar do selo, e pergunte; não escolha por conta própria. Preço, prazo, contagem e meta não levam selo. Dado do cliente (conta de energia, consumo do sistema dele) leva a fonte escrita em vez do selo.
 - Contato: fechamento, última página e assinatura levam os contatos de `references/marca-contatos.md` (site, LinkedIn e quem apresenta, com nome, cargo e e-mail). Pergunte quem vai apresentar; nunca deixe `[CONTATO]` quando o dado está lá. Telefone só se o usuário passar.
 - Logo: use o arquivo. Nunca redesenhe o símbolo, nunca escreva "DeHeat" em fonte no lugar do logo, nunca mude cor ou proporção.
 - Imagem: a marca não usa imagem gerada por IA. Sem foto real enviada pelo usuário, a peça é tipográfica, com textura ou ilustração.
@@ -51,6 +51,7 @@ O fundo térmico é em pixel e nunca é desenhado à mão nem imitado com gradie
 - DM Sans em título e texto. DM Mono só em número, unidade e no rótulo curto em caixa alta acima do título.
 - Reais sem espaço: `R$678 mil`. Ícones Phosphor, peso Light, em `assets/icones/`; se faltar um, baixe o mesmo peso do Phosphor.
 - Num slide de 1920: raio 16 em cartão, placa e quadrado de ícone, 24 em painel de textura e foto, 4 em chip e barra. Título de capa 80 a 110 px, título de conteúdo 64 a 72 px.
+- Todo outro formato tem a própria escala de texto e grade: post, A4, site no computador e no celular, tela de produto e impresso de feira. Use a tabela "Escala por formato" de `references/fundamentos-tipografia.md` e "Outros formatos" de `references/fundamentos-grid-e-composicao.md`. Nunca reduza a escala do slide na proporção.
 - Slide 1920 × 1080: margem 120, 12 colunas, calha 24. Post 1080 × 1350: margem 72, 6 colunas.
 - Peso: título DM Sans 500, texto 400, rótulo e número em DM Mono 500. Segunda metade do título bicolor em `#2c4e64` no fundo claro; em fundo escuro o título fica todo branco.
 
@@ -63,7 +64,9 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - Capa com texto à esquerda e textura à direita. Na capa e no fechamento a textura sangra até as bordas do slide (topo, base e lado de fora), sem moldura, raio nem margem; painel com raio só em slide interno.
 - Palavra-chave em pill, não em eyebrow. Cada pill tem a largura do próprio texto (`width: fit-content`, em linha com `flex-wrap`), nunca numa grade de colunas iguais.
 - Título centralizado em composição simétrica, à esquerda nas outras.
-- Um acento laranja por slide liso, num só tipo de elemento.
+- Um acento laranja por slide liso, num só tipo de elemento. O destaque laranja de gráfico ou tabela conta como esse acento.
+- Gráfico com menos de quatro valores vira número, a não ser que o usuário tenha pedido o gráfico.
+- Sumário, roteiro e agenda levam só o número e a linha, sem ícone.
 - Número da página no canto inferior direito, `03 / 14`. Sem cabeçalho repetido, sem logo nos slides internos, rodapé só pra ressalva.
 - Símbolo de fundo só onde o logo não aparece.
 - Print não entra. Gráfico é refeito com os dados; sem os dados, fica a conclusão em texto e o número, e a figura é listada como pendência na resposta, nunca como caixa no slide.
@@ -74,7 +77,15 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - Centralize o conteúdo na altura, entre o título e o rodapé. Nada colado em cima com vazio embaixo.
 - Evolução em estágios pode usar a mesma ilustração em estados diferentes, do apagado ao vivo.
 - Quando um exemplo do guia e a regra escrita divergirem, vale a regra escrita.
-- Movimento, só em deck HTML apresentado ao vivo e quando o usuário pedir ou o deck já tiver: inclua `assets/deheat-motion.js` e marque com `data-m`. Ordem: textura, título, apoio, detalhe. No máximo cinco elementos por slide; tabela e parágrafo longo ficam parados. Nunca escreva animação própria (giro, quique, zoom, letra a letra).
+- Movimento, só em deck apresentado ao vivo e página de site em HTML, quando o usuário pedir ou a peça já tiver: inclua `assets/deheat-motion.js` e marque com `data-m`. Ordem: textura, título, apoio, detalhe. No máximo cinco elementos por slide; tabela e parágrafo longo ficam parados. Nunca escreva animação própria (giro, quique, zoom, letra a letra): pra textura que começa em pixel grosso e fica nítida, use `data-m="nitido"`. Título com `data-m="sobe"` não precisa de `<br>`.
+
+## Outros formatos, em resumo
+
+- **Documento A4** (proposta enviada, relatório, diagnóstico): conteúdo começa no topo da página, sem centralizar na altura; cabeçalho com o nome do documento em mono; número `03 / 11` no rodapé; textura na capa e no fechamento, e no miolo só em faixa. Detalhe em `references/aplicacoes-proposta.md`.
+- **Post e carrossel:** um argumento por tela, título até 3 linhas, logo só na capa e no fechamento, número da tela `02 / 10`. Detalhe em `references/aplicacoes-post-instagram.md`.
+- **Site e tela de produto:** botão, navegação, formulário e estados de alerta em `references/aplicacoes-site.md`.
+- **Feira e evento:** tamanho da letra pela distância de leitura, versão sem logo e arquivo pra gráfica em `references/aplicacoes-feira-e-evento.md`.
+- **Equipamento sem ilustração na biblioteca** (caldeira, chiller, torre, purgador): não desenhe nem troque por ícone. Use o nome do equipamento em texto, ou a ilustração mais próxima que exista, e liste a ilustração como pendência.
 
 ## Índice das referências
 
@@ -114,7 +125,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - `references/aplicacoes-deck-comercial.md` · Deck comercial [Em decisão]. A apresentação de reunião e a de e-mail.
 - `references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
 - `references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.
-- `references/aplicacoes-post-instagram.md` · Post e carrossel [A fazer]. 1080×1350, capa, miolo e fechamento.
+- `references/aplicacoes-post-instagram.md` · Post e carrossel [Em decisão]. 1080×1350, capa, miolo e fechamento.
 - `references/aplicacoes-linkedin.md` · LinkedIn [Em decisão]. Post, capa dos sócios e artigo.
 - `references/aplicacoes-video-e-curso.md` · Vídeo e curso [A fazer]. Abertura, crédito de fala, cartela de dado e encerramento.
 - `references/aplicacoes-site.md` · Site [Em decisão]. Como o site herda o sistema. A ordem da história e o registro de Clareza.

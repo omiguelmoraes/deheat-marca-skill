@@ -34,4 +34,19 @@ A primeira metade estabelece o que existe. A segunda dá a virada.
 
 > **Por quê:** O bicolor marca o ponto em que a frase vira. Título sem virada não usa bicolor.
 
-> **Em decisão (proposta atual, pode mudar):** A escala acima está em px num quadro de 1920. Falta convertê-la em proporção pra valer em 1080×1350, 1280×720 e 1920×1080.
+## Escala por formato
+
+A escala acima é a do slide. Cada formato tem a sua, porque a distância de leitura muda. O salto entre os níveis é o mesmo em todos.
+
+| Formato | Rótulo | Título | Corpo | Dado |
+| --- | --- | --- | --- | --- |
+| Slide 1920 × 1080 | 22 a 24 px | capa 80 a 110, conteúdo 64 a 72 px | 30 a 34 px | 120 a 200 px |
+| Slide 1280 × 720 | 15 a 16 px | capa 56 a 72, conteúdo 44 a 48 px | 20 a 22 px | 80 a 136 px |
+| Post 1080 × 1350 e 1080 × 1080 | 24 a 28 px | 64 a 80 px, até 3 linhas | 32 a 40 px | 160 a 260 px |
+| Documento A4 | 7 a 8 pt | capa 32 a 40, página 20 a 26 pt | 10 a 11 pt, nota 8 pt | 40 a 64 pt |
+| Site no computador (1440) | 12 a 13 px | topo 56 a 72, seção 40 a 48 px | 17 a 18 px | 64 a 96 px |
+| Site no celular (390) | 11 a 12 px | topo 36 a 40, seção 28 a 32 px | 16 px | 48 a 64 px |
+| Tela de produto e painel | 11 a 12 px | tela 28 a 32, bloco 20 a 24 px | 14 a 15 px | indicador 32 a 48 px |
+| Impresso de feira | pela distância, em [Feira e evento](https://deheat-sistema.vercel.app/aplicacoes/feira-e-evento/) | | | |
+
+> **Por quê:** O post é visto no celular, a um terço do tamanho: 72 px no arquivo viram 26 px na tela. Por isso o corpo do post é maior que o do slide em proporção.

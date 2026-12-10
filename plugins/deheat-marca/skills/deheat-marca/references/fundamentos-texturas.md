@@ -111,7 +111,7 @@ A textura sai do [gerador](https://deheat-sistema.vercel.app/recursos/gerador/) 
 | Ferramenta | Arquivo | Como aplicar |
 | --- | --- | --- |
 | PowerPoint, Google Slides, Canva | PNG | imagem de fundo do slide ou recortada num quadro |
-| Word, proposta e relatório | PNG em A4 | na capa, e em faixa ou divisória no miolo quando ajudar |
+| Word, proposta e relatório | PNG em A4 | na capa e no fechamento. No miolo, só numa faixa na abertura de capítulo ou ao lado do número principal, até um quarto da página |
 | Figma e Illustrator | SVG | vetor editável, com uma camada por cor |
 | Gráfica, banner e estande | SVG ou PNG grande | o pixel é quadrado e chapado, sem degradê pra gráfica errar |
 | Slide e site com movimento | vídeo | [loop de 7 segundos](https://deheat-sistema.vercel.app/texturas/textura-temp-16x9.mp4) como fundo |

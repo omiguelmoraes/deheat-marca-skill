@@ -58,4 +58,8 @@ A cena completa, com várias peças ligadas, só entra quando a peça de comunic
 
 Três leituras da mesma cena: o sistema inteiro, o modo guiado (o resto apaga, um ativo acende e entra a chamada com o dado) e o recorte de um ativo de perto.
 
+## Quando a peça não existe
+
+Caldeira, chiller, torre de resfriamento, purgador e rede de vapor ainda não estão na biblioteca. Até entrarem, o equipamento aparece pelo nome em texto, ou pela peça mais próxima que exista, e a ilustração fica como pendência. Não se desenha a peça nem se troca por ícone.
+
 > **Em decisão (proposta atual, pode mudar):** A lista de peças e os nomes passam por validação técnica. Os ícones simples pro material educacional, como fogo, fábrica, água e emissão, vêm de uma biblioteca pronta e ainda não foram escolhidos.

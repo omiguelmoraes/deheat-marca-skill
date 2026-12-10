@@ -30,4 +30,12 @@ Um ícone por ideia, ao lado do título ou do dado que ele explica.
 
 Ícone não substitui a [ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/). Equipamento térmico é sempre peça da biblioteca própria.
 
+## Quando não usar ícone
+
+O ícone entra quando ajuda a reconhecer o item mais rápido que a palavra: uma lente, um equipamento, um tipo de dado que se repete. Quando ele só enfeita, sai.
+
+- Sumário, roteiro e agenda levam só o número (`01`, `02`) e a linha. A ordem já é a informação.
+- Lista em que cada ícone seria escolhido só pra ter um, sem relação firme com o item, fica sem ícone.
+- Número e ícone juntos no mesmo item, nunca. É um marcador ou o outro.
+
 > **Em decisão (proposta atual, pode mudar):** Em definição: a lista de ícones das quatro dimensões e da oferta.

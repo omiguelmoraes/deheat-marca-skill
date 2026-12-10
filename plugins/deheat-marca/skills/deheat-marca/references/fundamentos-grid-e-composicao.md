@@ -33,6 +33,16 @@ O título começa em 160, o conteúdo ocupa de 400 a 940 e o rodapé fica em 100
 
 No vertical a grade cai pra 6 colunas. Duas colunas de texto lado a lado não cabem com leitura confortável: o texto ocupa as 6 e a imagem entra acima ou abaixo.
 
+## Outros formatos
+
+| Formato | Margem | Colunas | Observação |
+| --- | --- | --- | --- |
+| Documento A4 | 18 mm | 6, calha 5 mm | conteúdo começa no topo da página, sem centralizar na altura |
+| Site no computador | 80 px | 12, calha 24 | conteúdo até 1280 px de largura |
+| Site no celular | 24 px | 4, calha 16 | uma coluna de texto; imagem acima ou abaixo |
+| Tela de produto | 32 px, 16 no celular | 12, calha 16 | blocos em cartão com raio 16 |
+| Impresso de feira | 1/16 da largura, como no slide | 6 a 12 | o terço de baixo pode ficar escondido por balcão ou pessoas |
+
 ## Como compor
 
 - Conteúdo centralizado na sua área. O título de slide também é centralizado, num bloco estreito de até 8 colunas.
@@ -49,6 +59,4 @@ No vertical a grade cai pra 6 colunas. Duas colunas de texto lado a lado não ca
 ## O que ainda entra nesta página
 
 - Posição do logo em cada formato
-- Zonas de título, conteúdo e rodapé do post 4:5
 - Exemplos de certo e errado lado a lado, com peças reais
-- Formatos de impresso (A4 de proposta e relatório) e de estande

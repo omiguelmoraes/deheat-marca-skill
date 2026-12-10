@@ -15,7 +15,7 @@ Pelo menos uma está presente em toda peça.
 
 O azul é a cor da marca. O verde entra em usos pontuais, como sustentabilidade ou uma categoria do blog, e não abre capa, apresentação comercial, proposta nem topo do site.
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: uma cor por tema da governança de ativos térmicos. Sustentabilidade e descarbonização em verde, dados e performance em cinza, manutenção em azul, investimento em vermelho. A cor marca o tema em etiqueta, ícone e capítulo, sem virar fundo de peça.
+> **Em decisão (proposta atual, pode mudar):** Em definição: uma cor por tema da governança de ativos térmicos (sustentabilidade em verde, dados em cinza, manutenção em azul, investimento em vermelho). O cinza e o vermelho ainda não existem nos tokens. Até a decisão, as quatro lentes não têm cor própria: cada uma é marcada pelo ícone e pelo nome, na cor do texto.
 
 ## Fundos
 

@@ -41,18 +41,20 @@ Em 9:16. Cada quadro é uma cena de 4 a 7 segundos, e um reel é uma sequência 
 
 ## Em slides
 
-Deck em HTML pode ter o mesmo movimento. O arquivo [`deheat-motion.js`](https://deheat-sistema.vercel.app/deheat-motion.js) aplica as entradas a partir de uma marcação no HTML, e o movimento roda quando o slide entra na tela. Em PDF e impressão o slide sai parado, com tudo no lugar.
+Deck e página em HTML podem ter o mesmo movimento. O arquivo [`deheat-motion.js`](https://deheat-sistema.vercel.app/deheat-motion.js) aplica as entradas a partir de uma marcação no HTML, e o movimento roda quando o slide entra na tela. Em PDF e impressão o slide sai parado, com tudo no lugar.
 
 | Marcação | Onde vai | O que faz |
 | --- | --- | --- |
 | `data-m="textura"` | no bloco que envolve a textura | sobe e aparece, sempre primeiro |
-| `data-m="sobe"` | no título | sobe de trás de uma máscara, linha a linha |
+| `data-m="sobe"` | no título | sobe de trás de uma máscara, linha a linha. As linhas são as que o navegador quebrou, sem `<br>` |
+| `data-m="nitido"` | no bloco que envolve a textura | começa em pixel grosso e fica nítida em quatro degraus (a cena "Do pixel pro nítido") |
 | `data-m="aparece"` | em rótulo, apoio, selo, card | sobe um pouco e aparece |
 | `data-m="conta"` | no número | conta do zero até o valor escrito |
 | `data-m="cresce"` | em fio, barra e régua | cresce da esquerda |
 | `data-m="palavras"` | em frase de vídeo | entra palavra por palavra |
 
 - A ordem de entrada é a ordem do HTML. Não precisa definir atraso.
+- Seção mais alta que a tela anima quando 40% da altura da tela está nela.
 - No máximo cinco elementos com movimento por slide. Tabela, parágrafo longo e número de página entram parados.
 - Movimento só na primeira vez que o slide aparece numa apresentação ao vivo. Em material enviado pra ler, sem movimento.
 
