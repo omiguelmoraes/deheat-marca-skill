@@ -65,7 +65,8 @@ Dado medido e potencial calculado são coisas diferentes, e o leitor precisa sab
 | Estimado, quadrado em contorno | Conta de referência, com premissa de mercado. Dimensiona a conversa, não promete |
 
 - Vale pra número de resultado e de desempenho: economia, redução de consumo ou de emissão, payback, eficiência, COP, disponibilidade, custo por tonelada.
-- Dado que veio do cliente (conta de energia, consumo do sistema dele, orçamento) não leva selo: leva a fonte numa nota curta, como `Fonte: sistema do cliente, 2025`.
+- Dado que veio do cliente (conta de energia, consumo do sistema dele, orçamento, contagem feita por ele) não leva selo: leva a fonte numa nota curta, como `Fonte: sistema do cliente, 2025`.
+- Dado de terceiro (número de mercado, norma, estudo publicado) também não leva selo: leva a fonte e o ano, como `Fonte: [FONTE], 2024`. Sem a fonte, fica `[FONTE]` e a pergunta pro usuário.
 - Meta não leva selo: é escrita como meta (`meta 98%`).
 - Conta feita a partir de números com selo (payback, percentual) leva o selo mais fraco entre eles: medido com simulado vira simulado.
 - Origem desconhecida: o número entra com `[ORIGEM]` no lugar do selo, e a pergunta vai pro usuário. Nunca escolha o selo por conta própria.

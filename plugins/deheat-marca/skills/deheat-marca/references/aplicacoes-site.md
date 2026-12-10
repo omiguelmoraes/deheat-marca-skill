@@ -27,7 +27,7 @@ Painel do GAT, diagnóstico, relatório na tela.
 
 - Tamanhos na linha "Tela de produto" de [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/). Blocos em cartão branco com raio 16, sobre azul 50.
 - **Indicador:** rótulo em mono, número grande, e embaixo a comparação (`era 76%`, `meta 98%`). Um selo de origem por bloco quando todos têm a mesma.
-- **Piorou ou abaixo da meta:** laranja, sempre com ícone de alerta e a palavra. Nunca só a cor. Na tela, o laranja passa a ser só isso.
+- **Piorou ou abaixo da meta:** laranja, sempre com ícone de alerta e a palavra. Nunca só a cor. Na tela, o laranja passa a ser só isso: o destaque de gráfico e de tabela do painel vai no azul da marca, e o laranja fica pra barra ou linha que está em alerta.
 - **Melhorou:** sem cor, só a comparação escrita.
 - **Nível de maturidade:** a régua em blocos, D a A+.
 - **Célula sem dado:** `[NÚMERO]` quando falta o dado, `–` quando não se aplica.

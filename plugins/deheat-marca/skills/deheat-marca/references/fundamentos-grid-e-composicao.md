@@ -51,7 +51,7 @@ No vertical a grade cai pra 6 colunas. Duas colunas de texto lado a lado não ca
 - Conteúdo centralizado na sua área. O título de slide também é centralizado, num bloco estreito de até 8 colunas.
 - Rótulo, título e parágrafo andam juntos, com 16 px entre um e outro.
 - Imagem ao lado de texto fica alinhada no mesmo eixo vertical do texto.
-- Número em destaque vai sozinho e centralizado. No slide 1920, o número tem 320 px.
+- Número em destaque vai sozinho e centralizado. No slide 1920, o número tem de 120 a 200 px, como na escala de [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/#escala-por-formato).
 - Um bloco domina, ou o argumento vira lista.
 - Grade de blocos iguais só quando os itens são de fato paralelos.
 - Sem bloco dentro de bloco.
