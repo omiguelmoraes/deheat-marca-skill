@@ -2,58 +2,46 @@
 
 Status: Em decisão · No guia: https://deheat-sistema.vercel.app/recursos/ia/
 
-Três jeitos de pôr a marca dentro do Claude e do ChatGPT, e o que a IA nunca decide sozinha.
+O kit da marca pra qualquer IA. Um link, um zip ou a skill do Claude, e o que a IA nunca decide sozinha.
 
-A IA só acerta a marca quando recebe a regra antes do pedido. Este guia inteiro existe em texto puro pra isso, e em três formatos de entrega. Escolha pelo que você usa.
+A IA só acerta a marca quando recebe a regra antes do pedido. O kit da marca junta o passo a passo, as regras e os arquivos (logo, fontes, textura pronta, ícones e ilustrações) e funciona em qualquer IA: ChatGPT, Claude, Gemini ou a que você já usa.
 
-| Você usa | Caminho | Esforço |
+| Jeito | Serve pra | Esforço |
 | --- | --- | --- |
-| Claude | instalar a skill pelo GitHub, uma vez | 2 minutos |
-| ChatGPT | criar um projeto com o guia, uma vez | 5 minutos |
-| Qualquer IA, ou uma conversa avulsa | colar o link do guia | a cada conversa |
+| Colar o link | qualquer IA, a qualquer momento | uma frase por conversa |
+| Enviar o kit em zip | PowerPoint, Word e PDF, quando a IA não acessa a internet | um arquivo por conversa ou projeto |
+| Instalar no Claude | quem usa o Claude todo dia | 2 minutos, uma vez |
 
-## Claude: a skill da marca
+## Colar o link
 
-A skill é um pacote com as regras, as cores, as fontes e o logo. Depois de instalada, o Claude usa sozinho sempre que o pedido for material da DeHeat, sem ninguém colar nada.
+Comece a conversa com esta frase, antes do pedido:
 
-A skill mora num repositório no GitHub: [github.com/omiguelmoraes/deheat-marca-skill](https://github.com/omiguelmoraes/deheat-marca-skill). Não precisa de conta no GitHub.
+```
+Antes de qualquer coisa, leia https://deheat-sistema.vercel.app/ia.txt inteiro e siga o passo a passo. É o kit da marca da DeHeat.
+```
+
+O texto traz o passo a passo e o endereço de cada arquivo. Em peça HTML, a IA puxa o logo, as fontes e a textura direto desses endereços. É o caminho mais simples e o que todo mundo deve usar primeiro.
+
+## Enviar o kit em zip
+
+Pra gerar PowerPoint, Word ou PDF, a maioria das IAs monta o arquivo num ambiente que não acessa a internet. Aí ela precisa do logo e da fonte em mãos.
+
+1. Baixe o [kit da marca em zip](https://deheat-sistema.vercel.app/skill/deheat-marca.zip).
+2. Envie o zip na conversa junto com a frase: "Use o kit da marca da DeHeat. Comece pelo LEIA-PRIMEIRO.md."
+3. Pra não repetir, deixe o zip fixo onde a sua IA guarda arquivos: num Projeto do ChatGPT ou do Claude, ou num Gem do Gemini, com a mesma frase nas instruções.
+
+Quando o guia mudar, baixe o zip de novo. A data de geração está no começo do LEIA-PRIMEIRO.
+
+## Instalar no Claude
+
+No Claude, o kit pode virar uma skill que ele usa sozinho sempre que o pedido for da DeHeat, e que se atualiza quando o guia muda.
 
 1. No Claude, abra **Personalizar**, depois **Plugins**.
-2. Escolha **Adicionar** e **Adicionar marketplace**, e cole o endereço do repositório.
+2. Escolha **Adicionar** e **Adicionar marketplace**, e cole `https://github.com/omiguelmoraes/deheat-marca-skill`. Não precisa de conta no GitHub.
 3. Instale o plugin **deheat-marca** e deixe a sincronização automática ligada.
-4. Em **Configurações**, **Recursos**, deixe ligada a execução de código e criação de arquivos. É o que permite gerar PowerPoint, PDF e imagem.
+4. Em **Configurações**, **Recursos**, deixe ligada a execução de código e criação de arquivos.
 
-Quando o guia mudar, o repositório é atualizado e o Claude puxa a versão nova sozinho. A skill é montada a partir destas páginas, então sai sempre igual ao guia.
-
-Se preferir instalar por arquivo, baixe [deheat-marca.zip](https://deheat-sistema.vercel.app/skill/deheat-marca.zip) e envie em **Personalizar**, **Skills**, **Adicionar**, **Enviar skill**. Nesse caminho, a cada mudança do guia é preciso baixar e enviar de novo.
-
-> **Por quê:** É uma skill só, e não uma por tipo de peça. Cor, tipografia, logo e tom valem pra toda peça, e várias skills teriam que repetir essa base e sair do passo entre si. Dentro dela, cada assunto é um arquivo separado, e o Claude abre só o que a peça pede.
-
-## ChatGPT: um projeto com o guia
-
-1. Crie um projeto chamado DeHeat.
-2. Nas instruções do projeto, cole o bloco abaixo.
-3. Nos arquivos do projeto, envie o [texto do guia](https://deheat-sistema.vercel.app/llms.txt) salvo como arquivo, o [tokens.json](https://deheat-sistema.vercel.app/tokens.json) e os logos de [Downloads](https://deheat-sistema.vercel.app/recursos/downloads/).
-4. Toda conversa de material da DeHeat começa dentro desse projeto.
-
-```
-Você monta material da DeHeat seguindo o guia de marca que está nos arquivos deste projeto.
-Antes de montar, liste cada slide ou página com uma linha dizendo o que ele precisa comunicar e espere o ok.
-Escolha o elemento de cada parte pela seção "Que formato usar". Caixa com texto dentro é o último recurso.
-Use só as cores e a tipografia dos tokens. O logo vem do arquivo, nunca redesenhado nem reescrito em fonte.
-Nunca invente número, nome de cliente ou depoimento: deixe o lugar marcado e peça.
-Não gere imagem por IA. Sem foto real, a peça é tipográfica, com textura ou ilustração.
-```
-
-## Qualquer IA: o link
-
-Cole no começo da conversa, antes do pedido:
-
-```
-Leia https://deheat-sistema.vercel.app/llms.txt inteiro antes de responder. É o guia de marca da DeHeat.
-```
-
-Serve pra uma conversa avulsa ou pra uma IA em que não dá pra instalar nada. O limite é que a IA lê o texto, mas não recebe logo nem fonte.
+> **Por quê:** É um kit só, e não um por IA ou por tipo de peça. As regras, os arquivos e o passo a passo são os mesmos no link, no zip e na skill do Claude, e saem destas páginas a cada atualização do guia.
 
 ## Como pedir
 
@@ -66,7 +54,7 @@ Diga sempre a peça, o formato e pra quem é: "apresentação comercial, 16:9, p
 
 ## A textura
 
-A IA não desenha o fundo térmico. Baixe o arquivo no [gerador](https://deheat-sistema.vercel.app/recursos/gerador/) e anexe na conversa junto com o pedido. Sem o arquivo, a skill monta a peça com fundo azul liso e avisa onde a textura entra.
+O kit já traz o fundo térmico pronto: em HTML a IA usa o script da textura, e em PowerPoint, Word e PDF usa as imagens prontas em 16:9, 4:5, 9:16, A4 e quadrado. Pra outra forma ou outra cor, baixe no [gerador](https://deheat-sistema.vercel.app/recursos/gerador/) e anexe na conversa.
 
 ## O que a IA nunca decide sozinha
 
@@ -78,4 +66,4 @@ A IA não desenha o fundo térmico. Baixe o arquivo no [gerador](https://deheat-
 | Imagem | nada gerado por IA. Foto real, textura ou ilustração da biblioteca |
 | Afirmação técnica nova | passa pela [aprovação técnica](https://deheat-sistema.vercel.app/governanca/quem-aprova/) |
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: a textura dentro da skill, pra não depender do gerador, modelos de slide prontos em PowerPoint e a biblioteca de ilustração.
+> **Em decisão (proposta atual, pode mudar):** Em definição: modelos de slide prontos em PowerPoint e o resto da biblioteca de ilustração.

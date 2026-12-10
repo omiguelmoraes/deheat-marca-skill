@@ -1,0 +1,197 @@
+# DeHeat · kit da marca pra IA
+
+Você vai montar material da DeHeat: apresentação, proposta, documento, post, tabela ou gráfico. Este arquivo vale pra qualquer IA. Leia inteiro antes de começar e siga o passo a passo. As regras vêm do guia de marca, https://deheat-sistema.vercel.app, gerado em 10/12/2026. Se o usuário disser que uma regra mudou, vale o que ele disser.
+
+Você recebeu o kit em zip. Os caminhos abaixo são relativos à pasta do kit.
+
+## Como trabalhar
+
+1. **Objetivo antes de formato.** Liste cada slide, página ou post com uma linha dizendo o que ele precisa comunicar. Em peça com mais de três partes, mostre essa lista e espere o ok antes de montar.
+2. **Escolha o elemento** de cada parte por `references/aplicacoes-que-formato-usar.md`. Caixa com texto dentro é o último recurso, não o padrão.
+3. **Leia só as referências que a peça pede** (índice abaixo). Cor e tipografia valem pra toda peça: leia `references/fundamentos-cor.md` e `references/fundamentos-tipografia.md` na primeira peça da conversa.
+4. **Monte com os arquivos de `assets/`.** Cores de `assets/tokens.json`, fontes de `assets/fontes/`, logo de `assets/logo/`.
+5. **Confira** pelo checklist no fim deste arquivo e diga ao usuário o que ficou marcado pra ele preencher.
+
+## O que não se decide aqui
+
+- Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Todo número de resultado (economia, redução, payback, eficiência) leva o selo de origem: um quadrado de 0,9 em e a palavra em DM Mono caixa alta, sem caixa, na cor do texto, acima do número ou no fim da linha. Medido = quadrado cheio; Simulado = quadrado em xadrez 2×2; Estimado = quadrado só em contorno. Pergunte ao usuário a origem quando não souber; não escolha por conta própria. Preço, prazo e contagem não levam selo.
+- Logo: use o arquivo. Nunca redesenhe o símbolo, nunca escreva "DeHeat" em fonte no lugar do logo, nunca mude cor ou proporção.
+- Imagem: a marca não usa imagem gerada por IA. Sem foto real enviada pelo usuário, a peça é tipográfica, com textura ou ilustração.
+- Regra marcada como "Em decisão" numa referência é a proposta atual. Aplique e avise que ela pode mudar.
+
+## Arquivos
+
+| Pasta | O que tem |
+| --- | --- |
+| `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
+| `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
+| `assets/deheat-motion.js` | movimento pra deck e página em HTML: marcação `data-m` (textura, sobe, aparece, conta, cresce, palavras). Instruções no topo do arquivo |
+| `assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro |
+| `assets/icones/` | ícones Phosphor Light em SVG, os mais usados pela marca |
+| `assets/termico.js` | o script que desenha o fundo térmico em HTML |
+| `assets/texturas/` | o fundo térmico pronto em PNG, por formato e cor: `temp` (padrão), `frio`, `quente`; 16:9, 4:5, 9:16, A4 e quadrado pra painel. Use em PowerPoint, Word, PDF e imagem |
+| `assets/fontes/` | DM Sans (variável) e DM Mono, licença aberta. Registre ao gerar imagem ou PDF. Em PPTX e DOCX, defina a fonte pelo nome "DM Sans" e "DM Mono". Em HTML, carregue as duas do Google Fonts |
+
+O fundo térmico é em pixel e nunca é desenhado à mão nem imitado com gradiente.
+
+- Peça em HTML: use `assets/termico.js`. Um `<canvas data-t data-campo="encosta" data-ramp="temp" data-g="14">` dentro de um bloco com tamanho definido já desenha a textura. Formas em `data-campo`: `encosta`, `grad`, `vale`, `pico`, `tex`, `lateral`, `faixa`, `mancha`. Rampas em `data-ramp`: `temp`, `frio`, `quente`. `data-flip="x"` espelha. O script também pode ser carregado direto de https://deheat-sistema.vercel.app/kit/assets/termico.js.
+- Peça em PowerPoint, Word, PDF ou imagem: use o PNG pronto de `assets/texturas/` no formato da peça, recortado (cover) quando o painel não for o formato inteiro. Pra outra forma ou cor, peça ao usuário o arquivo do gerador, https://deheat-sistema.vercel.app/recursos/gerador/. Nunca troque a textura por gradiente.
+
+## Valores de bolso
+
+- Fundo claro: branco `#ffffff` ou azul 50 `#eef3f6`. Fundo escuro: azul 900 `#0f1b24`. Areia não é fundo de peça.
+- Azul da marca `#2c4e64`. Texto em fundo claro `#0f1b24`, texto de apoio `#5f6c73`, fio `#e2e5e6`.
+- Destaque de dado: laranja `#ef7c3d`. Temperatura, do frio ao quente: `#152d50 #5a3a6a #9c3150 #ef7c3d #f0c060`, só quando o assunto é temperatura.
+- Maturidade, D a A+, em blocos: `#dfe7ec #b4c7d3 #7f9fb3 #2c4e64 #0f1b24`.
+- DM Sans em título e texto. DM Mono só em número, unidade e no rótulo curto em caixa alta acima do título.
+- Reais sem espaço: `R$678 mil`. Ícones Phosphor, peso Light, em `assets/icones/`; se faltar um, baixe o mesmo peso do Phosphor.
+- Num slide de 1920: raio 16 em cartão, placa e quadrado de ícone, 24 em painel de textura e foto, 4 em chip e barra. Título de capa 80 a 110 px, título de conteúdo 64 a 72 px.
+- Slide 1920 × 1080: margem 120, 12 colunas, calha 24. Post 1080 × 1350: margem 72, 6 colunas.
+- Peso: título DM Sans 500, texto 400, rótulo e número em DM Mono 500. Segunda metade do título bicolor em `#2c4e64` no fundo claro; em fundo escuro o título fica todo branco.
+
+## Deck, em resumo
+
+Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qualquer apresentação.
+
+- O formato é o de uso, não o de origem. Vai ser apresentado: 16:9, mesmo sendo proposta. Vai ser lido ou impresso (proposta enviada, leave behind, relatório, contrato): A4 em pé, como em `references/aplicacoes-proposta.md`.
+- Textura em no máximo metade dos slides: capa, fechamento, número, frase, placas. Lista longa, etapas, tabela e matriz ficam lisas.
+- Capa com texto à esquerda e textura à direita. Palavra-chave em pill, não em eyebrow.
+- Título centralizado em composição simétrica, à esquerda nas outras.
+- Um acento laranja por slide liso, num só tipo de elemento.
+- Número da página no canto inferior direito, `03 / 14`. Sem cabeçalho repetido, sem logo nos slides internos, rodapé só pra ressalva.
+- Símbolo de fundo só onde o logo não aparece.
+- Print não entra. Gráfico é refeito com os dados; sem os dados, fica a conclusão em texto e o número, e a figura é listada como pendência na resposta, nunca como caixa no slide.
+- Título com linhas de largura parecida, sem palavra sozinha na última linha: `text-wrap: balance` no título e `text-wrap: pretty` no texto, em HTML; quebra ajustada à mão em PowerPoint.
+- Slide não tem botão nem link sublinhado. Não copie barra de navegação nem botão do material de origem.
+- Slide de case: foto da instalação ou logo do cliente no painel de imagem, pedidos ao usuário. Sem a imagem, textura no lugar, e a foto entra como pendência na resposta. Nunca busque logo de terceiro por conta própria.
+- No máximo três níveis de texto por bloco (rótulo, nome, descrição). Passou disso, divida em mais slides.
+- Centralize o conteúdo na altura, entre o título e o rodapé. Nada colado em cima com vazio embaixo.
+- Evolução em estágios pode usar a mesma ilustração em estados diferentes, do apagado ao vivo.
+- Quando um exemplo do guia e a regra escrita divergirem, vale a regra escrita.
+- Movimento, só em deck HTML apresentado ao vivo e quando o usuário pedir ou o deck já tiver: inclua `assets/deheat-motion.js` e marque com `data-m`. Ordem: textura, título, apoio, detalhe. No máximo cinco elementos por slide; tabela e parágrafo longo ficam parados. Nunca escreva animação própria (giro, quique, zoom, letra a letra).
+
+## Índice das referências
+
+**Marca**
+
+- `references/marca-como-usar.md` · Como usar este guia [Em decisão]. Para quem monta uma peça, para quem escreve, para quem aprova e para a IA. E o que fazer quando a regra não cobre o caso.
+- `references/marca-posicionamento.md` · Posicionamento [Em decisão]. Categoria, papel, promessa e assinatura. O que a DeHeat é e o que ela não faz.
+- `references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
+- `references/marca-palavras-proibidas.md` · Palavras proibidas [Em decisão]. O que a marca nunca escreve, e por quê.
+- `references/marca-submarcas.md` · Submarcas e parceria [Em decisão]. Como assinar produto, método e comunidade, e como o logo fica ao lado de outra marca.
+
+**Fundamentos**
+
+- `references/fundamentos-logo.md` · Logo [Em decisão]. Anatomia, versões por fundo, área de não-interferência, redução e usos proibidos.
+- `references/fundamentos-simbolo.md` · Símbolo [Pronto]. Quando o símbolo aparece sozinho e como ele vira imagem.
+- `references/fundamentos-cor.md` · Cor [Em decisão]. Paleta institucional, fundos, escala tonal e as cores de temperatura.
+- `references/fundamentos-tipografia.md` · Tipografia [Em decisão]. DM Sans em tudo, DM Mono no dado e no rótulo.
+- `references/fundamentos-grid-e-composicao.md` · Grid e composição [A fazer]. Margem, grade e zonas de conteúdo, em proporção, para slide, post e vídeo.
+- `references/fundamentos-imagem.md` · Imagem [Em decisão]. O que qualifica uma foto para a marca, e quando a peça é tipográfica.
+- `references/fundamentos-texturas.md` · Fundo térmico [Em decisão]. A textura da marca. Um mapa de temperatura em pixel, do frio ao quente.
+- `references/fundamentos-movimento.md` · Movimento [Em decisão]. Como a marca se move no site e em vídeo. O calor sobe, o pixel fica nítido, uma coisa de cada vez.
+- `references/fundamentos-o-numero.md` · O número [Pronto]. O número vem antes do gráfico, e diz de onde veio.
+- `references/fundamentos-tabela-e-grafico.md` · Tabela e gráfico [Em decisão]. Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
+- `references/fundamentos-icones.md` · Ícones [Em decisão]. Família, traço e como o ícone entra junto de um dado.
+- `references/fundamentos-ilustracao.md` · Ilustração e diagrama [Em decisão]. Biblioteca própria de equipamentos térmicos, em traço isométrico.
+
+**Registros**
+
+- `references/registros-registros.md` · Os três registros [Em decisão]. Cada peça usa um só. O registro decide cor, peso, densidade e respiro.
+
+**Aplicações**
+
+- `references/aplicacoes-que-formato-usar.md` · Que formato usar [Em decisão]. Do que você quer comunicar até o elemento e o layout. O primeiro passo de qualquer peça.
+- `references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com quatro variações cada.
+- `references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Em decisão]. As regras que valem pra todo slide de um deck, do alinhamento ao número da página.
+- `references/aplicacoes-deck-comercial.md` · Deck comercial [Em decisão]. A apresentação de reunião e a de e-mail.
+- `references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
+- `references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.
+- `references/aplicacoes-post-instagram.md` · Post e carrossel [A fazer]. 1080×1350, capa, miolo e fechamento.
+- `references/aplicacoes-linkedin.md` · LinkedIn [Em decisão]. Post, capa dos sócios e artigo.
+- `references/aplicacoes-video-e-curso.md` · Vídeo e curso [A fazer]. Abertura, crédito de fala, cartela de dado e encerramento.
+- `references/aplicacoes-site.md` · Site [Em decisão]. Como o site herda o sistema. A ordem da história e o registro de Clareza.
+
+**Recursos**
+
+- `references/recursos-downloads.md` · Downloads [A fazer]. Logo, símbolo, fontes e templates.
+- `references/recursos-gerador.md` · Gerador de textura e imagem [Em decisão]. Escolha o formato, a cor e o modelo, escreva o texto e baixe o arquivo pronto.
+- `references/recursos-tokens.md` · Tokens [A fazer]. Cor e tipografia em JSON, para dev, ferramenta e IA.
+- `references/recursos-ia.md` · Guia para IA [Em decisão]. O kit da marca pra qualquer IA. Um link, um zip ou a skill do Claude, e o que a IA nunca decide sozinha.
+
+**Governança**
+
+- `references/governanca-quem-aprova.md` · Quem aprova o quê [Pronto]. Aprovação por tipo de risco, não por tipo de peça. E o checklist antes de publicar.
+
+## Checklist antes de entregar
+
+- [ ] Cada parte tem um objetivo e o elemento certo pra ele
+- [ ] Só cores dos tokens, com o azul presente
+- [ ] DM Sans e DM Mono, mono só em dado e rótulo
+- [ ] Logo do arquivo, na versão certa pro fundo, com a área livre
+- [ ] Em deck: textura em no máximo metade dos slides, número de página no canto inferior direito, sem cabeçalho repetido
+- [ ] Número antes do gráfico, com o selo de origem (medido, simulado ou estimado), e nenhum número inventado
+- [ ] Tabela sem caixa e gráfico com uma série em destaque
+- [ ] Nenhuma palavra proibida, e o texto passa nos três testes do conselheiro (`references/marca-personalidade-e-tom.md`)
+- [ ] O que ficou marcado pro usuário preencher está listado na resposta
+
+## Todos os arquivos
+
+- assets/deheat-motion.js
+- assets/fontes/DMMono-Medium.ttf
+- assets/fontes/DMMono-Regular.ttf
+- assets/fontes/DMSans.ttf
+- assets/fontes/OFL.txt
+- assets/icones/chart-line-up.svg
+- assets/icones/clock.svg
+- assets/icones/currency-circle-dollar.svg
+- assets/icones/drop.svg
+- assets/icones/factory.svg
+- assets/icones/fan.svg
+- assets/icones/fire.svg
+- assets/icones/gauge.svg
+- assets/icones/hospital.svg
+- assets/icones/lightning.svg
+- assets/icones/magnifying-glass.svg
+- assets/icones/pipe.svg
+- assets/icones/seal-check.svg
+- assets/icones/snowflake.svg
+- assets/icones/thermometer-cold.svg
+- assets/icones/thermometer-hot.svg
+- assets/icones/wind.svg
+- assets/icones/wrench.svg
+- assets/ilustracao/bomba-de-calor--aquecendo-escuro-limpo.svg
+- assets/ilustracao/bomba-de-calor--aquecendo-limpo.svg
+- assets/ilustracao/bomba-de-calor--inativa-escuro-limpo.svg
+- assets/ilustracao/bomba-de-calor--inativa-limpo.svg
+- assets/ilustracao/bomba-de-calor--padrao-escuro-limpo.svg
+- assets/ilustracao/bomba-de-calor--padrao-limpo.svg
+- assets/ilustracao/bomba-de-calor--resfriando-escuro-limpo.svg
+- assets/ilustracao/bomba-de-calor--resfriando-limpo.svg
+- assets/ilustracao/trocador-de-placas--em-operacao.svg
+- assets/logo/logo-horizontal-3cores-rente.png
+- assets/logo/logo-horizontal-3cores-rente.svg
+- assets/logo/logo-horizontal-branco-protegido.png
+- assets/logo/logo-horizontal-branco-protegido.svg
+- assets/logo/logo-horizontal-branco-rente.png
+- assets/logo/logo-horizontal-branco-rente.svg
+- assets/logo/logo-horizontal-protegido.png
+- assets/logo/logo-horizontal-protegido.svg
+- assets/logo/logo-horizontal-rente.png
+- assets/logo/logo-horizontal-rente.svg
+- assets/logo/logo-vertical-rente.png
+- assets/logo/logo-vertical-rente.svg
+- assets/logo/simbolo-branco.png
+- assets/logo/simbolo-branco.svg
+- assets/logo/simbolo.png
+- assets/logo/simbolo.svg
+- assets/termico.js
+- assets/texturas/textura-frio-16x9.png
+- assets/texturas/textura-quente-16x9.png
+- assets/texturas/textura-temp-16x9.png
+- assets/texturas/textura-temp-4x5.png
+- assets/texturas/textura-temp-9x16.png
+- assets/texturas/textura-temp-a4.png
+- assets/texturas/textura-temp-painel-1x1.png
+- assets/texturas/textura-temp-vale-16x9.png
+- assets/tokens.json

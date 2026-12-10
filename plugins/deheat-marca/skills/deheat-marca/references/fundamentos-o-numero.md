@@ -56,12 +56,12 @@ Os outros modelos de slide e post estão em [Variações de layout](https://dehe
 
 ## Selo de origem
 
-Resultado medido num projeto e potencial estimado num estudo são coisas diferentes, e o leitor precisa saber qual é qual. O selo de origem diz isso ao lado do número. Ele usa o pixel da textura: quanto mais firme o dado, mais cheio o quadrado.
+Resultado medido num projeto e potencial calculado num estudo são coisas diferentes, e o leitor precisa saber qual é qual. O selo de origem diz isso ao lado do número. Ele usa o pixel da textura: quanto mais firme o dado, mais cheio o quadrado.
 
 | Selo | Quando usar |
 | --- | --- |
 | Medido, quadrado cheio | Saiu de medição no projeto, depois da entrega. É o número de case |
-| Simulado, quadrado em xadrez | Saiu de modelo ou simulação com os dados do cliente. É o número de estudo e de proposta |
+| Simulado, quadrado em xadrez | Saiu de modelo ou simulação com os dados do cliente. É o número de estudo e de proposta. Na dúvida entre simulado e estimado, pergunte a quem fez a conta |
 | Estimado, quadrado em contorno | Conta de referência, com premissa de mercado. Dimensiona a conversa, não promete |
 
 - Vale pra número de resultado: economia, redução de consumo ou de emissão, payback, ganho de eficiência.

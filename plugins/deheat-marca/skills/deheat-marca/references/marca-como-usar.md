@@ -15,7 +15,7 @@ Este guia é a fonte única da marca DeHeat. Cada página traz a regra, o porqu�
 
 ## Pra montar com IA
 
-Instale a skill da marca ou cole o link do guia na conversa. O passo a passo está em [Guia para IA](https://deheat-sistema.vercel.app/recursos/ia/).
+Cole o link do kit da marca no começo da conversa, em qualquer IA. O passo a passo está em [Guia para IA](https://deheat-sistema.vercel.app/recursos/ia/).
 
 ## Pra quem escreve
 

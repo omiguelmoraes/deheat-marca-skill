@@ -5,7 +5,7 @@ description: Aplica a identidade visual e o tom da DeHeat em apresentações, pr
 
 # DeHeat · marca
 
-Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app), gerado em 09/12/2026. O guia online é a fonte. Se o usuário disser que uma regra mudou, vale o que ele disser e o guia online.
+Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app), gerado em 10/12/2026. O guia online é a fonte. Se o usuário disser que uma regra mudou, vale o que ele disser e o guia online.
 
 ## Como trabalhar
 
@@ -32,12 +32,13 @@ Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app)
 | `assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro |
 | `assets/icones/` | ícones Phosphor Light em SVG, os mais usados pela marca |
 | `assets/termico.js` | o script que desenha o fundo térmico em HTML |
-| `assets/fontes/` | DM Sans (variável) e DM Mono, licença aberta. Registre ao gerar imagem ou PDF. Em PPTX e DOCX, defina a fonte pelo nome "DM Sans" e "DM Mono" |
+| `assets/texturas/` | o fundo térmico pronto em PNG, por formato e cor: `temp` (padrão), `frio`, `quente`; 16:9, 4:5, 9:16, A4 e quadrado pra painel. Use em PowerPoint, Word, PDF e imagem |
+| `assets/fontes/` | DM Sans (variável) e DM Mono, licença aberta. Registre ao gerar imagem ou PDF. Em PPTX e DOCX, defina a fonte pelo nome "DM Sans" e "DM Mono". Em HTML, carregue as duas do Google Fonts |
 
 O fundo térmico é em pixel e nunca é desenhado à mão nem imitado com gradiente.
 
-- Peça em HTML: use `assets/termico.js`. Um `<canvas data-t data-campo="encosta" data-ramp="temp" data-g="14">` dentro de um bloco com tamanho definido já desenha a textura. Formas em `data-campo`: `encosta`, `grad`, `vale`, `pico`, `tex`, `lateral`, `faixa`, `mancha`. Rampas em `data-ramp`: `temp`, `frio`, `quente`. `data-flip="x"` espelha.
-- Peça em PowerPoint, Word ou imagem: gere a textura em PNG a partir do mesmo script (renderize o canvas num navegador sem interface) ou peça ao usuário o arquivo do gerador, https://deheat-sistema.vercel.app/recursos/gerador/. Sem nenhum dos dois, use fundo azul 900 liso e avise onde a textura entra.
+- Peça em HTML: use `assets/termico.js`. Um `<canvas data-t data-campo="encosta" data-ramp="temp" data-g="14">` dentro de um bloco com tamanho definido já desenha a textura. Formas em `data-campo`: `encosta`, `grad`, `vale`, `pico`, `tex`, `lateral`, `faixa`, `mancha`. Rampas em `data-ramp`: `temp`, `frio`, `quente`. `data-flip="x"` espelha. O script também pode ser carregado direto de https://deheat-sistema.vercel.app/kit/assets/termico.js.
+- Peça em PowerPoint, Word, PDF ou imagem: use o PNG pronto de `assets/texturas/` no formato da peça, recortado (cover) quando o painel não for o formato inteiro. Pra outra forma ou cor, peça ao usuário o arquivo do gerador, https://deheat-sistema.vercel.app/recursos/gerador/. Nunca troque a textura por gradiente.
 
 ## Valores de bolso
 
@@ -55,7 +56,7 @@ O fundo térmico é em pixel e nunca é desenhado à mão nem imitado com gradie
 
 Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qualquer apresentação.
 
-- Mantenha o formato do material de origem. Apresentação é 16:9, mesmo sendo proposta.
+- O formato é o de uso, não o de origem. Vai ser apresentado: 16:9, mesmo sendo proposta. Vai ser lido ou impresso (proposta enviada, leave behind, relatório, contrato): A4 em pé, como em `references/aplicacoes-proposta.md`.
 - Textura em no máximo metade dos slides: capa, fechamento, número, frase, placas. Lista longa, etapas, tabela e matriz ficam lisas.
 - Capa com texto à esquerda e textura à direita. Palavra-chave em pill, não em eyebrow.
 - Título centralizado em composição simétrica, à esquerda nas outras.
@@ -119,7 +120,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - `references/recursos-downloads.md` · Downloads [A fazer]. Logo, símbolo, fontes e templates.
 - `references/recursos-gerador.md` · Gerador de textura e imagem [Em decisão]. Escolha o formato, a cor e o modelo, escreva o texto e baixe o arquivo pronto.
 - `references/recursos-tokens.md` · Tokens [A fazer]. Cor e tipografia em JSON, para dev, ferramenta e IA.
-- `references/recursos-ia.md` · Guia para IA [Em decisão]. Três jeitos de pôr a marca dentro do Claude e do ChatGPT, e o que a IA nunca decide sozinha.
+- `references/recursos-ia.md` · Guia para IA [Em decisão]. O kit da marca pra qualquer IA. Um link, um zip ou a skill do Claude, e o que a IA nunca decide sozinha.
 
 **Governança**
 
