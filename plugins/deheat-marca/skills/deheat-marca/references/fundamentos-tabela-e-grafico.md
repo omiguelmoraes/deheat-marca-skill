@@ -1,6 +1,6 @@
 # Tabela e gráfico
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/fundamentos/tabela-e-grafico/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/tabela-e-grafico/
 
 Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
 

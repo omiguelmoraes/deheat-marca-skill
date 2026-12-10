@@ -1,6 +1,6 @@
 # Grid e composição
 
-Status: A fazer · No guia: https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/
 
 Margem, grade e zonas de conteúdo, em proporção, para slide, post e vídeo.
 

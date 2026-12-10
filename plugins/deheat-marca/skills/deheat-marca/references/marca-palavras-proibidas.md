@@ -1,6 +1,6 @@
 # Palavras proibidas
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/marca/palavras-proibidas/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/marca/palavras-proibidas/
 
 O que a marca nunca escreve, e por quê.
 

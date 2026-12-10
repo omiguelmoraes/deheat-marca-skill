@@ -1,6 +1,6 @@
 # Como usar este guia
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/marca/como-usar/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/marca/como-usar/
 
 Para quem monta uma peça, para quem escreve, para quem aprova e para a IA. E o que fazer quando a regra não cobre o caso.
 

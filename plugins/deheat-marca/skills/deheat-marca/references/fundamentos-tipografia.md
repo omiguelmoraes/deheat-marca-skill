@@ -1,6 +1,6 @@
 # Tipografia
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/fundamentos/tipografia/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/tipografia/
 
 DM Sans em tudo, DM Mono no dado e no rótulo.
 

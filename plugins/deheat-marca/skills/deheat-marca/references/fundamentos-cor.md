@@ -1,6 +1,6 @@
 # Cor
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/fundamentos/cor/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/cor/
 
 Paleta institucional, fundos, escala tonal e as cores de temperatura.
 

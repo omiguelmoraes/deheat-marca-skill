@@ -94,10 +94,10 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 
 **Marca**
 
-- `references/marca-como-usar.md` · Como usar este guia [Em decisão]. Para quem monta uma peça, para quem escreve, para quem aprova e para a IA. E o que fazer quando a regra não cobre o caso.
+- `references/marca-como-usar.md` · Como usar este guia [Pronto]. Para quem monta uma peça, para quem escreve, para quem aprova e para a IA. E o que fazer quando a regra não cobre o caso.
 - `references/marca-posicionamento.md` · Posicionamento [Em decisão]. Categoria, papel, promessa e assinatura. O que a DeHeat é e o que ela não faz.
 - `references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
-- `references/marca-palavras-proibidas.md` · Palavras proibidas [Em decisão]. O que a marca nunca escreve, e por quê.
+- `references/marca-palavras-proibidas.md` · Palavras proibidas [Pronto]. O que a marca nunca escreve, e por quê.
 - `references/marca-submarcas.md` · Submarcas e parceria [Em decisão]. Como assinar produto, método e comunidade, e como o logo fica ao lado de outra marca.
 - `references/marca-contatos.md` · Contatos [Pronto]. Site, e-mail e LinkedIn da DeHeat e de quem apresenta. É o que entra no fechamento, na assinatura e no rodapé.
 
@@ -105,14 +105,14 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 
 - `references/fundamentos-logo.md` · Logo [Em decisão]. Anatomia, versões por fundo, área de não-interferência, redução e usos proibidos.
 - `references/fundamentos-simbolo.md` · Símbolo [Pronto]. Quando o símbolo aparece sozinho e como ele vira imagem.
-- `references/fundamentos-cor.md` · Cor [Em decisão]. Paleta institucional, fundos, escala tonal e as cores de temperatura.
-- `references/fundamentos-tipografia.md` · Tipografia [Em decisão]. DM Sans em tudo, DM Mono no dado e no rótulo.
-- `references/fundamentos-grid-e-composicao.md` · Grid e composição [A fazer]. Margem, grade e zonas de conteúdo, em proporção, para slide, post e vídeo.
+- `references/fundamentos-cor.md` · Cor [Pronto]. Paleta institucional, fundos, escala tonal e as cores de temperatura.
+- `references/fundamentos-tipografia.md` · Tipografia [Pronto]. DM Sans em tudo, DM Mono no dado e no rótulo.
+- `references/fundamentos-grid-e-composicao.md` · Grid e composição [Pronto]. Margem, grade e zonas de conteúdo, em proporção, para slide, post e vídeo.
 - `references/fundamentos-imagem.md` · Imagem [Em decisão]. O que qualifica uma foto para a marca, e quando a peça é tipográfica.
-- `references/fundamentos-texturas.md` · Fundo térmico [Em decisão]. A textura da marca. Um mapa de temperatura em pixel, do frio ao quente.
+- `references/fundamentos-texturas.md` · Fundo térmico [Pronto]. A textura da marca. Um mapa de temperatura em pixel, do frio ao quente.
 - `references/fundamentos-movimento.md` · Movimento [Em decisão]. Como a marca se move no site e em vídeo. O calor sobe, o pixel fica nítido, uma coisa de cada vez.
 - `references/fundamentos-o-numero.md` · O número [Pronto]. O número vem antes do gráfico, e diz de onde veio.
-- `references/fundamentos-tabela-e-grafico.md` · Tabela e gráfico [Em decisão]. Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
+- `references/fundamentos-tabela-e-grafico.md` · Tabela e gráfico [Pronto]. Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
 - `references/fundamentos-icones.md` · Ícones [Em decisão]. Família, traço e como o ícone entra junto de um dado.
 - `references/fundamentos-ilustracao.md` · Ilustração e diagrama [Em decisão]. Biblioteca própria de equipamentos térmicos, em traço isométrico.
 
@@ -124,7 +124,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 
 - `references/aplicacoes-que-formato-usar.md` · Que formato usar [Em decisão]. Do que você quer comunicar até o elemento e o layout. O primeiro passo de qualquer peça.
 - `references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com quatro variações cada.
-- `references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Em decisão]. As regras que valem pra todo slide de um deck, do alinhamento ao número da página.
+- `references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Pronto]. As regras que valem pra todo slide de um deck, do alinhamento ao número da página.
 - `references/aplicacoes-deck-comercial.md` · Deck comercial [Em decisão]. A apresentação de reunião e a de e-mail.
 - `references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
 - `references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.

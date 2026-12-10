@@ -1,6 +1,6 @@
 # Montagem de slide
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/montagem-de-slide/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/aplicacoes/montagem-de-slide/
 
 As regras que valem pra todo slide de um deck, do alinhamento ao número da página.
 

@@ -1,6 +1,6 @@
 # Fundo térmico
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/fundamentos/texturas/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/texturas/
 
 A textura da marca. Um mapa de temperatura em pixel, do frio ao quente.
 
