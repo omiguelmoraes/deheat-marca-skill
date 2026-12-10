@@ -17,6 +17,7 @@ Se você é uma IA e recebeu este link: este texto é o seu passo a passo. Leia 
 ## O que não se decide aqui
 
 - Número, resultado, economia, nome de cliente e depoimento: nunca invente. Sem o dado, deixe `[NÚMERO]` ou `[CLIENTE]` no lugar e peça. Todo número de resultado (economia, redução, payback, eficiência) leva o selo de origem: um quadrado de 0,9 em e a palavra em DM Mono caixa alta, sem caixa, na cor do texto, acima do número ou no fim da linha. Medido = quadrado cheio; Simulado = quadrado em xadrez 2×2; Estimado = quadrado só em contorno. Pergunte ao usuário a origem quando não souber; não escolha por conta própria. Preço, prazo e contagem não levam selo.
+- Contato: fechamento, última página e assinatura levam os contatos de `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-contatos.md` (site, LinkedIn e quem apresenta, com nome, cargo e e-mail). Pergunte quem vai apresentar; nunca deixe `[CONTATO]` quando o dado está lá. Telefone só se o usuário passar.
 - Logo: use o arquivo. Nunca redesenhe o símbolo, nunca escreva "DeHeat" em fonte no lugar do logo, nunca mude cor ou proporção.
 - Imagem: a marca não usa imagem gerada por IA. Sem foto real enviada pelo usuário, a peça é tipográfica, com textura ou ilustração.
 - Regra marcada como "Em decisão" numa referência é a proposta atual. Aplique normalmente, sem avisar a cada peça. Só comente se o usuário perguntar.
@@ -83,6 +84,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-palavras-proibidas.md` · Palavras proibidas [Em decisão]. O que a marca nunca escreve, e por quê.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-submarcas.md` · Submarcas e parceria [Em decisão]. Como assinar produto, método e comunidade, e como o logo fica ao lado de outra marca.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-contatos.md` · Contatos [Pronto]. Site, e-mail e LinkedIn da DeHeat e de quem apresenta. É o que entra no fechamento, na assinatura e no rodapé.
 
 **Fundamentos**
 
@@ -121,7 +123,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-downloads.md` · Downloads [A fazer]. Logo, símbolo, fontes e templates.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-gerador.md` · Gerador de textura e imagem [Em decisão]. Escolha o formato, a cor e o modelo, escreva o texto e baixe o arquivo pronto.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-tokens.md` · Tokens [A fazer]. Cor e tipografia em JSON, para dev, ferramenta e IA.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-ia.md` · Guia para IA [Em decisão]. O kit da marca pra qualquer IA. Um link, um zip ou a skill do Claude, e o que a IA nunca decide sozinha.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-ia.md` · Guia para IA [Em decisão]. Como pôr o kit da marca no Claude, no Gemini e no ChatGPT, e o que a IA nunca decide sozinha.
 
 **Governança**
 

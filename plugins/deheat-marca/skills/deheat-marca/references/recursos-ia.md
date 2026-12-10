@@ -2,46 +2,42 @@
 
 Status: Em decisão · No guia: https://deheat-sistema.vercel.app/recursos/ia/
 
-O kit da marca pra qualquer IA. Um link, um zip ou a skill do Claude, e o que a IA nunca decide sozinha.
+Como pôr o kit da marca no Claude, no Gemini e no ChatGPT, e o que a IA nunca decide sozinha.
 
-A IA só acerta a marca quando recebe a regra antes do pedido. O kit da marca junta o passo a passo, as regras e os arquivos (logo, fontes, textura pronta, ícones e ilustrações) e funciona em qualquer IA: ChatGPT, Claude, Gemini ou a que você já usa.
+A IA só acerta a marca quando recebe a regra antes do pedido. O kit da marca junta o passo a passo, as regras e os arquivos (logo, fontes, textura pronta, ícones e ilustrações). Cada IA recebe o kit de um jeito, e em todas é uma vez só.
 
-| Jeito | Serve pra | Esforço |
+| Você usa | Como instalar | Quando o guia muda |
 | --- | --- | --- |
-| Colar o link | qualquer IA, a qualquer momento | uma frase por conversa |
-| Enviar o kit em zip | PowerPoint, Word e PDF, quando a IA não acessa a internet | um arquivo por conversa ou projeto |
-| Instalar no Claude | quem usa o Claude todo dia | 2 minutos, uma vez |
+| Claude | adicionar o kit pelo GitHub, em 2 minutos | atualiza sozinho |
+| Gemini | enviar a pasta da skill, em 2 minutos | enviar a pasta de novo |
+| ChatGPT ou outra IA | enviar o kit em zip na conversa ou num projeto | enviar o zip de novo |
 
-## Colar o link
+Depois de instalar, é só pedir como pediria a qualquer pessoa: "monta um deck de 5 slides apresentando a DeHeat". A IA lista o objetivo de cada slide, espera o seu ok e monta.
 
-Comece a conversa com esta frase, antes do pedido:
-
-```
-Antes de qualquer coisa, leia https://github.com/omiguelmoraes/deheat-marca-skill inteiro e siga o passo a passo. É o kit da marca da DeHeat.
-```
-
-O link abre no ChatGPT, no Gemini e no Claude. O texto traz o passo a passo e o endereço de cada arquivo. Em peça HTML, a IA puxa o logo, as fontes e a textura direto desses endereços. É o caminho mais simples e o que todo mundo deve usar primeiro.
-
-## Enviar o kit em zip
-
-Pra gerar PowerPoint, Word ou PDF, a maioria das IAs monta o arquivo num ambiente que não acessa a internet. Aí ela precisa do logo e da fonte em mãos.
-
-1. Baixe o [kit da marca em zip](https://deheat-sistema.vercel.app/skill/deheat-marca.zip).
-2. Envie o zip na conversa junto com a frase: "Use o kit da marca da DeHeat. Comece pelo LEIA-PRIMEIRO.md."
-3. Pra não repetir, deixe o zip fixo onde a sua IA guarda arquivos: num Projeto do ChatGPT ou do Claude, ou num Gem do Gemini, com a mesma frase nas instruções.
-
-Quando o guia mudar, baixe o zip de novo. A data de geração está no começo do LEIA-PRIMEIRO.
-
-## Instalar no Claude
-
-No Claude, o kit pode virar uma skill que ele usa sozinho sempre que o pedido for da DeHeat, e que se atualiza quando o guia muda.
+## Claude
 
 1. No Claude, abra **Personalizar**, depois **Plugins**.
 2. Escolha **Adicionar** e **Adicionar marketplace**, e cole `https://github.com/omiguelmoraes/deheat-marca-skill`. Não precisa de conta no GitHub.
 3. Instale o plugin **deheat-marca** e deixe a sincronização automática ligada.
 4. Em **Configurações**, **Recursos**, deixe ligada a execução de código e criação de arquivos.
 
-> **Por quê:** É um kit só, e não um por IA ou por tipo de peça. As regras, os arquivos e o passo a passo são os mesmos no link, no zip e na skill do Claude, e saem destas páginas a cada atualização do guia.
+Se a opção de plugin não aparecer, baixe o [kit em zip](https://deheat-sistema.vercel.app/skill/deheat-marca.zip) e envie em **Personalizar**, **Skills**, **Adicionar**, **Enviar skill**.
+
+## Gemini
+
+1. Baixe a [skill pro Gemini](https://deheat-sistema.vercel.app/skill/deheat-marca-gemini.zip) e descompacte. Sai uma pasta chamada `deheat-marca`.
+2. No Gemini, abra **Skills**, **Create**, **Upload skill**.
+3. Escolha **folder** e selecione a pasta `deheat-marca` inteira.
+
+Quando o guia mudar, remova a skill e envie a pasta nova. A data da versão está no começo do `SKILL.md`.
+
+## ChatGPT e outras IAs
+
+1. Baixe o [kit em zip](https://deheat-sistema.vercel.app/skill/deheat-marca.zip).
+2. Envie o zip na conversa junto com a frase: "Use o kit da marca da DeHeat. Comece pelo LEIA-PRIMEIRO.md."
+3. Pra não repetir, deixe o zip fixo onde a sua IA guarda arquivos, como um Projeto do ChatGPT, com a mesma frase nas instruções.
+
+> **Por quê:** É um kit só, e não um por IA ou por tipo de peça. As regras, os arquivos e o passo a passo são os mesmos no Claude, no Gemini e no zip, e saem destas páginas a cada atualização do guia. Colar só um link na conversa não funciona: o ChatGPT e o Gemini não abrem o endereço.
 
 ## Como pedir
 
