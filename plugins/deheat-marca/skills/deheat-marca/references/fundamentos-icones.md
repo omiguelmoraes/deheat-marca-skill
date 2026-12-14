@@ -1,6 +1,6 @@
 # Ícones
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/fundamentos/icones/
+Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/icones/
 
 Família, traço e como o ícone entra junto de um dado.
 
@@ -50,5 +50,3 @@ Cada lente da governança de ativos térmicos tem um ícone fixo. Sempre o mesmo
 | Sustentabilidade | folha | `leaf` |
 
 Até a decisão das cores, o ícone e o nome vão na cor do texto, sem cor própria por lente.
-
-> **Em decisão (proposta atual, pode mudar):** Em definição: confirmar os quatro ícones das lentes e a lista de ícones da oferta.

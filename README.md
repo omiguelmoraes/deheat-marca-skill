@@ -112,7 +112,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/fundamentos-movimento.md` · Movimento [Em decisão]. Como a marca se move no site e em vídeo. O calor sobe, o pixel fica nítido, uma coisa de cada vez.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/fundamentos-o-numero.md` · O número [Pronto]. O número vem antes do gráfico, e diz de onde veio.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/fundamentos-tabela-e-grafico.md` · Tabela e gráfico [Pronto]. Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/fundamentos-icones.md` · Ícones [Em decisão]. Família, traço e como o ícone entra junto de um dado.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/fundamentos-icones.md` · Ícones [Pronto]. Família, traço e como o ícone entra junto de um dado.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/fundamentos-ilustracao.md` · Ilustração e diagrama [Em decisão]. Biblioteca própria de equipamentos térmicos, em traço isométrico.
 
 **Aplicações**

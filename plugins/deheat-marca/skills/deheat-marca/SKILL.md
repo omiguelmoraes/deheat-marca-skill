@@ -113,7 +113,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - `references/fundamentos-movimento.md` · Movimento [Em decisão]. Como a marca se move no site e em vídeo. O calor sobe, o pixel fica nítido, uma coisa de cada vez.
 - `references/fundamentos-o-numero.md` · O número [Pronto]. O número vem antes do gráfico, e diz de onde veio.
 - `references/fundamentos-tabela-e-grafico.md` · Tabela e gráfico [Pronto]. Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
-- `references/fundamentos-icones.md` · Ícones [Em decisão]. Família, traço e como o ícone entra junto de um dado.
+- `references/fundamentos-icones.md` · Ícones [Pronto]. Família, traço e como o ícone entra junto de um dado.
 - `references/fundamentos-ilustracao.md` · Ilustração e diagrama [Em decisão]. Biblioteca própria de equipamentos térmicos, em traço isométrico.
 
 **Aplicações**
