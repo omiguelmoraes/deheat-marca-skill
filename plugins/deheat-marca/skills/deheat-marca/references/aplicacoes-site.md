@@ -2,7 +2,7 @@
 
 Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/site/
 
-Como o site herda o sistema. A ordem da história e o registro de Clareza.
+Como o site herda o sistema. Página, botão, formulário e tela de produto.
 
 ## Exemplos
 

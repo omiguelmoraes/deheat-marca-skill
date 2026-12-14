@@ -95,8 +95,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-como-usar.md` · Primeiros passos [Pronto]. Dois testes de quinze minutos pra conhecer o guia usando. Depois, por onde entrar conforme o que você faz.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-posicionamento.md` · Posicionamento [Em decisão]. Categoria, papel, promessa e assinatura. O que a DeHeat é e o que ela não faz.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-registros.md` · Os três registros [Em decisão]. Cada peça usa um só. O registro decide cor, peso, densidade e respiro.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três tons de conversa e os três testes do conselheiro.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-palavras-proibidas.md` · Palavras proibidas [Pronto]. O que a marca nunca escreve, e por quê.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-submarcas.md` · Submarcas e parceria [Em decisão]. Como assinar produto, método e comunidade, e como o logo fica ao lado de outra marca.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-contatos.md` · Contatos [Pronto]. Site, e-mail e LinkedIn da DeHeat e de quem apresenta. É o que entra no fechamento, na assinatura e no rodapé.
@@ -126,7 +125,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-post-e-carrossel.md` · Post e carrossel [Em decisão]. Post, carrossel e capa da página, no LinkedIn e no Instagram.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-video-e-curso.md` · Vídeo e curso [Em decisão]. Abertura, crédito de fala, cartela de dado e encerramento.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-email.md` · E-mail e newsletter [Em decisão]. Newsletter, e-mail de campanha e assinatura, dentro do que o programa de e-mail mostra.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-site.md` · Site [Em decisão]. Como o site herda o sistema. A ordem da história e o registro de Clareza.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-site.md` · Site [Em decisão]. Como o site herda o sistema. Página, botão, formulário e tela de produto.
 
 **Recursos**
 

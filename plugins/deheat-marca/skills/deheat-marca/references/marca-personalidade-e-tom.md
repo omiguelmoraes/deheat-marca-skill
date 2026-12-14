@@ -2,7 +2,7 @@
 
 Status: Pronto · No guia: https://deheat-sistema.vercel.app/marca/personalidade-e-tom/
 
-Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
+Como a marca é, como fala e como é percebida. Os três tons de conversa e os três testes do conselheiro.
 
 ## Atributos
 
@@ -25,6 +25,18 @@ Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
 - nós decidimos por você
 - garantimos a economia
 - somos parceiros de confiança
+
+## Três tons de conversa
+
+Toda peça começa perguntando que conversa é aquela. Cada peça usa um tom só.
+
+| | Clareza | Inconformismo | Causa e comunidade |
+|---|---|---|---|
+| Como é | limpa, organizada, precisa, com respiro | afiada, contraste forte, frase curta | clara, humana, otimista sem euforia |
+| O que se sente | alívio | energia | acolhimento |
+| Onde vale | site, apresentação, proposta, relatório, educacional. É o padrão | crença, opinião, pauta contra o status quo. Exceção pontual | comunidade, bastidor, marca empregadora, sustentabilidade |
+
+O tom muda o texto, não a cor. A cor da peça segue [Cor](https://deheat-sistema.vercel.app/fundamentos/cor/) e o [fundo térmico](https://deheat-sistema.vercel.app/fundamentos/texturas/) em qualquer um dos três.
 
 ## Os três testes
 

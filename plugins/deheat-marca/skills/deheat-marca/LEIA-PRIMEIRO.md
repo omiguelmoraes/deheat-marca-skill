@@ -93,8 +93,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 
 - `references/marca-como-usar.md` · Primeiros passos [Pronto]. Dois testes de quinze minutos pra conhecer o guia usando. Depois, por onde entrar conforme o que você faz.
 - `references/marca-posicionamento.md` · Posicionamento [Em decisão]. Categoria, papel, promessa e assinatura. O que a DeHeat é e o que ela não faz.
-- `references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
-- `references/marca-registros.md` · Os três registros [Em decisão]. Cada peça usa um só. O registro decide cor, peso, densidade e respiro.
+- `references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três tons de conversa e os três testes do conselheiro.
 - `references/marca-palavras-proibidas.md` · Palavras proibidas [Pronto]. O que a marca nunca escreve, e por quê.
 - `references/marca-submarcas.md` · Submarcas e parceria [Em decisão]. Como assinar produto, método e comunidade, e como o logo fica ao lado de outra marca.
 - `references/marca-contatos.md` · Contatos [Pronto]. Site, e-mail e LinkedIn da DeHeat e de quem apresenta. É o que entra no fechamento, na assinatura e no rodapé.
@@ -124,7 +123,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - `references/aplicacoes-post-e-carrossel.md` · Post e carrossel [Em decisão]. Post, carrossel e capa da página, no LinkedIn e no Instagram.
 - `references/aplicacoes-video-e-curso.md` · Vídeo e curso [Em decisão]. Abertura, crédito de fala, cartela de dado e encerramento.
 - `references/aplicacoes-email.md` · E-mail e newsletter [Em decisão]. Newsletter, e-mail de campanha e assinatura, dentro do que o programa de e-mail mostra.
-- `references/aplicacoes-site.md` · Site [Em decisão]. Como o site herda o sistema. A ordem da história e o registro de Clareza.
+- `references/aplicacoes-site.md` · Site [Em decisão]. Como o site herda o sistema. Página, botão, formulário e tela de produto.
 
 **Recursos**
 
