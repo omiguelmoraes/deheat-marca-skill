@@ -2,9 +2,9 @@
 
 Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/
 
-Oito modelos de slide e post, com quatro variações cada.
+Oito modelos de slide e post, com cinco variações cada.
 
-Oito modelos pro dia a dia, cada um com quatro variações. A regra de cada modelo diz quanto de textura entra conforme o conteúdo cresce. Pra escolher o modelo, comece por [Que formato usar](https://deheat-sistema.vercel.app/aplicacoes/que-formato-usar/).
+Oito modelos pro dia a dia, cada um com cinco variações. A regra de cada modelo diz quanto de textura entra conforme o conteúdo cresce. Pra escolher o modelo, comece por [Que formato usar](https://deheat-sistema.vercel.app/aplicacoes/que-formato-usar/).
 
 ## Slide · um número em destaque
 
@@ -38,4 +38,4 @@ A textura divide o espaço com foto, ícone e ilustração. O texto segue o mesm
 
 A régua é fina e fica junto do texto. A textura acompanha em painel ou faixa.
 
-> **Em decisão (proposta atual, pode mudar):** Estes modelos ainda não são template. Em definição: um elemento de cor pros layouts de imagem em fundo branco, sem textura.
+> **Em decisão (proposta atual, pode mudar):** Estes modelos ainda não são template. Em definição: um elemento de cor pros layouts de imagem em fundo branco, sem textura, como uma linha ou a régua em divisória.

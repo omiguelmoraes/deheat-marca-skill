@@ -16,6 +16,39 @@ A DeHeat tem uma biblioteca própria de equipamentos térmicos, desenhada em tra
 - A cor de temperatura é o único gradiente da ilustração, e ela guia o olhar.
 - Sem sombra realista e sem 3D. A linguagem é chapada.
 
+## A biblioteca
+
+Três peças já têm os quatro estados e as conexões desenhadas, e são as que entram em diagrama.
+
+- Exemplo no guia: Bomba de calor
+- Exemplo no guia: Tanque
+- Exemplo no guia: Trocador de placas
+
+As outras existem no estado padrão, em fundo claro, ainda sem conexão. O arquivo delas termina em `--solta`. Entram sozinhas, em capa, slide de equipamento e post, e não são ligadas em diagrama.
+
+- Exemplo no guia: Caldeira
+- Exemplo no guia: Queimador
+- Exemplo no guia: Desaerador
+- Exemplo no guia: Coletor de vapor
+- Exemplo no guia: Purgador
+- Exemplo no guia: Trocador casco e tubo
+- Exemplo no guia: Chiller a ar
+- Exemplo no guia: Chiller a água
+- Exemplo no guia: Torre de resfriamento
+- Exemplo no guia: Termoacumulação
+- Exemplo no guia: AHU
+- Exemplo no guia: Fancoil
+- Exemplo no guia: Bomba
+- Exemplo no guia: Compressor
+- Exemplo no guia: Válvula
+- Exemplo no guia: Coletor solar
+- Exemplo no guia: Sensor
+- Exemplo no guia: Medidor
+- Exemplo no guia: Painel de dados
+- Exemplo no guia: Quadro elétrico
+- Exemplo no guia: Processo industrial
+- Exemplo no guia: Edifício comercial
+
 ## Quatro estados por peça
 
 Cada peça existe em quatro estados de cor, em fundo claro e em fundo escuro.
@@ -60,6 +93,8 @@ Três leituras da mesma cena: o sistema inteiro, o modo guiado (o resto apaga, u
 
 ## Quando a peça não existe
 
-Caldeira, chiller, torre de resfriamento, purgador e rede de vapor ainda não estão na biblioteca. Até entrarem, o equipamento aparece pelo nome em texto, ou pela peça mais próxima que exista, e a ilustração fica como pendência. Não se desenha a peça nem se troca por ícone.
+Se o equipamento não está na biblioteca, ele aparece pelo nome em texto, ou pela peça mais próxima que exista, e a ilustração fica como pendência. Não se desenha a peça nem se troca por ícone.
 
-> **Em decisão (proposta atual, pode mudar):** A lista de peças e os nomes passam por validação técnica. Os ícones simples pro material educacional, como fogo, fábrica, água e emissão, vêm de uma biblioteca pronta e ainda não foram escolhidos.
+> **Em decisão (proposta atual, pode mudar):** A lista de peças e os nomes passam por validação técnica. Em definição: os estados e as conexões das peças que hoje são soltas, e a versão delas em fundo escuro.
+
+Os ícones simples do material educacional, como fogo, fábrica, água e floco de neve, são da [Phosphor](https://deheat-sistema.vercel.app/fundamentos/icones/), como todo ícone da marca.

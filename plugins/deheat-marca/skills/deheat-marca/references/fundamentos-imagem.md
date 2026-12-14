@@ -19,5 +19,6 @@ O que qualifica uma foto para a marca, e quando a peça é tipográfica.
 2. Nunca cortar de um jeito que perca a informação.
 3. Zero imagem gerada por IA.
 4. Sem foto que sirva, a peça é tipográfica.
+5. Natureza, folhagem e cidade verde só em pauta de sustentabilidade. Nunca em capa, proposta, deck comercial ou topo do site, como o verde.
 
 > **Em decisão (proposta atual, pode mudar):** Em definição: se a marca usa banco de imagens com curadoria ou só acervo próprio, e quem cuida dessa curadoria.

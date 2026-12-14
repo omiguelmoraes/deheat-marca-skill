@@ -85,7 +85,9 @@ Uma placa leva título, até duas listas curtas e uma nota. Passou disso, divide
 
 ## Slide de case
 
-Quando o slide fala de um cliente, o painel de imagem leva a foto da instalação ou o logo da empresa, com autorização. A textura só entra enquanto a imagem não chega. O nome do cliente é o título, e os números ficam em lista, do mesmo tamanho.
+O padrão é o case sem nome de cliente: o título é o contexto, como `Hospital, 300 leitos`, e a sequência é problema, solução e resultado. O case mostra o método, não a marca de quem contratou. Os logos de quem autorizou vão numa faixa separada, fora do case.
+
+Quando o cliente autorizou o nome, o painel de imagem leva a foto da instalação ou o logo da empresa, com autorização. A textura só entra enquanto a imagem não chega. O nome do cliente é o título, e os números ficam em lista, do mesmo tamanho.
 
 ## Quanto cabe num slide
 
@@ -137,6 +139,6 @@ Título de mais de uma linha tem as linhas com largura parecida, e nunca termina
 
 ## Diagrama de sistema
 
-O fluxo de um sistema é montado com as peças de [Ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/), ligadas por tubulação nos bocais, na mesma grade. Ida em laranja, retorno na cor fria da própria ilustração. Onde não existe a peça, entra só o terminal da tubulação com rótulo em DM Mono.
+O fluxo de um sistema é montado com as peças de [Ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/), ligadas por tubulação nos bocais, na mesma grade. Ida em laranja, retorno na cor fria da própria ilustração. Peça solta, sem conexão desenhada, não entra no fluxo. Onde não existe a peça com conexão, entra só o terminal da tubulação com rótulo em DM Mono.
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: as peças que faltam na biblioteca de ilustração pra montar um sistema inteiro.
+> **Em decisão (proposta atual, pode mudar):** Em definição: as conexões das peças soltas da biblioteca de ilustração, pra montar um sistema inteiro.

@@ -6,6 +6,8 @@ Abertura, crédito de fala, cartela de dado e encerramento.
 
 Vídeo usa as mesmas peças do deck: textura, número, selo e logo. A escala de texto está em [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/#escala-por-formato), a margem em [Grid e composição](https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/#outros-formatos) e o movimento em [Movimento](https://deheat-sistema.vercel.app/fundamentos/movimento/).
 
+O conteúdo educacional explica o problema e as possibilidades. Ele não ensina a executar o serviço.
+
 ## Formatos
 
 | Formato | Tamanho | Onde |

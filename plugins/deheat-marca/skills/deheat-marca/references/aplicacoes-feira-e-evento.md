@@ -23,7 +23,7 @@ O tamanho da letra sai da distância de quem lê: a letra maiúscula precisa de 
 - O terço de baixo do painel fica atrás do balcão e das pessoas: nada importante abaixo de 1 m do chão.
 - Textura com o mesmo número de quadrados do slide: o pixel tem entre 1/150 e 1/190 da largura da peça. Num painel de 2 m, 11 a 13 mm.
 - QR code com lado de pelo menos um décimo da distância de leitura (10 cm pra 1 m), em placa branca, com a frase do que ele abre ao lado.
-- Peças vistas juntas: uma só com textura forte (geralmente o painel); as outras lisas ou com faixa.
+- Peças vistas juntas: uma só com textura forte; as outras lisas ou com faixa.
 - **Versão sem logo:** sai o logo e o símbolo; fica a textura e a categoria, "Governança de ativos térmicos". O site entra só se o evento permitir. Nunca escreva "DeHeat" em fonte no lugar do logo.
 
 ## Arquivo pra gráfica

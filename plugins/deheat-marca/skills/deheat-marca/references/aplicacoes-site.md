@@ -19,6 +19,8 @@ Título curto pode ir sobre a parte escura da textura. Texto longo vai numa áre
 - **Movimento:** `deheat-motion.js` com a marcação `data-m`, como em [Movimento](https://deheat-sistema.vercel.app/fundamentos/movimento/). A cena "Do pixel pro nítido" é `data-m="nitido"`.
 - **Textura no celular:** o `termico.js` engrossa o pixel sozinho em tela estreita. Não troque por imagem.
 
+> **Em decisão (proposta atual, pode mudar):** Em definição: a cor do botão de chamada. A proposta atual é o azul da marca; o âmbar e o laranja são os candidatos a testar no site.
+
 ## Tela de produto e painel
 
 Painel do GAT, diagnóstico, relatório na tela.

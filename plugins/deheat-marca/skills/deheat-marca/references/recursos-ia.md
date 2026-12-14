@@ -62,4 +62,4 @@ O kit já traz o fundo térmico pronto: em HTML a IA usa o script da textura, e 
 | Imagem | nada gerado por IA. Foto real, textura ou ilustração da biblioteca |
 | Afirmação técnica nova | passa pela [aprovação técnica](https://deheat-sistema.vercel.app/governanca/quem-aprova/) |
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: modelos de slide prontos em PowerPoint e o resto da biblioteca de ilustração.
+> **Em decisão (proposta atual, pode mudar):** Em definição: modelos de slide prontos pra reusar, em HTML, e as conexões do resto da biblioteca de ilustração.

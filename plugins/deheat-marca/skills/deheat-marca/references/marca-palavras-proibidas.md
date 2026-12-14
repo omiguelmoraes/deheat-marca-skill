@@ -13,3 +13,4 @@ O que a marca nunca escreve, e por quê.
 | R.E.A.L., TDCP, método em inglês | framework interno, nunca material de cliente |
 | CAPEX em slogan | jargão em posição de assinatura |
 | hipérbole e absoluto | simplifica o que é complexo |
+| tom de coach e frase motivacional | a marca informa e devolve a decisão, não anima |

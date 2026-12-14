@@ -6,9 +6,9 @@ Aprovação por tipo de risco, não por tipo de peça. E o checklist antes de pu
 
 | Nível | Quem | O quê |
 |---|---|---|
-| Publica direto | ninguém aprova | reuso de material aprovado, repost dos sócios, pauta do banco, peça que passa no checklist |
+| Publica direto | ninguém aprova | reuso de material aprovado, repost dos sócios, peça que passa no checklist |
 | Aprovação técnica | Heitor | qualquer número, nome de cliente, afirmação técnica nova, parceiro, comparação de tecnologia |
-| Aprovação de marca | Heitor e Fernando | posicionamento, categoria, descritor, tagline, arquitetura de marcas, canal novo |
+| Aprovação de marca | Heitor e Fernando | posicionamento, categoria, assinatura, submarcas, canal novo |
 
 > **Por quê:** Os dois riscos irreversíveis são número e nome de cliente. Amarrando a aprovação neles, o time publica a maior parte sozinho sem perder o controle do que importa.
 

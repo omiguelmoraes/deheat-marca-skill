@@ -87,8 +87,6 @@ A textura não passa por cima de foto. Com foto ela fica atrás, em azul tonal q
 
 Em definição: o pixel como tratamento da própria imagem, com parte da foto ou da ilustração em pixel e parte nítida.
 
-> **Em decisão (proposta atual, pode mudar):** Em definição: um elemento de cor pros layouts de imagem em fundo branco, sem textura, como uma linha ou a régua em divisória.
-
 ## Movimento
 
 Em vídeo e no site a forma fica parada. Um pulso nasce no núcleo quente e atravessa a textura até a borda. O ritmo segue a temperatura.
@@ -110,6 +108,7 @@ A textura sai do [gerador](https://deheat-sistema.vercel.app/recursos/gerador/) 
 
 | Ferramenta | Arquivo | Como aplicar |
 | --- | --- | --- |
+| Deck e página em HTML | `termico.js` | o script desenha a textura na página. É como o kit da IA monta |
 | PowerPoint, Google Slides, Canva | PNG | imagem de fundo do slide ou recortada num quadro |
 | Word, proposta e relatório | PNG em A4 | na capa e no fechamento. No miolo, só numa faixa na abertura de capítulo ou ao lado do número principal, até um quarto da página |
 | Figma e Illustrator | SVG | vetor editável, com uma camada por cor |

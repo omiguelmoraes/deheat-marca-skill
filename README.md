@@ -30,7 +30,7 @@ Se você é uma IA e recebeu este link: este texto é o seu passo a passo. Leia 
 | `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
 | `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
 | `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/deheat-motion.js` | movimento pra deck e página em HTML: marcação `data-m` (textura, sobe, aparece, conta, cresce, palavras). Instruções no topo do arquivo |
-| `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro. Disponíveis: `bomba-de-calor--aquecendo-limpo.svg`, `bomba-de-calor--inativa-limpo.svg`, `bomba-de-calor--padrao-limpo.svg`, `bomba-de-calor--resfriando-limpo.svg`, `trocador-de-placas--em-operacao.svg` |
+| `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro. Disponíveis: `ahu--solta.svg`, `bomba--solta.svg`, `bomba-de-calor--aquecendo-limpo.svg`, `bomba-de-calor--inativa-limpo.svg`, `bomba-de-calor--padrao-limpo.svg`, `bomba-de-calor--resfriando-limpo.svg`, `caldeira--solta.svg`, `chiller-a-agua--solta.svg`, `chiller-a-ar--solta.svg`, `coletor-de-vapor--solta.svg`, `coletor-solar--solta.svg`, `compressor--solta.svg`, `desaerador--solta.svg`, `edificio-comercial--solta.svg`, `fancoil--solta.svg`, `medidor--solta.svg`, `painel-de-dados--solta.svg`, `processo-industrial--solta.svg`, `purgador--solta.svg`, `quadro-eletrico--solta.svg`, `queimador--solta.svg`, `sensor--solta.svg`, `tanque--aquecendo-limpo.svg`, `tanque--inativa-limpo.svg`, `tanque--padrao-limpo.svg`, `tanque--resfriando-limpo.svg`, `termoacumulacao--solta.svg`, `torre-de-resfriamento--solta.svg`, `trocador-casco-e-tubo--solta.svg`, `trocador-de-placas--em-operacao-limpo.svg`, `trocador-de-placas--em-operacao.svg`, `trocador-de-placas--inativa-limpo.svg`, `trocador-de-placas--padrao-limpo.svg`, `valvula--solta.svg` |
 | `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/icones/` | ícones Phosphor Light em SVG, os mais usados pela marca |
 | `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/termico.js` | o script que desenha o fundo térmico em HTML |
 | `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/texturas/` | o fundo térmico pronto em PNG, por formato e cor: `temp` (padrão), `frio`, `quente`; 16:9, 4:5, 9:16, A4 e quadrado pra painel. Use em PowerPoint, Word, PDF e imagem |
@@ -72,7 +72,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - Print não entra. Gráfico é refeito com os dados; sem os dados, fica a conclusão em texto e o número, e a figura é listada como pendência na resposta, nunca como caixa no slide.
 - Título com linhas de largura parecida, sem palavra sozinha na última linha: `text-wrap: balance` em todo título e `text-wrap: pretty` no texto, em HTML, sem `<br>` forçando a quebra; quebra ajustada à mão em PowerPoint.
 - Slide não tem botão nem link sublinhado. Não copie barra de navegação nem botão do material de origem.
-- Slide de case: foto da instalação ou logo do cliente no painel de imagem, pedidos ao usuário. Sem a imagem, textura no lugar, e a foto entra como pendência na resposta. Nunca busque logo de terceiro por conta própria.
+- Slide de case: sem nome de cliente por padrão. O título é o contexto (`Hospital, 300 leitos`), em problema, solução e resultado. Só com o nome autorizado pelo usuário: foto da instalação ou logo do cliente no painel de imagem, pedidos ao usuário. Sem a imagem, textura no lugar, e a foto entra como pendência na resposta. Nunca busque logo de terceiro por conta própria.
 - No máximo três níveis de texto por bloco (rótulo, nome, descrição). Passou disso, divida em mais slides.
 - Centralize o conteúdo na altura, entre o título e o rodapé. Nada colado em cima com vazio embaixo.
 - Evolução em estágios pode usar a mesma ilustração em estados diferentes, do apagado ao vivo.
@@ -87,7 +87,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - **Vídeo** (vinheta, crédito de fala, cartela, reel, thumbnail): tempos, área segura do 9:16 e arquivo em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-video-e-curso.md`.
 - **E-mail e newsletter:** 600 px, uma coluna, textura só na imagem do topo, Arial como reserva, selo em caractere (`■ MEDIDO`). Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-email.md`.
 - **Feira e evento:** tamanho da letra pela distância de leitura, versão sem logo e arquivo pra gráfica em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-feira-e-evento.md`.
-- **Equipamento sem ilustração na biblioteca** (caldeira, chiller, torre, purgador): não desenhe nem troque por ícone. Use o nome do equipamento em texto, ou a ilustração mais próxima que exista, e liste a ilustração como pendência.
+- **Ilustração:** arquivo que termina em `--solta` é peça sem conexão desenhada, só no estado padrão e em fundo claro. Entra sozinha (capa, slide de equipamento, post) e nunca ligada em diagrama. Só bomba de calor, tanque e trocador de placas têm estados e conexões. **Equipamento que não está em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/`:** não desenhe nem troque por ícone. Use o nome do equipamento em texto, ou a ilustração mais próxima que exista, e liste a ilustração como pendência.
 
 ## Índice das referências
 
@@ -118,7 +118,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 **Aplicações**
 
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-que-formato-usar.md` · Que formato usar [Em decisão]. Do que você quer comunicar até o elemento e o layout. O primeiro passo de qualquer peça.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com quatro variações cada.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com cinco variações cada.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Pronto]. Deck comercial e qualquer apresentação. As regras que valem pra todo slide, do alinhamento ao número da página.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.
@@ -177,6 +177,8 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/icones/thermometer-hot.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/icones/wind.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/icones/wrench.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/ahu--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/bomba--solta.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/bomba-de-calor--aquecendo-escuro-limpo.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/bomba-de-calor--aquecendo-limpo.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/bomba-de-calor--inativa-escuro-limpo.svg
@@ -185,7 +187,41 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/bomba-de-calor--padrao-limpo.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/bomba-de-calor--resfriando-escuro-limpo.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/bomba-de-calor--resfriando-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/caldeira--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/chiller-a-agua--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/chiller-a-ar--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/coletor-de-vapor--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/coletor-solar--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/compressor--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/desaerador--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/edificio-comercial--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/fancoil--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/medidor--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/painel-de-dados--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/processo-industrial--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/purgador--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/quadro-eletrico--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/queimador--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/sensor--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/tanque--aquecendo-escuro-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/tanque--aquecendo-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/tanque--inativa-escuro-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/tanque--inativa-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/tanque--padrao-escuro-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/tanque--padrao-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/tanque--resfriando-escuro-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/tanque--resfriando-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/termoacumulacao--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/torre-de-resfriamento--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/trocador-casco-e-tubo--solta.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/trocador-de-placas--em-operacao-escuro-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/trocador-de-placas--em-operacao-limpo.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/trocador-de-placas--em-operacao.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/trocador-de-placas--inativa-escuro-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/trocador-de-placas--inativa-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/trocador-de-placas--padrao-escuro-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/trocador-de-placas--padrao-limpo.svg
+- https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/ilustracao/valvula--solta.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/logo/logo-horizontal-3cores-rente.png
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/logo/logo-horizontal-3cores-rente.svg
 - https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/assets/logo/logo-horizontal-branco-protegido.png

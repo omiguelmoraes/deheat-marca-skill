@@ -28,7 +28,7 @@ Você recebeu o kit em zip. Os caminhos abaixo são relativos à pasta do kit.
 | `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
 | `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
 | `assets/deheat-motion.js` | movimento pra deck e página em HTML: marcação `data-m` (textura, sobe, aparece, conta, cresce, palavras). Instruções no topo do arquivo |
-| `assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro. Disponíveis: `bomba-de-calor--aquecendo-limpo.svg`, `bomba-de-calor--inativa-limpo.svg`, `bomba-de-calor--padrao-limpo.svg`, `bomba-de-calor--resfriando-limpo.svg`, `trocador-de-placas--em-operacao.svg` |
+| `assets/ilustracao/` | as ilustrações isométricas da biblioteca, por estado. `-escuro` é a versão pra fundo escuro. Disponíveis: `ahu--solta.svg`, `bomba--solta.svg`, `bomba-de-calor--aquecendo-limpo.svg`, `bomba-de-calor--inativa-limpo.svg`, `bomba-de-calor--padrao-limpo.svg`, `bomba-de-calor--resfriando-limpo.svg`, `caldeira--solta.svg`, `chiller-a-agua--solta.svg`, `chiller-a-ar--solta.svg`, `coletor-de-vapor--solta.svg`, `coletor-solar--solta.svg`, `compressor--solta.svg`, `desaerador--solta.svg`, `edificio-comercial--solta.svg`, `fancoil--solta.svg`, `medidor--solta.svg`, `painel-de-dados--solta.svg`, `processo-industrial--solta.svg`, `purgador--solta.svg`, `quadro-eletrico--solta.svg`, `queimador--solta.svg`, `sensor--solta.svg`, `tanque--aquecendo-limpo.svg`, `tanque--inativa-limpo.svg`, `tanque--padrao-limpo.svg`, `tanque--resfriando-limpo.svg`, `termoacumulacao--solta.svg`, `torre-de-resfriamento--solta.svg`, `trocador-casco-e-tubo--solta.svg`, `trocador-de-placas--em-operacao-limpo.svg`, `trocador-de-placas--em-operacao.svg`, `trocador-de-placas--inativa-limpo.svg`, `trocador-de-placas--padrao-limpo.svg`, `valvula--solta.svg` |
 | `assets/icones/` | ícones Phosphor Light em SVG, os mais usados pela marca |
 | `assets/termico.js` | o script que desenha o fundo térmico em HTML |
 | `assets/texturas/` | o fundo térmico pronto em PNG, por formato e cor: `temp` (padrão), `frio`, `quente`; 16:9, 4:5, 9:16, A4 e quadrado pra painel. Use em PowerPoint, Word, PDF e imagem |
@@ -70,7 +70,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - Print não entra. Gráfico é refeito com os dados; sem os dados, fica a conclusão em texto e o número, e a figura é listada como pendência na resposta, nunca como caixa no slide.
 - Título com linhas de largura parecida, sem palavra sozinha na última linha: `text-wrap: balance` em todo título e `text-wrap: pretty` no texto, em HTML, sem `<br>` forçando a quebra; quebra ajustada à mão em PowerPoint.
 - Slide não tem botão nem link sublinhado. Não copie barra de navegação nem botão do material de origem.
-- Slide de case: foto da instalação ou logo do cliente no painel de imagem, pedidos ao usuário. Sem a imagem, textura no lugar, e a foto entra como pendência na resposta. Nunca busque logo de terceiro por conta própria.
+- Slide de case: sem nome de cliente por padrão. O título é o contexto (`Hospital, 300 leitos`), em problema, solução e resultado. Só com o nome autorizado pelo usuário: foto da instalação ou logo do cliente no painel de imagem, pedidos ao usuário. Sem a imagem, textura no lugar, e a foto entra como pendência na resposta. Nunca busque logo de terceiro por conta própria.
 - No máximo três níveis de texto por bloco (rótulo, nome, descrição). Passou disso, divida em mais slides.
 - Centralize o conteúdo na altura, entre o título e o rodapé. Nada colado em cima com vazio embaixo.
 - Evolução em estágios pode usar a mesma ilustração em estados diferentes, do apagado ao vivo.
@@ -85,7 +85,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - **Vídeo** (vinheta, crédito de fala, cartela, reel, thumbnail): tempos, área segura do 9:16 e arquivo em `references/aplicacoes-video-e-curso.md`.
 - **E-mail e newsletter:** 600 px, uma coluna, textura só na imagem do topo, Arial como reserva, selo em caractere (`■ MEDIDO`). Detalhe em `references/aplicacoes-email.md`.
 - **Feira e evento:** tamanho da letra pela distância de leitura, versão sem logo e arquivo pra gráfica em `references/aplicacoes-feira-e-evento.md`.
-- **Equipamento sem ilustração na biblioteca** (caldeira, chiller, torre, purgador): não desenhe nem troque por ícone. Use o nome do equipamento em texto, ou a ilustração mais próxima que exista, e liste a ilustração como pendência.
+- **Ilustração:** arquivo que termina em `--solta` é peça sem conexão desenhada, só no estado padrão e em fundo claro. Entra sozinha (capa, slide de equipamento, post) e nunca ligada em diagrama. Só bomba de calor, tanque e trocador de placas têm estados e conexões. **Equipamento que não está em `assets/ilustracao/`:** não desenhe nem troque por ícone. Use o nome do equipamento em texto, ou a ilustração mais próxima que exista, e liste a ilustração como pendência.
 
 ## Índice das referências
 
@@ -116,7 +116,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 **Aplicações**
 
 - `references/aplicacoes-que-formato-usar.md` · Que formato usar [Em decisão]. Do que você quer comunicar até o elemento e o layout. O primeiro passo de qualquer peça.
-- `references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com quatro variações cada.
+- `references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com cinco variações cada.
 - `references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Pronto]. Deck comercial e qualquer apresentação. As regras que valem pra todo slide, do alinhamento ao número da página.
 - `references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
 - `references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.
@@ -175,6 +175,8 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - assets/icones/thermometer-hot.svg
 - assets/icones/wind.svg
 - assets/icones/wrench.svg
+- assets/ilustracao/ahu--solta.svg
+- assets/ilustracao/bomba--solta.svg
 - assets/ilustracao/bomba-de-calor--aquecendo-escuro-limpo.svg
 - assets/ilustracao/bomba-de-calor--aquecendo-limpo.svg
 - assets/ilustracao/bomba-de-calor--inativa-escuro-limpo.svg
@@ -183,7 +185,41 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - assets/ilustracao/bomba-de-calor--padrao-limpo.svg
 - assets/ilustracao/bomba-de-calor--resfriando-escuro-limpo.svg
 - assets/ilustracao/bomba-de-calor--resfriando-limpo.svg
+- assets/ilustracao/caldeira--solta.svg
+- assets/ilustracao/chiller-a-agua--solta.svg
+- assets/ilustracao/chiller-a-ar--solta.svg
+- assets/ilustracao/coletor-de-vapor--solta.svg
+- assets/ilustracao/coletor-solar--solta.svg
+- assets/ilustracao/compressor--solta.svg
+- assets/ilustracao/desaerador--solta.svg
+- assets/ilustracao/edificio-comercial--solta.svg
+- assets/ilustracao/fancoil--solta.svg
+- assets/ilustracao/medidor--solta.svg
+- assets/ilustracao/painel-de-dados--solta.svg
+- assets/ilustracao/processo-industrial--solta.svg
+- assets/ilustracao/purgador--solta.svg
+- assets/ilustracao/quadro-eletrico--solta.svg
+- assets/ilustracao/queimador--solta.svg
+- assets/ilustracao/sensor--solta.svg
+- assets/ilustracao/tanque--aquecendo-escuro-limpo.svg
+- assets/ilustracao/tanque--aquecendo-limpo.svg
+- assets/ilustracao/tanque--inativa-escuro-limpo.svg
+- assets/ilustracao/tanque--inativa-limpo.svg
+- assets/ilustracao/tanque--padrao-escuro-limpo.svg
+- assets/ilustracao/tanque--padrao-limpo.svg
+- assets/ilustracao/tanque--resfriando-escuro-limpo.svg
+- assets/ilustracao/tanque--resfriando-limpo.svg
+- assets/ilustracao/termoacumulacao--solta.svg
+- assets/ilustracao/torre-de-resfriamento--solta.svg
+- assets/ilustracao/trocador-casco-e-tubo--solta.svg
+- assets/ilustracao/trocador-de-placas--em-operacao-escuro-limpo.svg
+- assets/ilustracao/trocador-de-placas--em-operacao-limpo.svg
 - assets/ilustracao/trocador-de-placas--em-operacao.svg
+- assets/ilustracao/trocador-de-placas--inativa-escuro-limpo.svg
+- assets/ilustracao/trocador-de-placas--inativa-limpo.svg
+- assets/ilustracao/trocador-de-placas--padrao-escuro-limpo.svg
+- assets/ilustracao/trocador-de-placas--padrao-limpo.svg
+- assets/ilustracao/valvula--solta.svg
 - assets/logo/logo-horizontal-3cores-rente.png
 - assets/logo/logo-horizontal-3cores-rente.svg
 - assets/logo/logo-horizontal-branco-protegido.png
