@@ -121,7 +121,7 @@ Detalhe em `references/aplicacoes-montagem-de-slide.md`. Leia antes de montar qu
 - `references/aplicacoes-que-formato-usar.md` · Que formato usar [Em decisão]. Do que você quer comunicar até o elemento e o layout. O primeiro passo de qualquer peça.
 - `references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com cinco variações cada.
 - `references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Pronto]. Deck comercial e qualquer apresentação. As regras que valem pra todo slide, do alinhamento ao número da página.
-- `references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
+- `references/aplicacoes-proposta.md` · Proposta [Em decisão]. A proposta em A4, da capa ao fechamento. As partes, o que se repete em cada página e as medidas.
 - `references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.
 - `references/aplicacoes-post-e-carrossel.md` · Post e carrossel [Em decisão]. Post, carrossel e capa da página, no LinkedIn e no Instagram.
 - `references/aplicacoes-video-e-curso.md` · Vídeo e curso [Em decisão]. Abertura, crédito de fala, cartela de dado e encerramento.
