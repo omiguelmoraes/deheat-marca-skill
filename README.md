@@ -2,7 +2,7 @@
 
 # DeHeat · kit da marca pra IA
 
-Você vai montar material da DeHeat: apresentação, proposta, documento, post, tabela ou gráfico. Este arquivo vale pra qualquer IA. Leia inteiro antes de começar e siga o passo a passo. As regras vêm do guia de marca, https://deheat-sistema.vercel.app, gerado em 10/12/2026. Se o usuário disser que uma regra mudou, vale o que ele disser.
+Você vai montar material da DeHeat: apresentação, proposta, documento, post, tabela ou gráfico. Este arquivo vale pra qualquer IA. Leia inteiro antes de começar e siga o passo a passo. As regras vêm do guia de marca, https://deheat-sistema.vercel.app, gerado em 14/12/2026. Se o usuário disser que uma regra mudou, vale o que ele disser.
 
 Se você é uma IA e recebeu este link: este texto é o seu passo a passo. Leia inteiro antes de responder e siga. Cada arquivo citado abaixo está no endereço completo indicado; baixe o que a peça usar. Não é preciso instalar nada. Se o seu ambiente de código não acessa a internet, peça ao usuário o kit em zip, https://github.com/omiguelmoraes/deheat-marca-skill/archive/refs/heads/main.zip, e use os arquivos de lá.
 
@@ -62,7 +62,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - O formato é o de uso, não o de origem. Vai ser apresentado: 16:9, mesmo sendo proposta. Vai ser lido ou impresso (proposta enviada, leave behind, relatório, contrato): A4 em pé, como em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-proposta.md`.
 - Textura em no máximo metade dos slides: capa, fechamento, número, frase, placas. Lista longa, etapas, tabela e matriz ficam lisas.
 - Capa com texto à esquerda e textura à direita. Na capa e no fechamento a textura sangra até as bordas do slide (topo, base e lado de fora), sem moldura, raio nem margem; painel com raio só em slide interno.
-- Palavra-chave em pill, não em eyebrow. Eyebrow é a categoria ou a seção, um só, acima do título; pill é a palavra-chave ou o público, de uma a quatro. Os dois podem estar na peça, nunca com a mesma palavra. Cada pill tem a largura do próprio texto (`width: fit-content`, em linha com `flex-wrap`), nunca numa grade de colunas iguais.
+- Palavra-chave em pill, não no rótulo (eyebrow). O rótulo é a categoria ou a seção, um só, acima do título; pill é a palavra-chave ou o público, de uma a quatro. Os dois podem estar na peça, nunca com a mesma palavra. Cada pill tem a largura do próprio texto (`width: fit-content`, em linha com `flex-wrap`), nunca numa grade de colunas iguais.
 - Título centralizado em composição simétrica, à esquerda nas outras.
 - Um acento laranja por slide liso, num só tipo de elemento. O destaque laranja de gráfico ou tabela conta como esse acento.
 - Gráfico com menos de quatro valores vira número, a não ser que o usuário tenha pedido o gráfico.
@@ -82,7 +82,7 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 ## Outros formatos, em resumo
 
 - **Documento A4** (proposta enviada, relatório, diagnóstico): conteúdo começa no topo da página, sem centralizar na altura; cabeçalho com o nome do documento em mono; número `03 / 11` no rodapé; textura na capa e no fechamento, e no miolo só em faixa. Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-proposta.md`.
-- **Post e carrossel:** um argumento por tela, título até 3 linhas, logo só na capa e no fechamento, número da tela `02 / 10`. Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-post-instagram.md`.
+- **Post e carrossel:** um argumento por tela, título até 3 linhas, logo só na capa e no fechamento, número da tela `02 / 10`. Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-post-e-carrossel.md`.
 - **Site e tela de produto:** botão, navegação, formulário e estados de alerta em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-site.md`.
 - **Vídeo** (vinheta, crédito de fala, cartela, reel, thumbnail): tempos, área segura do 9:16 e arquivo em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-video-e-curso.md`.
 - **E-mail e newsletter:** 600 px, uma coluna, textura só na imagem do topo, Arial como reserva, selo em caractere (`■ MEDIDO`). Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-email.md`.
@@ -93,9 +93,10 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 
 **Marca**
 
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-como-usar.md` · Como usar este guia [Pronto]. Para quem monta uma peça, para quem escreve, para quem aprova e para a IA. E o que fazer quando a regra não cobre o caso.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-como-usar.md` · Primeiros passos [Pronto]. Dois testes de quinze minutos pra conhecer o guia usando. Depois, por onde entrar conforme o que você faz.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-posicionamento.md` · Posicionamento [Em decisão]. Categoria, papel, promessa e assinatura. O que a DeHeat é e o que ela não faz.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-personalidade-e-tom.md` · Personalidade e tom [Pronto]. Como a marca é, como fala e como é percebida. Os três testes do conselheiro.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-registros.md` · Os três registros [Em decisão]. Cada peça usa um só. O registro decide cor, peso, densidade e respiro.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-palavras-proibidas.md` · Palavras proibidas [Pronto]. O que a marca nunca escreve, e por quê.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-submarcas.md` · Submarcas e parceria [Em decisão]. Como assinar produto, método e comunidade, e como o logo fica ao lado de outra marca.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/marca-contatos.md` · Contatos [Pronto]. Site, e-mail e LinkedIn da DeHeat e de quem apresenta. É o que entra no fechamento, na assinatura e no rodapé.
@@ -115,29 +116,22 @@ Detalhe em `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/m
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/fundamentos-icones.md` · Ícones [Em decisão]. Família, traço e como o ícone entra junto de um dado.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/fundamentos-ilustracao.md` · Ilustração e diagrama [Em decisão]. Biblioteca própria de equipamentos térmicos, em traço isométrico.
 
-**Registros**
-
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/registros-registros.md` · Os três registros [Em decisão]. Cada peça usa um só. O registro decide cor, peso, densidade e respiro.
-
 **Aplicações**
 
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-que-formato-usar.md` · Que formato usar [Em decisão]. Do que você quer comunicar até o elemento e o layout. O primeiro passo de qualquer peça.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-variacoes-de-layout.md` · Variações de layout [Em decisão]. Oito modelos de slide e post, com quatro variações cada.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Pronto]. As regras que valem pra todo slide de um deck, do alinhamento ao número da página.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-deck-comercial.md` · Deck comercial [Em decisão]. A apresentação de reunião e a de e-mail.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-montagem-de-slide.md` · Montagem de slide [Pronto]. Deck comercial e qualquer apresentação. As regras que valem pra todo slide, do alinhamento ao número da página.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-proposta.md` · Proposta [Em decisão]. Abertura, escopo, número e próximo passo.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-feira-e-evento.md` · Feira e evento [Em decisão]. Banner, testeira, roll-up e material de mesa.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-post-instagram.md` · Post e carrossel [Em decisão]. 1080×1350, capa, miolo e fechamento.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-linkedin.md` · LinkedIn [Em decisão]. Post, capa dos sócios e artigo.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-post-e-carrossel.md` · Post e carrossel [Em decisão]. Post, carrossel e capa da página, no LinkedIn e no Instagram.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-video-e-curso.md` · Vídeo e curso [Em decisão]. Abertura, crédito de fala, cartela de dado e encerramento.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-email.md` · E-mail e newsletter [Em decisão]. Newsletter, e-mail de campanha e assinatura, dentro do que o programa de e-mail mostra.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/aplicacoes-site.md` · Site [Em decisão]. Como o site herda o sistema. A ordem da história e o registro de Clareza.
 
 **Recursos**
 
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-downloads.md` · Downloads [A fazer]. Logo, símbolo, fontes e templates.
+- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-downloads.md` · Downloads [Pronto]. Logo, símbolo, textura, fontes e tokens, prontos pra usar.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-gerador.md` · Gerador de textura e imagem [Em decisão]. Escolha o formato, a cor e o modelo, escreva o texto e baixe o arquivo pronto.
-- `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-tokens.md` · Tokens [A fazer]. Cor e tipografia em JSON, para dev, ferramenta e IA.
 - `https://raw.githubusercontent.com/omiguelmoraes/deheat-marca-skill/main/plugins/deheat-marca/skills/deheat-marca/references/recursos-ia.md` · Guia para IA [Em decisão]. Como pôr o kit da marca no Claude, no Gemini e no ChatGPT, e o que a IA nunca decide sozinha.
 
 **Governança**

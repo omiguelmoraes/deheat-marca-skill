@@ -58,8 +58,3 @@ No vertical a grade cai pra 6 colunas. Duas colunas de texto lado a lado não ca
 - Margem generosa. Área vazia é recurso.
 
 > **Por quê:** Bloco de título largo demais cansa a leitura no telão. Com até 8 colunas, o título quebra em duas linhas curtas e o olho volta pro começo sem se perder.
-
-## O que ainda entra nesta página
-
-- Posição do logo em cada formato
-- Exemplos de certo e errado lado a lado, com peças reais

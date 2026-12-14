@@ -44,17 +44,6 @@ A textura diminui conforme o conteúdo cresce.
 
 Seta liga uma etapa à seguinte ou mostra o sentido de um fluxo. Ela não aponta pra título, não decora lista e não substitui a régua.
 
-## Como pedir pra IA
-
-Em dois passos.
-
-1. Peça primeiro o objetivo de cada slide, em uma linha, sem desenhar nada.
-2. Com a lista aprovada, peça o formato de cada um, usando a tabela desta página.
-
-```
-Antes de montar, liste cada slide com uma linha dizendo o que ele precisa comunicar.
-Depois escolha o elemento de cada slide pela tabela "Do objetivo ao elemento" do guia de marca da DeHeat.
-Não use caixa com texto dentro quando existir um elemento pra aquele objetivo.
-```
+Pra montar com IA, o pedido em dois passos está em [Guia para IA](https://deheat-sistema.vercel.app/recursos/ia/#como-pedir).
 
 > **Em decisão (proposta atual, pode mudar):** Em definição: a mesma tabela pro editorial, dizendo quando vai carrossel, foto, fundo com texto ou enquete.

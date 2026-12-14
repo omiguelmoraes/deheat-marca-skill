@@ -6,7 +6,7 @@ DM Sans em tudo, DM Mono no dado e no rótulo.
 
 **DM Sans** em títulos e texto corrido, em todas as peças. Arial só quando a DM Sans não pode ser usada, como em e-mail HTML.
 
-**DM Mono** entra em dois lugares: no dado (número em destaque, valor em chip, medida) e no rótulo pequeno em caixa alta que fica acima do título.
+**DM Mono** entra em dois lugares: no dado (número em destaque, valor em chip, medida) e no rótulo pequeno em caixa alta que fica acima do título, também chamado de eyebrow.
 
 > **Por quê:** A mono lembra leitura de instrumento e separa o que é medição do que é texto. É da mesma família da DM Sans, então não parece fonte de fora.
 
@@ -33,6 +33,8 @@ A primeira metade estabelece o que existe. A segunda dá a virada.
 > O ativo é um só. A decisão é fragmentada.
 
 > **Por quê:** O bicolor marca o ponto em que a frase vira. Título sem virada não usa bicolor.
+
+Em fundo claro, a segunda metade vai no azul da marca, `#2c4e64`, e a primeira na cor do texto. Em fundo escuro o título fica todo branco, e a virada fica só na frase.
 
 ## Escala por formato
 

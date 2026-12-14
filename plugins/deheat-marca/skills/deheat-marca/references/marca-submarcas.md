@@ -23,4 +23,4 @@ A DeHeat é a marca. Produto, método e comunidade levam o nome dela na frente e
 - Como os pacotes da Vita aparecem
 - O logo da DeHeat ao lado do logo de um parceiro: ordem, distância e tamanho
 
-> **Em decisão (proposta atual, pode mudar):** Em definição, junto com a proporção do logo. Ver o [registro de decisões](https://deheat-sistema.vercel.app/decisoes/).
+> **Em decisão (proposta atual, pode mudar):** Em definição, junto com a proporção do logo.

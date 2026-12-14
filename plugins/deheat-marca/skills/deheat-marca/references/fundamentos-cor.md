@@ -91,7 +91,7 @@ Do frio ao quente. Só pra temperatura e dado, nunca pra maturidade ou progresso
 - laranja: #ef7c3d
 - ambar: #f0c060
 
-Essas cores só aparecem em temperatura e dado: o [fundo térmico](https://deheat-sistema.vercel.app/fundamentos/texturas/), a régua, o número em destaque e os estados da ilustração. Nunca viram cor institucional. O âmbar e o laranja são candidatos a cor de botão de chamada.
+Essas cores só aparecem em temperatura e dado: o [fundo térmico](https://deheat-sistema.vercel.app/fundamentos/texturas/), a régua, o número em destaque e os estados da ilustração. Nunca viram cor institucional.
 
 - Régua de temperatura, do frio ao quente, em fundo claro: #152d50, #5a3a6a, #9c3150, #ef7c3d, #f0c060
 - Régua de temperatura, do frio ao quente, em fundo escuro: #152d50, #5a3a6a, #9c3150, #ef7c3d, #f0c060

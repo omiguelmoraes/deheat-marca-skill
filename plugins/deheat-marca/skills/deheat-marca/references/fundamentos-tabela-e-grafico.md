@@ -110,20 +110,4 @@ O gráfico que sai do software de simulação é redesenhado com estas regras an
 **Não faz · Colar o print**
 Print de planilha ou de software, pizza, rosca, 3D, sombra, degradê na barra, dois eixos verticais no mesmo gráfico.
 
-## Pra IA
-
-Quem gera tabela ou gráfico com IA pode colar este bloco no pedido:
-
-```
-Tabela DeHeat: sem borda externa, sem fio vertical, sem zebra. Fio superior #0f1b24, fios entre linhas #e2e5e6.
-Cabeçalho em DM Mono caixa alta pequeno, cor #5f6c73. Números em DM Mono alinhados à direita, unidade só no cabeçalho.
-Destaque de linha ou coluna: fundo #eef3f6. Célula vazia: travessão.
-Gráfico DeHeat: título é a conclusão em frase. Uma série em destaque #ef7c3d, as outras em #b4c7d3.
-Série única sem destaque: #2c4e64. Simulado ou previsto: #40c3b2. No máximo três séries com cor.
-Barras finas com ponta de raio 4, linha de 2 px, grade só horizontal #e2e5e6, sem moldura.
-Eixos em DM Mono na cor #5f6c73, textos em DM Sans na cor #0f1b24. Sem legenda em caixa: nome ao lado da série.
-Nunca pizza, rosca, 3D, sombra, degradê ou dois eixos verticais. Fonte embaixo, dizendo se o dado é medido ou estimado.
-Fundo escuro #0f1b24: série base #b4c7d3, contexto #3f6077, fios #26394a.
-```
-
 > **Em decisão (proposta atual, pode mudar):** Os dados dos exemplos são fictícios.

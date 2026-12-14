@@ -8,8 +8,6 @@ Banner, testeira, roll-up e material de mesa.
 
 Banner de evento e cartão de visita.
 
-> **Em decisão (proposta atual, pode mudar):** Estes exemplos mostram a regra aplicada e ainda não são template.
-
 ## Leitura à distância
 
 O tamanho da letra sai da distância de quem lê: a letra maiúscula precisa de pelo menos 8 mm de altura pra cada metro.

@@ -1,6 +1,6 @@
 # Os três registros
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/registros/registros/
+Status: Em decisão · No guia: https://deheat-sistema.vercel.app/marca/registros/
 
 Cada peça usa um só. O registro decide cor, peso, densidade e respiro.
 

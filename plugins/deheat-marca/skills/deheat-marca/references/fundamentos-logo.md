@@ -16,8 +16,8 @@ Existem três versões de cor. A escolha depende só do fundo.
 | --- | --- |
 | Branco ou azul 50 | Azul, a preferencial |
 | Azul 900 ou outro fundo escuro liso | Branca |
-| Fundo térmico, gradiente ou textura, em qualquer cor | Branca |
-| Fundo térmico claro, em areia | Azul |
+| Fundo térmico escuro, gradiente ou textura escura | Branca |
+| Fundo térmico claro, em azul ou areia | Azul |
 | Foto | Branca sobre uma área escura e calma da foto. Sem área calma, o logo sai da foto e vai pra uma faixa lisa |
 
 - Certo: Fundo branco, logo azul
@@ -34,19 +34,6 @@ A versão com o símbolo em azul, terracota e verde só entra em fundo branco e 
 Na dúvida entre a colorida e a azul, use a azul.
 
 > **Por quê:** O fundo térmico já traz cor. Quando o fundo tem cor, o logo fica numa cor só e a peça continua com um ponto de atenção. Com o logo colorido por cima, são dois.
-
-### Regra pra IA
-
-Quem gera peça com IA pode colar este bloco no pedido:
-
-```
-Logo DeHeat: usar sempre o arquivo SVG original, sem redesenhar e sem reescrever o nome com outra fonte.
-Fundo branco ou azul claro: logo azul (#2c4e64).
-Fundo escuro, gradiente, textura ou foto: logo branco.
-Logo em três cores: só em fundo branco liso.
-Manter livre em volta do logo um espaço igual a metade da altura da letra D.
-Largura mínima do logo: 76 px na tela, 19 mm no impresso. Abaixo disso, usar só o símbolo.
-```
 
 ## Área de não-interferência
 

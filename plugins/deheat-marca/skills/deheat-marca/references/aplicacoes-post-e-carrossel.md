@@ -1,8 +1,8 @@
 # Post e carrossel
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/post-instagram/
+Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/post-e-carrossel/
 
-1080×1350, capa, miolo e fechamento.
+Post, carrossel e capa da página, no LinkedIn e no Instagram.
 
 Vale pro post e pro carrossel do Instagram e do LinkedIn. Tamanhos de texto em [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/), grade em [Grid e composição](https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/).
 
@@ -28,3 +28,9 @@ O mesmo desenho da capa do carrossel, com o título e, se houver, o número com 
 ## Legenda
 
 Primeira linha com a ideia inteira, porque o resto fica escondido. Sem hashtag em sequência; no máximo três, no fim, quando o usuário pedir.
+
+## Exemplos
+
+Post de blog, de dado, newsletter e evento. Depois um carrossel de três telas, que abre no frio e fecha no quente, e a capa da página no LinkedIn.
+
+Título curto pode ir sobre a parte escura da textura. Texto longo vai numa área lisa, numa placa ou num trecho em que a textura já se desfez. As regras estão em [Fundo térmico](https://deheat-sistema.vercel.app/fundamentos/texturas/). Pra montar uma imagem dessas sem abrir o Figma, use o [gerador](https://deheat-sistema.vercel.app/recursos/gerador/).

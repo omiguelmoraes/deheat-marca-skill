@@ -8,8 +8,6 @@ Abertura, escopo, número e próximo passo.
 
 A proposta que vai ser apresentada é um deck 16:9 e segue [Montagem de slide](https://deheat-sistema.vercel.app/aplicacoes/montagem-de-slide/). A que vai ser lida ou impressa é A4 em pé e segue as regras de documento abaixo.
 
-> **Em decisão (proposta atual, pode mudar):** Estes exemplos mostram a regra aplicada e ainda não são template.
-
 ## Documento A4
 
 Vale pra proposta enviada, relatório, diagnóstico e qualquer material que vai ser lido ou impresso.
@@ -22,10 +20,3 @@ Vale pra proposta enviada, relatório, diagnóstico e qualquer material que vai 
 - **Textura no miolo:** só numa faixa na abertura de capítulo ou ao lado do número principal, até um quarto da página.
 - **Número:** cada número de resultado com selo; dado do cliente com a fonte.
 - **Fechamento:** próximo passo e os contatos de quem assina.
-
-## O que ainda entra nesta página
-
-- Template para baixar
-- Passo a passo, com o registro e o grid de cada formato
-- Exemplo certo e errado
-- Checklist antes de enviar

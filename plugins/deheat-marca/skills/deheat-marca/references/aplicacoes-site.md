@@ -10,8 +10,6 @@ Topo, dobra de case e a versão de celular.
 
 Título curto pode ir sobre a parte escura da textura. Texto longo vai numa área lisa, numa placa ou num trecho em que a textura já se desfez. As regras estão em [Fundo térmico](https://deheat-sistema.vercel.app/fundamentos/texturas/).
 
-> **Em decisão (proposta atual, pode mudar):** Estes exemplos mostram a regra aplicada e ainda não são template.
-
 ## Página
 
 - Tamanhos de texto em [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/) e grade em [Grid e composição](https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/), nas linhas do computador e do celular. O celular vale abaixo de 700 px.

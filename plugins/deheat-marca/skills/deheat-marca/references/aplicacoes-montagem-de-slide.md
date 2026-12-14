@@ -2,9 +2,13 @@
 
 Status: Pronto · No guia: https://deheat-sistema.vercel.app/aplicacoes/montagem-de-slide/
 
-As regras que valem pra todo slide de um deck, do alinhamento ao número da página.
+Deck comercial e qualquer apresentação. As regras que valem pra todo slide, do alinhamento ao número da página.
 
 Os modelos de [Variações de layout](https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/) dizem como um slide pode ser. Esta página diz como eles convivem num deck: quanto de textura, onde vai a cor, como alinhar e o que se repete de um slide pro outro.
+
+## Deck comercial
+
+Oito tipos de slide. A textura aparece em capa, dado e fechamento. Tabela e processo ficam em fundo claro, sem caixa.
 
 ## Formato
 
@@ -26,7 +30,7 @@ Dois slides seguidos não repetem a mesma forma de textura no mesmo lado. Slide 
 
 ## Alinhamento
 
-| Composição | Eyebrow e título |
+| Composição | Rótulo e título |
 | --- | --- |
 | Simétrica: fluxo no centro, etapas em linha, antes e depois, fechamento | centralizados |
 | Com painel lateral, lista, tabela ou cartões em grade | à esquerda |
@@ -42,7 +46,7 @@ Slide liso, e página de documento, leva um acento em laranja `#ef7c3d`, num só
 | Elemento | Regra |
 | --- | --- |
 | Número da página | canto inferior direito, dentro da margem, em DM Mono, no formato `03 / 14`. Capa e fechamento não levam |
-| Cabeçalho com nome do documento | não existe. Eyebrow e título já situam o leitor |
+| Cabeçalho com nome do documento | não existe. Rótulo e título já situam o leitor |
 | Logo | na capa e no fechamento. Nos slides internos não repete |
 | Nota de rodapé | só ressalva necessária, de escopo ou jurídica, à esquerda, na linha do número da página. O resto sobe pro corpo ou sai |
 
@@ -50,20 +54,21 @@ Sobre textura clara, o número da página vai numa aba escura encostada na borda
 
 ## Capa
 
-Texto à esquerda e textura à direita, com o logo no alto à esquerda. Eyebrow, título, uma frase e, se houver, as palavras-chave em pill.
+Texto à esquerda e textura à direita, com o logo no alto à esquerda. Rótulo, título, uma frase e, se houver, as palavras-chave em pill.
 
 Na capa e no fechamento, a textura sangra até as bordas do slide: encosta no topo, na base e no lado de fora, sem moldura, sem raio e sem margem. Painel de textura com raio fica pros slides internos.
 
 ## Pill
 
-Palavra-chave e público vão em pill: contorno fino, fundo branco a 10% e um ponto antes da palavra. É o que diferencia a palavra-chave do eyebrow, que continua em DM Mono caixa alta, sem contorno.
+Palavra-chave e público vão em pill: contorno fino, fundo branco a 10% e um ponto antes da palavra. É o que diferencia a palavra-chave do rótulo, que continua em DM Mono caixa alta, sem contorno.
 
 | Elemento | O que leva | Onde fica |
 | --- | --- | --- |
-| Eyebrow (rótulo) | a categoria ou a seção: `DIAGNÓSTICO`, `CASE`, `03 SINAIS` | um só, acima do título |
+| Rótulo (eyebrow) | a categoria ou a seção: `DIAGNÓSTICO`, `CASE`, `03 SINAIS` | um só, acima do título |
 | Pill | as palavras-chave ou o público: `Hospitais`, `Vapor`, `Gestor de manutenção` | abaixo do título ou da frase, de uma a quatro |
+| Chip | um valor curto com a unidade, em DM Mono: `−70%`, `R$678 mil` | junto do item que ele mede, com raio 4 |
 
-Os dois podem aparecer na mesma peça. A mesma palavra nunca vai nos dois, e eyebrow não vira pill. Vale também pra post, site e documento.
+Os dois podem aparecer na mesma peça. A mesma palavra nunca vai nos dois, e rótulo não vira pill. Vale também pra post, site e documento.
 
 Cada pill tem a largura do próprio texto. Elas seguem em linha e quebram quando não cabem, nunca numa grade de colunas iguais que estica a pill menor.
 
@@ -112,7 +117,7 @@ Print de software, de planilha ou de outro material não entra no slide. O gráf
 
 ## Medidas
 
-Quando um exemplo desta central e a regra escrita divergirem, vale a regra escrita. Os exemplos são reduzidos pra caber na página, e alguns ainda são de estudo.
+Quando um exemplo deste guia e a regra escrita divergirem, vale a regra escrita. Os exemplos são reduzidos pra caber na página.
 
 | Medida, num slide de 1920 | Valor |
 | --- | --- |
