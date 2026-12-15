@@ -1,6 +1,6 @@
 # O número
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/o-numero/
+Atualizado em 09/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/o-numero/
 
 O número vem antes do gráfico, e diz de onde veio.
 
@@ -18,7 +18,7 @@ O número vem antes do gráfico, e diz de onde veio.
 
 ## Um número em destaque
 
-A base é o número centralizado, com o [fundo térmico](https://deheat-sistema.vercel.app/fundamentos/texturas/) em vale, que sobe pelas laterais e deixa o meio livre. A partir dela mudam a cor, o lado da textura e o peso do número.
+A base é o número centralizado, com o [fundo térmico](fundamentos-texturas.md) em vale, que sobe pelas laterais e deixa o meio livre. A partir dela mudam a cor, o lado da textura e o peso do número.
 
 | Variação | Como é | Quando |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ No post 4:5 o número ocupa a largura. A textura muda de cor, de forma e de luga
 | Placa | número num cartão sobre a textura |
 | Dois números | textura estreita na lateral |
 
-Os outros modelos de slide e post estão em [Variações de layout](https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/).
+Os outros modelos de slide e post estão em [Modelos de layout](aplicacoes-variacoes-de-layout.md).
 
 ## Selo de origem
 
@@ -76,6 +76,4 @@ Dado medido e potencial calculado são coisas diferentes, e o leitor precisa sab
 - Quando o slide inteiro tem a mesma origem, ela vai uma vez só, no rótulo de cima.
 - Com o selo, a nota de rodapé do tipo "indicadores conforme cenários estudados" deixa de ser necessária.
 
-> **Em decisão (proposta atual, pode mudar):** Falta confirmar com a DeHeat os três nomes e o medido valendo também pro diagnóstico. Se simulado e estimado forem a mesma coisa no dia a dia, o selo fica com dois estados.
-
-> **Atenção:** Qualquer número e qualquer nome de cliente passam pela [aprovação técnica](https://deheat-sistema.vercel.app/governanca/quem-aprova/).
+> **Atenção:** Qualquer número e qualquer nome de cliente passam pela aprovação técnica.

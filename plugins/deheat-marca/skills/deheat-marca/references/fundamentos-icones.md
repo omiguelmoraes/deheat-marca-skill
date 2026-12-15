@@ -1,12 +1,10 @@
 # Ícones
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/icones/
+Atualizado em 08/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/icones/
 
 Família, traço e como o ícone entra junto de um dado.
 
 A família de ícones da DeHeat é a [Phosphor](https://phosphoricons.com), no peso Light. É de uso livre, tem mais de mil ícones e o traço fino conversa com a DM Sans.
-
-> **Por quê:** Uma família pronta e aberta evita ícone desenhado à mão a cada peça, que é onde o material perde unidade. Qualquer pessoa do time, freelancer ou IA encontra o mesmo ícone pelo nome.
 
 ## Como usar
 
@@ -28,7 +26,7 @@ Um ícone por ideia, ao lado do título ou do dado que ele explica.
 **Não faz · Ícone como enfeite**
 Ícone de outra família, preenchido, colorido por inteiro ou desenhado à mão.
 
-Ícone não substitui a [ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/). Equipamento térmico é sempre peça da biblioteca própria.
+Ícone não substitui a [ilustração](fundamentos-ilustracao.md). Equipamento térmico é sempre peça da biblioteca própria.
 
 ## Quando não usar ícone
 

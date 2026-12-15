@@ -1,0 +1,73 @@
+/* DeHeat · base dos modelos de slide, 1920 × 1080. Vem do guia de marca, não edite a cópia.
+   Fundo: claro | gelo | escuro | quente. O texto, o fio e o apoio mudam sozinhos com ele. */
+.sl{--fundo:#fff;--txt:#0f1b24;--apoio:#5f6c73;--fio:#e2e5e6;--quad:#eff0f1;--virada:#2c4e64;--lar:#ef7c3d;position:relative;isolation:isolate;overflow:hidden;width:1920px;height:1080px;background:var(--fundo);color:var(--txt);font-family:"DM Sans",Arial,sans-serif;font-weight:400;line-height:1.2}
+.sl.gelo{--fundo:#eef3f6;--fio:#cfdae1;--quad:#dfe7ec}
+.sl.escuro{--fundo:#0f1b24;--txt:#fff;--apoio:#a9b6bd;--fio:#2c3943;--quad:#222d36;--virada:#fff}
+.sl.quente{--fundo:#2a1411;--txt:#fff;--apoio:#d9c3bb;--fio:#54403b;--quad:#3a221d;--virada:#fff}
+.sl *{box-sizing:border-box;margin:0}
+/* posição: todo bloco é absoluto, com left, top, width em linha */
+.sl .b{position:absolute}
+.sl .col{display:flex;flex-direction:column}
+.sl .entre{justify-content:space-between}
+.sl .meio{justify-content:center}
+.sl .cen{text-align:center;align-items:center}
+.sl .g{display:grid}
+/* imagem: textura e foto ficam atrás do conteúdo. Dentro da margem, painel com raio; encostada na borda, sem */
+.sl .tx,.sl .foto{position:absolute;z-index:-1;overflow:hidden;background:var(--quad)}
+.sl .raio{border-radius:24px}
+.sl .tx canvas,.sl .foto img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sl .foto img{object-fit:cover}
+.sl .foto .falta{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:48px;font-size:28px;color:var(--apoio)}
+.sl .ilus{display:block;object-fit:contain}
+/* texto */
+.sl .rot{font:500 24px/1.2 "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--apoio)}
+.sl .t0{font-weight:500;font-size:100px;line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.sl .t1{font-weight:500;font-size:68px;line-height:1.06;letter-spacing:-.03em;text-wrap:balance}
+.sl .t2{font-weight:500;font-size:40px;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+.sl .p{font-size:32px;line-height:1.42;text-wrap:pretty}
+.sl .ap{font-size:28px;line-height:1.4;color:var(--apoio);text-wrap:pretty}
+.sl .nota{position:absolute;left:120px;bottom:56px;font-size:24px;color:var(--apoio)}
+.sl .pg{position:absolute;right:120px;bottom:56px;font:500 24px/1 "DM Mono",monospace;letter-spacing:.06em;color:var(--apoio)}
+/* número da página sobre textura ou foto: aba escura encostada na borda */
+.sl .pg.aba{right:0;background:#0f1b24;color:#fff;padding:20px 40px 20px 24px;border-radius:8px 0 0 8px;bottom:56px}
+.sl .virada{color:var(--virada)}
+.sl .cen .virada{display:block}
+.sl .lar{color:var(--lar)}
+.sl .rot+.t0,.sl .rot+.t1{margin-top:24px}
+.sl .t1+.p,.sl .t0+.p,.sl .t1+.ap{margin-top:32px}
+.sl .t2+.ap{margin-top:12px}
+/* número: sempre em mono, com a unidade junto */
+.sl .num{font-family:"DM Mono",monospace;font-weight:500;letter-spacing:-.05em;word-spacing:-.3em;line-height:.95;white-space:nowrap;font-size:104px}
+.sl .num.gg{font-size:240px}.sl .num.g{font-size:176px}.sl .num.m{font-size:64px}
+/* origem do número: m cheio, s xadrez, e contorno */
+.sl .selo{display:inline-flex;align-items:center;gap:14px;font:500 24px/1 "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.sl .selo i{width:22px;height:22px;flex:none}
+.sl .selo .m{background:currentColor}.sl .selo .e{box-shadow:inset 0 0 0 3px currentColor}
+.sl .selo .s{background:conic-gradient(currentColor 0 25%,transparent 0 50%,currentColor 0 75%,transparent 0)}
+/* peças */
+.sl .logo{display:block;width:260px}
+.sl .pills{display:flex;flex-wrap:wrap;gap:16px;margin-top:40px}
+.sl .pill{display:inline-flex;align-items:center;gap:12px;font-size:26px;line-height:1;padding:14px 24px;border-radius:99px;border:1px solid var(--fio);white-space:nowrap}
+.sl.escuro .pill,.sl.quente .pill{border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.1)}
+.sl .pill::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.sl .ic{display:grid;place-items:center;width:88px;height:88px;flex:none;border-radius:16px;background:var(--quad)}
+.sl .ic img{width:52px;height:52px;display:block}
+.sl.escuro .ic img,.sl.quente .ic img{filter:invert(1)}
+.sl .placa{--txt:#0f1b24;--apoio:#5f6c73;--fio:#e2e5e6;--quad:#eff0f1;--virada:#2c4e64;background:#fff;color:var(--txt);border-radius:16px;padding:48px;box-shadow:0 16px 48px rgba(0,0,0,.24)}
+.sl .placa .ic img{filter:none!important}
+.sl .lisa{background:var(--fundo);border:1px solid var(--fio);border-radius:16px;padding:48px}
+.sl .lin>*{border-top:1px solid var(--fio);padding:28px 0}
+.sl .lin>:last-child{border-bottom:1px solid var(--fio)}
+.sl .seq{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:32px;text-align:center;position:relative}
+.sl .seq::before{content:"";position:absolute;top:43px;height:2px;left:calc(50%/var(--n));right:calc(50%/var(--n));background:var(--lar)}
+.sl .passo{position:relative;display:grid;place-items:center;width:88px;height:88px;margin:0 auto 32px;border-radius:16px;background:var(--quad);font:500 28px/1 "DM Mono",monospace}
+.sl table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left}
+.sl table th{font:500 24px/1.2 "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--apoio);padding:24px 28px;border-top:2px solid var(--txt)}
+.sl table td{font-size:30px;line-height:1.3;padding:24px 28px;border-top:1px solid var(--fio);vertical-align:top}
+.sl table tr:last-child td{border-bottom:2px solid var(--txt)}
+.sl table td:first-child{font-weight:500}
+.sl .rec{background:#eef3f6}
+.sl .barra{height:28px;border-radius:0 4px 4px 0;background:#b4c7d3}
+.sl .barra.alvo{background:var(--lar)}
+.sl .niveis{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.sl .niveis i{display:block;height:28px;border-radius:4px}

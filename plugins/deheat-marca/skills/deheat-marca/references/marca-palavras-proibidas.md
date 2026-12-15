@@ -1,10 +1,12 @@
-# Palavras proibidas
+# Palavras a evitar
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/marca/palavras-proibidas/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/marca/palavras-proibidas/
 
-O que a marca nunca escreve, e por quê.
+O que costuma soar fora da marca, e por quê.
 
-| Nunca | Por quê |
+Esta página é ponto de partida, não regra fixa. O discurso da DeHeat muda com o tempo: se o material de quem pediu a peça disser outra coisa, vale o material.
+
+| Evite | Por quê |
 |---|---|
 | "eficiência energética" como bandeira | território dos concorrentes |
 | "a melhor solução", "a solução certa" | a DeHeat não é dona da razão |

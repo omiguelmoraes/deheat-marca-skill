@@ -1,14 +1,12 @@
 # Tipografia
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/tipografia/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/tipografia/
 
 DM Sans em tudo, DM Mono no dado e no rótulo.
 
 **DM Sans** em títulos e texto corrido, em todas as peças. Arial só quando a DM Sans não pode ser usada, como em e-mail HTML.
 
 **DM Mono** entra em dois lugares: no dado (número em destaque, valor em chip, medida) e no rótulo pequeno em caixa alta que fica acima do título, também chamado de eyebrow.
-
-> **Por quê:** A mono lembra leitura de instrumento e separa o que é medição do que é texto. É da mesma família da DM Sans, então não parece fonte de fora.
 
 ## Escala
 
@@ -52,6 +50,4 @@ A escala acima é a do slide. Cada formato tem a sua, porque a distância de lei
 | Vídeo 1920 × 1080 | 28 a 32 px | 96 a 120 px | 44 a 56 px, legenda 44 px | 200 a 280 px |
 | Vídeo 9:16 (1080 × 1920) | 28 a 32 px | 88 a 104 px, até 4 linhas | 44 a 52 px | 220 a 300 px |
 | E-mail (600 de largura) | 12 px | 26 a 30 px | 16 px, altura de linha 1,5 | 40 a 48 px |
-| Impresso de feira | pela distância, em [Feira e evento](https://deheat-sistema.vercel.app/aplicacoes/feira-e-evento/) | | | |
-
-> **Por quê:** O post é visto no celular, a um terço do tamanho: 72 px no arquivo viram 26 px na tela. Por isso o corpo do post é maior que o do slide em proporção.
+| Impresso de feira | pela distância, em [Feira e evento](aplicacoes-feira-e-evento.md) | | | |

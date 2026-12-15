@@ -1,6 +1,6 @@
 # Grid e composição
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/
+Atualizado em 30/11/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/
 
 Margem, grade e zonas de conteúdo, em proporção, para slide, post e vídeo.
 
@@ -21,15 +21,9 @@ Os valores são arredondados pro múltiplo de 8 mais próximo. Em 1080 a conta d
 
 ## Slide 1920 × 1080
 
-- Exemplo no guia: Slide e vídeo 16:9
-
 O título começa em 160, o conteúdo ocupa de 400 a 940 e o rodapé fica em 1000. O 1280 × 720 é o mesmo desenho multiplicado por 2/3.
 
-- Exemplo no guia: Slide 1280 × 720
-
 ## Post 1080 × 1350
-
-- Exemplo no guia: Post 4:5
 
 No vertical a grade cai pra 6 colunas. Duas colunas de texto lado a lado não cabem com leitura confortável: o texto ocupa as 6 e a imagem entra acima ou abaixo.
 
@@ -51,10 +45,8 @@ No vertical a grade cai pra 6 colunas. Duas colunas de texto lado a lado não ca
 - Conteúdo centralizado na sua área. O título de slide também é centralizado, num bloco estreito de até 8 colunas.
 - Rótulo, título e parágrafo andam juntos, com 16 px entre um e outro.
 - Imagem ao lado de texto fica alinhada no mesmo eixo vertical do texto.
-- Número em destaque vai sozinho e centralizado. No slide 1920, o número tem de 120 a 200 px, como na escala de [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/#escala-por-formato).
+- Número em destaque vai sozinho e centralizado. No slide 1920, o número tem de 120 a 200 px, como na escala de [Tipografia](fundamentos-tipografia.md).
 - Um bloco domina, ou o argumento vira lista.
 - Grade de blocos iguais só quando os itens são de fato paralelos.
 - Sem bloco dentro de bloco.
 - Margem generosa. Área vazia é recurso.
-
-> **Por quê:** Bloco de título largo demais cansa a leitura no telão. Com até 8 colunas, o título quebra em duas linhas curtas e o olho volta pro começo sem se perder.

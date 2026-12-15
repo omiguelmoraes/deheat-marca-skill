@@ -1,11 +1,8 @@
 # Símbolo
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/simbolo/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/simbolo/
 
 Quando o símbolo aparece sozinho e como ele vira imagem.
-
-- Exemplo no guia: Preferencial
-- Exemplo no guia: Secundário, 3 cores
 
 ## O símbolo como imagem
 

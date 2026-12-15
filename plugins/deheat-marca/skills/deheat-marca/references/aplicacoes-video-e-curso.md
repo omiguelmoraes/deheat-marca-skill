@@ -1,12 +1,10 @@
 # Vídeo e curso
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/video-e-curso/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/aplicacoes/video-e-curso/
 
 Abertura, crédito de fala, cartela de dado e encerramento.
 
-Vídeo usa as mesmas peças do deck: textura, número, selo e logo. A escala de texto está em [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/#escala-por-formato), a margem em [Grid e composição](https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/#outros-formatos) e o movimento em [Movimento](https://deheat-sistema.vercel.app/fundamentos/movimento/).
-
-O conteúdo educacional explica o problema e as possibilidades. Ele não ensina a executar o serviço.
+Vídeo usa as mesmas peças do deck: textura, número, selo e logo. A escala de texto está em [Tipografia](fundamentos-tipografia.md), a margem em [Grid e composição](fundamentos-grid-e-composicao.md) e o movimento em [Movimento](fundamentos-movimento.md).
 
 ## Formatos
 
@@ -29,7 +27,7 @@ O conteúdo educacional explica o problema e as possibilidades. Ele não ensina 
 
 - Uma peça por vez na tela. Crédito de fala não divide a tela com frase nem com cartela.
 - O crédito sai depois de 5 s, sem animação de saída. Entre cenas, a troca é a cortina de pixel.
-- A cartela de dado segue [O número](https://deheat-sistema.vercel.app/fundamentos/o-numero/): selo de origem, nada inventado.
+- A cartela de dado segue [O número](fundamentos-o-numero.md): selo de origem, nada inventado.
 - Overlay transparente (crédito, cartela pra pôr sobre a gravação) leva o texto sempre numa placa, nunca solto sobre a imagem.
 
 ## Vertical
@@ -43,13 +41,3 @@ DM Sans 500 em branco, 44 px no horizontal, até duas linhas de 32 caracteres, c
 ## Thumbnail
 
 Título de até cinco palavras, de 120 a 160 px, sobre a textura. Logo pequeno num canto. Número grande quando o vídeo é sobre um resultado, com o selo. Sem rosto recortado com contorno, seta ou emoji.
-
-## Arquivo
-
-| Uso | Formato |
-| --- | --- |
-| Vídeo final | MP4 H.264, 30 qps, no tamanho do formato |
-| Overlay com transparência | MOV ProRes 4444 ou WebM com alfa |
-| Thumbnail | PNG ou JPG |
-
-> **Em decisão (proposta atual, pode mudar):** Em definição: o template pra baixar, a trilha sonora e se o curso tem uma abertura própria.

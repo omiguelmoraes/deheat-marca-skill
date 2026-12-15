@@ -1,6 +1,6 @@
 # Imagem
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/fundamentos/imagem/
+Atualizado em 14/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/imagem/
 
 O que qualifica uma foto para a marca, e quando a peça é tipográfica.
 
@@ -20,5 +20,3 @@ O que qualifica uma foto para a marca, e quando a peça é tipográfica.
 3. Zero imagem gerada por IA.
 4. Sem foto que sirva, a peça é tipográfica.
 5. Natureza, folhagem e cidade verde só em pauta de sustentabilidade. Nunca em capa, proposta, deck comercial ou topo do site, como o verde.
-
-> **Em decisão (proposta atual, pode mudar):** Em definição: se a marca usa banco de imagens com curadoria ou só acervo próprio, e quem cuida dessa curadoria.

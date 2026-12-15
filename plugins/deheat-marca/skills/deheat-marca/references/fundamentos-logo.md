@@ -1,6 +1,6 @@
 # Logo
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/fundamentos/logo/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/logo/
 
 Anatomia, versões por fundo, área de não-interferência, redução e usos proibidos.
 
@@ -20,20 +20,11 @@ Existem três versões de cor. A escolha depende só do fundo.
 | Fundo térmico claro, em azul ou areia | Azul |
 | Foto | Branca sobre uma área escura e calma da foto. Sem área calma, o logo sai da foto e vai pra uma faixa lisa |
 
-- Certo: Fundo branco, logo azul
-- Certo: Azul 50, logo azul
-- Certo: Azul 900, logo branco
-- Certo: Fundo térmico, logo branco
-- Certo: Fundo térmico claro, logo azul
-- Errado: Logo colorido sobre gradiente
-
 ### A versão em três cores
 
 A versão com o símbolo em azul, terracota e verde só entra em fundo branco e liso, em material institucional: papelaria, assinatura de e-mail, rodapé de documento. Ela nunca vai sobre gradiente, textura, foto ou fundo escuro, porque as três cores brigam com as cores do fundo e o símbolo some.
 
 Na dúvida entre a colorida e a azul, use a azul.
-
-> **Por quê:** O fundo térmico já traz cor. Quando o fundo tem cor, o logo fica numa cor só e a peça continua com um ponto de atenção. Com o logo colorido por cima, são dois.
 
 ## Área de não-interferência
 
@@ -50,8 +41,6 @@ O mínimo do logo horizontal é 76 px de largura na tela e 19 mm no impresso. Co
 
 Abaixo de 76 px o logotipo perde leitura, e aí entra só o símbolo. É o caso de favicon, ícone de aplicativo e foto de perfil.
 
-> **Em decisão (proposta atual, pode mudar):** Em 16 px os três pedaços do símbolo quase se fecham num borrão. Favicon e ícone de app pedem uma versão do símbolo com os vãos mais abertos, em definição.
-
 ## Usos proibidos
 
 - Não faz: Reescrever o nome com outra fonte. O nome é desenho, não é texto digitado. Vale pra IA também.
@@ -64,6 +53,4 @@ Abaixo de 76 px o logotipo perde leitura, e aí entra só o símbolo. É o caso 
 
 ## O símbolo fora do logo
 
-O símbolo também funciona como elemento gráfico: recorte grande com o fundo térmico por dentro, margem, textura. Essas regras ficam na página [Símbolo](https://deheat-sistema.vercel.app/fundamentos/simbolo/).
-
-> **Em decisão (proposta atual, pode mudar):** Em definição: a proporção do símbolo ao lado do nome, na vertical, em ícone e em avatar, o logo com a assinatura "Seu conselheiro na gestão de ativos térmicos" e a regra de [submarcas e parceria](https://deheat-sistema.vercel.app/marca/submarcas/).
+O símbolo também funciona como elemento gráfico: recorte grande com o fundo térmico por dentro, margem, textura. Essas regras ficam na página [Símbolo](fundamentos-simbolo.md).

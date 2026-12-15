@@ -1,10 +1,10 @@
 # Post e carrossel
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/post-e-carrossel/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/aplicacoes/post-e-carrossel/
 
 Post, carrossel e capa da página, no LinkedIn e no Instagram.
 
-Vale pro post e pro carrossel do Instagram e do LinkedIn. Tamanhos de texto em [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/), grade em [Grid e composição](https://deheat-sistema.vercel.app/fundamentos/grid-e-composicao/).
+Vale pro post e pro carrossel do Instagram e do LinkedIn. Tamanhos de texto em [Tipografia](fundamentos-tipografia.md), grade em [Grid e composição](fundamentos-grid-e-composicao.md).
 
 ## Carrossel
 
@@ -15,7 +15,7 @@ Vale pro post e pro carrossel do Instagram e do LinkedIn. Tamanhos de texto em [
 | Número ou frase | uma tela no meio pode levar textura, com o número ou a frase sobre ela |
 | Fechamento | a chamada (seguir, ler, conversar) e o site. Logo de novo |
 
-- Textura em no máximo metade das telas. Capa e fechamento contam.
+- Quanto de textura: Que formato usar.
 - Número da tela no canto inferior direito, `02 / 10`, em DM Mono. A capa não tem.
 - Logo só na capa e no fechamento.
 - O título de cada tela se entende sem as outras: quem vê uma tela solta no feed precisa entender o assunto.
@@ -33,4 +33,4 @@ Primeira linha com a ideia inteira, porque o resto fica escondido. Sem hashtag e
 
 Post de blog, de dado, newsletter e evento. Depois um carrossel de três telas, que abre no frio e fecha no quente, e a capa da página no LinkedIn.
 
-Título curto pode ir sobre a parte escura da textura. Texto longo vai numa área lisa, numa placa ou num trecho em que a textura já se desfez. As regras estão em [Fundo térmico](https://deheat-sistema.vercel.app/fundamentos/texturas/). Pra montar uma imagem dessas sem abrir o Figma, use o [gerador](https://deheat-sistema.vercel.app/recursos/gerador/).
+Texto sobre a textura segue [Fundo térmico](fundamentos-texturas.md). Pra montar uma imagem dessas sem abrir o Figma, use o [gerador](https://deheat-sistema.vercel.app/recursos/gerador/).

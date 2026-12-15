@@ -1,14 +1,14 @@
 # Montagem de slide
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/aplicacoes/montagem-de-slide/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/aplicacoes/montagem-de-slide/
 
 Deck comercial e qualquer apresentação. As regras que valem pra todo slide, do alinhamento ao número da página.
 
-Os modelos de [Variações de layout](https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/) dizem como um slide pode ser. Esta página diz como eles convivem num deck: quanto de textura, onde vai a cor, como alinhar e o que se repete de um slide pro outro.
+Os modelos de [Modelos de layout](aplicacoes-variacoes-de-layout.md) dizem como um slide pode ser. Esta página diz como eles convivem num deck: quanto de textura, como alinhar e o que se repete de um slide pro outro.
 
 ## Deck comercial
 
-Oito tipos de slide. A textura aparece em capa, dado e fechamento. Tabela e processo ficam em fundo claro, sem caixa.
+Oito tipos de slide, como eles convivem num deck curto. Tabela e processo ficam em fundo claro, sem caixa.
 
 ## Formato
 
@@ -16,17 +16,18 @@ O material mantém o formato em que vai ser usado. Apresentação é 16:9, mesmo
 
 ## Quanto de textura
 
-A textura entra em metade dos slides, no máximo. Num deck de catorze, são de cinco a sete.
+O limite por peça está em Que formato usar. Por tipo de slide:
 
 | Slide | Textura |
 | --- | --- |
 | Capa e fechamento | sempre |
 | Abertura de seção, um número, uma frase | sim, em painel, faixa ou quadro inteiro |
 | Cartões e placas, até quatro | sim, subindo por trás das placas |
-| Lista longa, etapas, comparação | não, fundo liso escuro ou claro |
-| Tabela e matriz | não, fundo branco |
+| Agenda, cronograma, escopo, lista curta | sim, em painel na lateral ou por trás da placa, com o texto na parte lisa |
+| Etapas em linha, comparação, diagrama | não, fundo liso escuro ou claro |
+| Tabela, matriz e gráfico | não, fundo liso |
 
-Dois slides seguidos não repetem a mesma forma de textura no mesmo lado. Slide denso fica liso.
+Dois slides seguidos não repetem a mesma forma de textura no mesmo lado. Três slides lisos seguidos pedem uma imagem no próximo: textura, ilustração ou foto. As outras regras de variedade estão em [Modelos de layout](aplicacoes-variacoes-de-layout.md).
 
 ## Alinhamento
 
@@ -36,10 +37,6 @@ Dois slides seguidos não repetem a mesma forma de textura no mesmo lado. Slide 
 | Com painel lateral, lista, tabela ou cartões em grade | à esquerda |
 
 Um deck inteiro alinhado à esquerda fica monótono. Alterne conforme o conteúdo.
-
-## Cor de destaque
-
-Slide liso, e página de documento, leva um acento em laranja `#ef7c3d`, num só tipo de elemento. O destaque laranja de um gráfico ou de uma tabela conta como esse acento: com ele na página, nada mais fica laranja. Os tipos de elemento: a linha das etapas, os ícones, um número ou as setas. Nunca em texto corrido, e nunca em dois tipos de elemento no mesmo slide. Tabela e matriz densas ficam sem acento.
 
 ## O que se repete
 
@@ -57,6 +54,8 @@ Sobre textura clara, o número da página vai numa aba escura encostada na borda
 Texto à esquerda e textura à direita, com o logo no alto à esquerda. Rótulo, título, uma frase e, se houver, as palavras-chave em pill.
 
 Na capa e no fechamento, a textura sangra até as bordas do slide: encosta no topo, na base e no lado de fora, sem moldura, sem raio e sem margem. Painel de textura com raio fica pros slides internos.
+
+No fechamento, logo, frase e contato ficam na parte lisa, como na capa. Se a composição for centralizada, vão numa placa lisa sobre a textura.
 
 ## Pill
 
@@ -99,7 +98,7 @@ O conteúdo ocupa o meio da área entre o título e o rodapé. Slide com pouco c
 
 ## Estágios com ilustração
 
-Evolução em estágios pode usar a mesma peça de [Ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/) em estados diferentes, do mais apagado ao mais vivo, uma por estágio, com seta no acento entre elas.
+Evolução em estágios pode usar a mesma peça de [Ilustração](fundamentos-ilustracao.md) em estados diferentes, do mais apagado ao mais vivo, uma por estágio, com seta no acento entre elas.
 
 ## Sequência numerada
 
@@ -113,23 +112,18 @@ Um fundo só, composição centralizada. O antes fica pequeno e apagado, o depoi
 
 O símbolo recortado entra onde o logo não aparece, como numa peça central que representa o produto. No slide em que o logo completo já está, o símbolo não repete.
 
-## Gráfico e figura que vêm de print
-
-Print de software, de planilha ou de outro material não entra no slide. O gráfico é refeito com os dados, seguindo [Tabela e gráfico](https://deheat-sistema.vercel.app/fundamentos/tabela-e-grafico/). Sem os dados, o slide leva só a conclusão em texto e o número principal, e a figura fica pendente fora da peça. Caixa de "a redesenhar" não vai pro slide.
-
 ## Medidas
 
 Quando um exemplo deste guia e a regra escrita divergirem, vale a regra escrita. Os exemplos são reduzidos pra caber na página.
 
 | Medida, num slide de 1920 | Valor |
 | --- | --- |
-| Margem | 120 |
-| Título de capa e de abertura | 80 a 110 px |
-| Título de slide de conteúdo | 64 a 72 px, em até 2 linhas |
 | Raio de cartão, placa e quadrado de ícone | 16 px |
 | Raio de painel de textura e de foto | 24 px |
 | Raio de chip e de barra de gráfico | 4 px |
 | Sombra | só na placa sobre textura, leve |
+
+Título de conteúdo em até 2 linhas. Tamanho de texto em [Tipografia](fundamentos-tipografia.md), margem em [Grid e composição](fundamentos-grid-e-composicao.md) e o acento laranja em [Cor](fundamentos-cor.md).
 
 Slide não tem botão nem link sublinhado. Contato vai em texto.
 
@@ -139,6 +133,4 @@ Título de mais de uma linha tem as linhas com largura parecida, e nunca termina
 
 ## Diagrama de sistema
 
-O fluxo de um sistema é montado com as peças de [Ilustração](https://deheat-sistema.vercel.app/fundamentos/ilustracao/), ligadas por tubulação nos bocais, na mesma grade. Ida em laranja, retorno na cor fria da própria ilustração. Peça solta, sem conexão desenhada, não entra no fluxo. Onde não existe a peça com conexão, entra só o terminal da tubulação com rótulo em DM Mono.
-
-> **Em decisão (proposta atual, pode mudar):** Em definição: as conexões das peças soltas da biblioteca de ilustração, pra montar um sistema inteiro.
+O fluxo de um sistema é montado com as peças de [Ilustração](fundamentos-ilustracao.md), ligadas por tubulação nos bocais, na mesma grade. Ida em laranja, retorno na cor fria da própria ilustração. Peça solta, sem conexão desenhada, não entra no fluxo. Onde não existe a peça com conexão, entra só o terminal da tubulação com rótulo em DM Mono.

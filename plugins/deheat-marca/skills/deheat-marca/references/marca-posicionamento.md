@@ -1,8 +1,10 @@
 # Posicionamento
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/marca/posicionamento/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/marca/posicionamento/
 
-Categoria, papel, promessa e assinatura. O que a DeHeat é e o que ela não faz.
+Categoria, papel, promessa e assinatura. O que a DeHeat é.
+
+Esta página é ponto de partida, não regra fixa. O discurso da DeHeat muda com o tempo: se o material de quem pediu a peça disser outra coisa, vale o material.
 
 ## Categoria
 
@@ -24,16 +26,8 @@ Decidir com dados, defender com números, provar com verificação.
 
 Vai ao lado do logo.
 
-## O que faz e o que não faz
+## Independência
 
-**Faz · Faz**
-- Diagnóstico e validação técnica antes do investimento
-- Simulação termoenergética calibrada com dado real
-- Verificação do resultado depois da entrega
-- Desenvolvimento da capacidade interna de decidir
+A DeHeat é independente de fabricante: não vende equipamento e não executa obra. É o que sustenta o papel de conselheiro, e nenhuma peça sugere o contrário.
 
-**Não faz · Não faz**
-- Projeto executivo, instalação ou obra
-- Venda de equipamento: é independente de fabricante
-- Inventário ou compensação de carbono
-- Eficiência elétrica, como solar e iluminação
+O escopo de cada serviço vem do comercial. A peça só cita serviço que quem pediu informou.

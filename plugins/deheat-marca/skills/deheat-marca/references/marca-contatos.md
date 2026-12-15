@@ -1,6 +1,6 @@
 # Contatos
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/marca/contatos/
+Atualizado em 10/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/marca/contatos/
 
 Site, e-mail e LinkedIn da DeHeat e de quem apresenta. É o que entra no fechamento, na assinatura e no rodapé.
 

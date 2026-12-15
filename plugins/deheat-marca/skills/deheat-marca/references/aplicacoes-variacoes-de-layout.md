@@ -1,26 +1,128 @@
-# Variações de layout
+# Modelos de layout
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/
 
-Oito modelos de slide e post, com cinco variações cada.
+Os modelos de slide e de post, prontos pra copiar, e como combinar sem repetir.
 
-Oito modelos pro dia a dia, cada um com cinco variações. A regra de cada modelo diz quanto de textura entra conforme o conteúdo cresce. Pra escolher o modelo, comece por [Que formato usar](https://deheat-sistema.vercel.app/aplicacoes/que-formato-usar/).
+Cada modelo de slide já vem com fonte, cor, margem, logo e textura no lugar. Quem monta troca o conteúdo e gasta o tempo com a história. O elemento certo pra cada objetivo está em Que formato usar.
 
-## Slide · um número em destaque
+## Como combinar
 
-O número é o assunto. Muda a cor, a forma da textura e o lado, e o número segue sendo o maior elemento.
+- **Escolha o modelo antes de escrever o slide.** Uma linha por slide: o que ele comunica e qual modelo usa. É nessa lista que se troca, antes de montar.
+- **Modelo não repete em sequência.** No deck inteiro, o mesmo modelo aparece no máximo duas vezes, e na segunda muda o lado, o fundo ou a imagem.
+- **O fundo alterna.** No máximo dois slides seguidos com o mesmo fundo.
+- **A imagem varia.** A cada cinco slides entram pelo menos três tipos diferentes entre textura, ilustração, foto, ícone, número e gráfico.
+- **Denso e leve se alternam.** Depois de tabela, gráfico ou texto longo vem uma frase, um número ou uma imagem.
+- **Se o conteúdo não cabe, troque de modelo ou divida em dois slides.** Não diminua a fonte.
 
-## Slide · vários números
+O modelo é ponto de partida. Dá pra espelhar, trocar o fundo, trocar a forma da textura e mudar a quantidade de itens. Quando nenhum serve, monte um novo com as mesmas medidas e classes.
 
-Com mais de um número, a textura recua e os números ficam do mesmo tamanho.
+## Slide · abrir
 
-## Slide · muito texto
+Capa, capítulo e agenda. Título curto, imagem grande.
 
-Quanto mais texto, menor a textura. Ela vira painel estreito, faixa ou quadro, e o texto corrido fica na parte lisa.
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `capa-textura` | Abertura de qualquer deck | título de até 6 palavras por linha em 3 linhas, uma frase, até 4 pills | textura | escuro |
+| `capa-foto` | Abertura quando existe uma foto boa da instalação ou da equipe | título de até 3 linhas | foto | escuro |
+| `secao-numero` | Abrir um capítulo do deck, no frio | título de até 4 linhas curtas | textura | escuro |
+| `secao-base` | Abrir um capítulo ou soltar uma afirmação forte | título de 2 linhas | textura | escuro |
+| `agenda` | Sumário, roteiro ou agenda | de 4 a 6 itens, uma linha cada | textura | claro |
 
-## Slide · capa e abertura de seção
+## Slide · uma ideia
 
-Texto curto, textura grande. É onde o elemento da marca aparece inteiro.
+Frase sozinha, pra dar respiro entre slides densos.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `frase-claro` | Uma ideia ou crença, com virada na segunda metade | 2 frases curtas, até 4 linhas | nenhuma | claro |
+| `frase-pico` | Uma frase de respiro entre dois slides densos | título de até 2 linhas, uma frase | textura | escuro |
+| `citacao-foto` | Fala de uma pessoa, com foto e autorização | frase de até 25 palavras, nome e cargo | foto | gelo |
+
+## Slide · número
+
+O número é o maior elemento. Com mais de um, a textura recua.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `numero-vale` | Um resultado é o assunto do slide | número de até 8 caracteres, uma frase de 2 linhas | textura | escuro |
+| `numero-lado` | Um resultado em slide claro, depois de slides escuros | número de até 8 caracteres, uma frase | textura | claro |
+| `numero-argumento` | O número apoia um argumento, que é o principal | título de 3 linhas, um parágrafo de até 40 palavras | textura | gelo |
+| `numeros-faixa` | Dois a quatro resultados de mesmo peso | números de até 7 caracteres, uma linha cada | textura | escuro |
+| `numeros-lista` | Três a cinco números do mesmo projeto | uma linha por número | textura | claro |
+| `numero-placa` | Um resultado puxa outros dois | um número grande e dois de apoio | textura | gelo |
+
+## Slide · texto e lista
+
+Quanto mais texto, menor a textura.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `texto-lateral` | Explicar um contexto que precisa de texto corrido | título de 2 linhas, dois parágrafos de até 35 palavras | textura | escuro |
+| `pontos-icone` | Três a seis pontos paralelos, cada um com um ícone que faz sentido | título de até 4 linhas, nome e uma linha por ponto | ícone | claro |
+| `colunas-icone` | As quatro lentes da DeHeat, com estes nomes e ícones, ou de 3 a 4 frentes de mesmo peso | nome e até 12 palavras por coluna | ícone | escuro |
+| `placas-textura` | Duas a quatro entregas ou frentes, em destaque | nome e até 15 palavras por placa | textura e ícone | escuro |
+| `placa-inteira` | Escopo, o que entra e o que não entra, duas listas | até 4 linhas por lista | textura | escuro |
+
+## Slide · foto e ilustração
+
+Sem foto enviada por quem pediu, use um modelo de ilustração. Equipamento vem sempre da biblioteca.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `ilustracao-painel` | Apresentar um equipamento | título de 2 linhas, até 3 linhas de dado | ilustração | gelo |
+| `ilustracao-centro` | Um equipamento com pontos de atenção ou de medição em volta | 4 pontos, nome e uma linha | ilustração | claro |
+| `ilustracao-estagios` | Evolução do mesmo equipamento em três estágios | nome e uma linha por estágio | ilustração | escuro |
+| `foto-painel` | Mostrar a instalação e explicar o que se vê | título de 3 linhas, um parágrafo | foto | claro |
+| `foto-placa` | Foto forte em slide inteiro, com uma ideia só | título de 3 linhas, uma frase | foto | escuro |
+| `foto-faixa` | Abrir um case ou um capítulo com foto larga | título de 2 linhas, uma frase ao lado | foto | claro |
+
+## Slide · processo
+
+Etapas em ordem, com ou sem prazo.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `etapas-linha` | Etapas em ordem, de três a cinco | nome e até 8 palavras por etapa | nenhuma | gelo |
+| `etapas-vertical` | Cronograma ou etapas com prazo e descrição maior | de 3 a 5 linhas, prazo, nome e uma frase | textura | escuro |
+
+## Slide · comparação
+
+Duas situações, ou opções na mesma tabela.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `antes-depois` | Mostrar uma virada: como era e como fica | uma frase curta de cada lado | nenhuma | escuro |
+| `lado-a-lado` | Duas situações ou duas opções com o mesmo peso | título curto, três linhas de cada lado | ilustração | claro |
+| `tabela-comparativa` | Opções comparadas, com a que o estudo sustenta em destaque | 2 a 3 opções, até 6 linhas | nenhuma | claro |
+
+## Slide · gráfico e régua
+
+O título é a conclusão. A régua de temperatura só entra quando o assunto é temperatura.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `grafico-barras` | Itens comparados numa medida só | de 4 a 7 barras, conclusão no título | nenhuma | claro |
+| `grafico-linha` | Uma medida ao longo do tempo, com antes e depois | até 2 linhas, conclusão no título | nenhuma | escuro |
+| `regua-maturidade` | Dizer em que nível o cliente está e onde quer chegar | título de 2 linhas, uma frase, cinco nomes de nível dados por quem pediu | textura | escuro |
+| `regua-temperatura` | Uma faixa de temperatura, o lido contra o necessário | título de 2 linhas, dois valores | nenhuma | claro |
+
+## Slide · case
+
+Sem nome de cliente, a não ser com autorização.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `case-sequencia` | Case sem nome de cliente: problema, solução e resultado | título com o contexto, até 18 palavras por coluna | ilustração | gelo |
+
+## Slide · fechar
+
+No quente, com o próximo passo e o contato na parte lisa.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `fecho-quente` | Fechamento com uma chamada e o contato | título de 3 linhas, contato | textura | quente |
+| `fecho-placa` | Fechamento com os próximos passos na mesma tela | título de 1 linha, três passos, contato | textura | quente |
 
 ## Post 4:5 · dado
 
@@ -29,13 +131,3 @@ No post o número ocupa a largura. A textura muda de cor, de forma e de lugar pr
 ## Post 4:5 · título, do curto ao longo
 
 Título curto, textura grande. Título longo, textura pequena ou nenhuma.
-
-## Slide · foto e ícone
-
-A textura divide o espaço com foto, ícone e ilustração. O texto segue o mesmo critério: painel, placa ou respiro.
-
-## Slide · régua, progresso e processo
-
-A régua é fina e fica junto do texto. A textura acompanha em painel ou faixa.
-
-> **Em decisão (proposta atual, pode mudar):** Estes modelos ainda não são template. Em definição: um elemento de cor pros layouts de imagem em fundo branco, sem textura, como uma linha ou a régua em divisória.

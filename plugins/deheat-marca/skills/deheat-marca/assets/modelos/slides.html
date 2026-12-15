@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>DeHeat · modelos de slide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="slide.css">
+<style>body{margin:0;background:#8b959b}.sl{margin:0 auto 40px}</style></head><body>
+
+<!-- capa-textura · Abertura de qualquer deck · cabe: título de até 6 palavras por linha em 3 linhas, uma frase, até 4 pills -->
+<section class="sl escuro" data-modelo="capa-textura">
+  <div class="tx" style="left:1000px;right:0;top:0;bottom:0"><canvas data-t data-campo="encosta" data-g="14" data-z="1.2"></canvas></div>
+  <img class="b logo" style="left:120px;top:120px" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat">
+  <div class="b" style="left:120px;bottom:120px;width:860px">
+    <p class="rot">Tipo de apresentação · assunto</p>
+    <h1 class="t0">Medir antes de decidir o investimento.</h1>
+    <p class="p">Uma frase dizendo o que a pessoa vai levar desta conversa.</p>
+    <div class="pills"><span class="pill">Água gelada</span><span class="pill">Vapor</span></div>
+  </div>
+</section>
+
+<!-- capa-foto · Abertura quando existe uma foto boa da instalação ou da equipe · cabe: título de até 3 linhas -->
+<section class="sl escuro" data-modelo="capa-foto">
+  <div class="foto" style="left:880px;right:0;top:0;bottom:0"><span class="falta">[FOTO] foto da instalação ou da equipe</span></div>
+  <img class="b logo" style="left:120px;top:120px" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat">
+  <div class="b" style="left:120px;bottom:120px;width:680px">
+    <p class="rot">Tipo de apresentação · assunto</p>
+    <h1 class="t0" style="font-size:88px">Vamos medir antes de decidir.</h1>
+  </div>
+</section>
+
+<!-- secao-numero · Abrir um capítulo do deck, no frio · cabe: título de até 4 linhas curtas -->
+<section class="sl escuro" data-modelo="secao-numero">
+  <div class="tx" style="left:760px;right:0;top:0;bottom:0"><canvas data-t data-ramp="frio" data-campo="encosta" data-g="14" data-gama="1.15"></canvas></div>
+  <p class="b num g" style="left:120px;top:120px;color:var(--apoio)">02</p>
+  <div class="b" style="left:120px;bottom:120px;width:660px">
+    <p class="rot">Método</p>
+    <h2 class="t0" style="font-size:88px">Como a decisão é conduzida.</h2>
+  </div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- secao-base · Abrir um capítulo ou soltar uma afirmação forte · cabe: título de 2 linhas -->
+<section class="sl escuro" data-modelo="secao-base">
+  <div class="tx" style="inset:0"><canvas data-t data-campo="base" data-g="12"></canvas></div>
+  <div class="b" style="left:120px;top:120px;width:1300px">
+    <p class="rot">O ponto de partida</p>
+    <h2 class="t0"><span style="display:block">O ativo é um só.</span> <span style="display:block">A decisão é fragmentada.</span></h2>
+  </div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- agenda · Sumário, roteiro ou agenda · cabe: de 4 a 6 itens, uma linha cada -->
+<section class="sl claro" data-modelo="agenda">
+  <div class="tx raio" style="left:40px;top:40px;bottom:40px;width:560px"><canvas data-t data-campo="mancha" data-ramp="frio" data-g="14"></canvas></div>
+  <div class="b col meio" style="left:720px;right:120px;top:120px;bottom:120px">
+    <p class="rot">Agenda</p>
+    <h2 class="t1">O que vamos ver hoje.</h2>
+    <div class="lin" style="margin-top:56px">
+      <div class="g" style="grid-template-columns:120px 1fr"><span class="rot">01</span><span class="p">O cenário de hoje</span></div>
+      <div class="g" style="grid-template-columns:120px 1fr"><span class="rot">02</span><span class="p">O que a medição mostra</span></div>
+      <div class="g" style="grid-template-columns:120px 1fr"><span class="rot">03</span><span class="p">As alternativas comparadas</span></div>
+      <div class="g" style="grid-template-columns:120px 1fr"><span class="rot">04</span><span class="p">Próximos passos</span></div>
+    </div>
+  </div>
+  <p class="pg">02 / 15</p>
+</section>
+
+<!-- frase-claro · Uma ideia ou crença, com virada na segunda metade · cabe: 2 frases curtas, até 4 linhas -->
+<section class="sl claro" data-modelo="frase-claro">
+  <div class="b col meio cen" style="inset:120px 200px">
+    <p class="rot">A pergunta por trás</p>
+    <h2 class="t0" style="font-size:112px">O custo inicial domina a conversa. <span class="virada">O ciclo de vida paga a conta.</span></h2>
+  </div>
+  <p class="pg">06 / 15</p>
+</section>
+
+<!-- frase-pico · Uma frase de respiro entre dois slides densos · cabe: título de até 2 linhas, uma frase -->
+<section class="sl escuro" data-modelo="frase-pico">
+  <div class="tx" style="inset:0"><canvas data-t data-campo="labareda" data-g="14" data-gama="1.7" data-respiro="cima" data-r0=".42" data-r1=".85"></canvas></div>
+  <div class="b cen col" style="left:260px;right:260px;top:150px">
+    <p class="rot">Em resumo</p>
+    <h2 class="t0">Sem medição, a decisão é uma aposta.</h2>
+    <p class="p" style="width:900px">Uma linha que completa a ideia, sem repetir o título.</p>
+  </div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- citacao-foto · Fala de uma pessoa, com foto e autorização · cabe: frase de até 25 palavras, nome e cargo -->
+<section class="sl gelo" data-modelo="citacao-foto">
+  <div class="foto raio" style="right:40px;top:40px;bottom:40px;width:640px"><span class="falta">[FOTO] retrato de quem fala</span></div>
+  <div class="b col entre" style="left:120px;top:120px;bottom:120px;width:960px">
+    <p class="rot">Quem opera</p>
+    <p class="t1">“A fala da pessoa entra aqui, com as palavras dela, sem corrigir o jeito de dizer.”</p>
+    <div><p class="t2">[NOME]</p><p class="ap">[CARGO], [EMPRESA]</p></div>
+  </div>
+  <p class="pg aba" style="right:40px;bottom:88px">07 / 15</p>
+</section>
+
+<!-- numero-vale · Um resultado é o assunto do slide · cabe: número de até 8 caracteres, uma frase de 2 linhas -->
+<section class="sl escuro" data-modelo="numero-vale">
+  <div class="tx" style="inset:0"><canvas data-t data-campo="vale" data-g="12"></canvas></div>
+  <div class="b col cen" style="left:300px;right:300px;top:230px">
+    <p class="selo"><i class="m"></i>Medido</p>
+    <p class="num gg" style="margin:48px 0 40px">[NÚMERO]</p>
+    <p class="p" style="width:860px">Uma frase dizendo o que o número mede, onde e em quanto tempo.</p>
+  </div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- numero-lado · Um resultado em slide claro, depois de slides escuros · cabe: número de até 8 caracteres, uma frase -->
+<section class="sl claro" data-modelo="numero-lado">
+  <div class="tx raio" style="left:40px;top:40px;bottom:40px;width:640px"><canvas data-t data-campo="encosta" data-flip="x" data-g="14" data-gama="1.15"></canvas></div>
+  <div class="b col entre" style="left:800px;right:120px;top:120px;bottom:120px">
+    <p class="rot">Potencial do projeto</p>
+    <div><p class="selo" style="margin-bottom:48px"><i class="s"></i>Simulado</p><p class="num g">[NÚMERO]</p><p class="t2" style="margin-top:32px">por ano</p><p class="p" style="margin-top:32px;width:820px">Uma frase dizendo o que o número mede e de onde ele saiu.</p></div>
+  </div>
+  <p class="pg">07 / 15</p>
+</section>
+
+<!-- numero-argumento · O número apoia um argumento, que é o principal · cabe: título de 3 linhas, um parágrafo de até 40 palavras -->
+<section class="sl gelo" data-modelo="numero-argumento">
+  <div class="tx" style="left:0;right:0;bottom:0;height:560px"><canvas data-t data-ramp="gelo" data-campo="grad" data-g="14" data-gama="2"></canvas></div>
+  <div class="b" style="left:120px;top:130px;width:520px"><p class="selo"><i class="e"></i>Estimado</p><p class="num" style="margin-top:40px">[NÚMERO]</p><p class="ap" style="margin-top:24px">o que ele mede, em uma linha</p></div>
+  <div class="b" style="left:760px;top:120px;right:120px"><h2 class="t1">O argumento vem primeiro, e o número sustenta o que ele diz.</h2><p class="p">Um parágrafo curto explicando a causa. Duas ou três frases bastam, porque o resto é dito por quem apresenta.</p></div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- numeros-faixa · Dois a quatro resultados de mesmo peso · cabe: números de até 7 caracteres, uma linha cada -->
+<section class="sl escuro" data-modelo="numeros-faixa">
+  <div class="tx" style="left:0;right:0;bottom:0;height:470px"><canvas data-t data-campo="grad" data-g="12"></canvas></div>
+  <div class="b cen col" style="left:120px;right:120px;top:110px">
+    <p class="rot">Resultados medidos</p>
+    <h2 class="t1">O que a medição mudou em três projetos.</h2>
+  </div>
+  <div class="b g cen" style="left:120px;right:120px;top:380px;grid-template-columns:repeat(3,1fr);gap:48px;align-items:start">
+    <div><p class="num">[NÚMERO]</p><p class="ap" style="margin-top:20px">o que mede, projeto</p></div>
+    <div><p class="num">[NÚMERO]</p><p class="ap" style="margin-top:20px">o que mede, projeto</p></div>
+    <div><p class="num">[NÚMERO]</p><p class="ap" style="margin-top:20px">o que mede, projeto</p></div>
+  </div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- numeros-lista · Três a cinco números do mesmo projeto · cabe: uma linha por número -->
+<section class="sl claro" data-modelo="numeros-lista">
+  <div class="tx raio" style="right:40px;top:40px;bottom:40px;width:580px"><canvas data-t data-campo="mancha" data-g="14"></canvas></div>
+  <div class="b col entre" style="left:120px;width:1060px;top:120px;bottom:120px">
+    <div><p class="rot">Hospital · medido em 30 dias</p><h2 class="t1">Quatro números de um mesmo projeto.</h2></div>
+    <div class="lin">
+      <div class="g" style="grid-template-columns:420px 1fr;align-items:baseline"><span class="num m">[NÚMERO]</span><span class="p">o que ele mede</span></div>
+      <div class="g" style="grid-template-columns:420px 1fr;align-items:baseline"><span class="num m">[NÚMERO]</span><span class="p">o que ele mede</span></div>
+      <div class="g" style="grid-template-columns:420px 1fr;align-items:baseline"><span class="num m">[NÚMERO]</span><span class="p">o que ele mede</span></div>
+      <div class="g" style="grid-template-columns:420px 1fr;align-items:baseline"><span class="num m">[NÚMERO]</span><span class="p">o que ele mede</span></div>
+    </div>
+  </div>
+  <p class="pg aba" style="right:40px;bottom:88px">07 / 15</p>
+</section>
+
+<!-- numero-placa · Um resultado puxa outros dois · cabe: um número grande e dois de apoio -->
+<section class="sl gelo" data-modelo="numero-placa">
+  <div class="tx raio" style="left:40px;top:40px;bottom:40px;width:800px"><canvas data-t data-campo="tex" data-g="14"></canvas></div>
+  <div class="b placa" style="left:120px;width:640px;top:340px"><p class="selo"><i class="m"></i>Medido</p><p class="num" style="font-size:136px;margin:40px 0 28px">[NÚMERO]</p><p class="ap">o que ele mede, em até duas linhas</p></div>
+  <div class="b col entre" style="left:940px;right:120px;top:120px;bottom:140px">
+    <div><p class="rot">Contexto do projeto</p><h2 class="t1">O que os três números dizem juntos.</h2></div>
+    <div class="g" style="grid-template-columns:1fr 1fr;gap:40px;border-top:1px solid var(--fio);padding-top:40px"><div><p class="num m">[NÚMERO]</p><p class="ap" style="margin-top:16px">apoio um</p></div><div><p class="num m">[NÚMERO]</p><p class="ap" style="margin-top:16px">apoio dois</p></div></div>
+  </div>
+  <p class="pg">07 / 15</p>
+</section>
+
+<!-- texto-lateral · Explicar um contexto que precisa de texto corrido · cabe: título de 2 linhas, dois parágrafos de até 35 palavras -->
+<section class="sl escuro" data-modelo="texto-lateral">
+  <div class="tx" style="right:0;top:0;bottom:0;width:560px"><canvas data-t data-campo="lateral" data-g="14"></canvas></div>
+  <div class="b col entre" style="left:120px;width:1140px;top:120px;bottom:130px">
+    <div><p class="rot">Contexto</p><h2 class="t1">Todos têm uma parte da resposta.</h2></div>
+    <div class="g" style="grid-template-columns:1fr 1fr;gap:64px"><p class="p">O primeiro parágrafo descreve a situação como o cliente a vive hoje, sem apontar culpado.</p><p class="p">O segundo diz o que muda quando a informação fica num lugar só, e devolve a decisão pra ele.</p></div>
+  </div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- pontos-icone · Três a seis pontos paralelos, cada um com um ícone que faz sentido · cabe: título de até 4 linhas, nome e uma linha por ponto -->
+<section class="sl claro" data-modelo="pontos-icone">
+  <div class="b" style="left:120px;top:120px;width:560px"><p class="rot">O que entra na conta</p><h2 class="t1">Quatro fatores que mudam a decisão.</h2></div>
+  <div class="b g" style="left:800px;right:120px;top:120px;bottom:160px;grid-template-columns:1fr 1fr;gap:72px 64px;align-content:center">
+    <div><span class="ic"><img src="../icones/gauge.svg" alt=""></span><h3 class="t2" style="margin-top:32px">Carga real</h3><p class="ap">quanto o sistema usa, e não quanto foi previsto</p></div>
+    <div><span class="ic"><img src="../icones/clock.svg" alt=""></span><h3 class="t2" style="margin-top:32px">Horas de uso</h3><p class="ap">quando a demanda acontece ao longo do dia</p></div>
+    <div><span class="ic"><img src="../icones/wrench.svg" alt=""></span><h3 class="t2" style="margin-top:32px">Manutenção</h3><p class="ap">o que já foi feito e o que está por vir</p></div>
+    <div><span class="ic"><img src="../icones/lightning.svg" alt=""></span><h3 class="t2" style="margin-top:32px">Energia</h3><p class="ap">o custo de cada fonte hoje e no contrato</p></div>
+  </div>
+  <p class="pg">08 / 15</p>
+</section>
+
+<!-- colunas-icone · As quatro lentes da DeHeat, com estes nomes e ícones, ou de 3 a 4 frentes de mesmo peso · cabe: nome e até 12 palavras por coluna -->
+<section class="sl escuro" data-modelo="colunas-icone">
+  <div class="b cen col" style="left:120px;right:120px;top:130px"><p class="rot">As quatro lentes</p><h2 class="t1">Um ativo, quatro formas de olhar.</h2></div>
+  <div class="b g" style="left:120px;right:120px;top:480px;grid-template-columns:repeat(4,1fr);gap:48px">
+    <div style="border-top:2px solid var(--lar);padding-top:40px"><span class="ic"><img src="../icones/chart-line-up.svg" alt=""></span><h3 class="t2" style="margin-top:36px">Dados</h3><p class="ap">o que a medição mostra sobre o uso real</p></div>
+    <div style="border-top:2px solid var(--lar);padding-top:40px"><span class="ic"><img src="../icones/wrench.svg" alt=""></span><h3 class="t2" style="margin-top:36px">Manutenção</h3><p class="ap">a condição do ativo e o risco de parar</p></div>
+    <div style="border-top:2px solid var(--lar);padding-top:40px"><span class="ic"><img src="../icones/currency-circle-dollar.svg" alt=""></span><h3 class="t2" style="margin-top:36px">Investimento</h3><p class="ap">o custo de cada opção no ciclo de vida</p></div>
+    <div style="border-top:2px solid var(--lar);padding-top:40px"><span class="ic"><img src="../icones/leaf.svg" alt=""></span><h3 class="t2" style="margin-top:36px">Sustentabilidade</h3><p class="ap">a emissão de hoje e o que muda com a troca</p></div>
+  </div>
+  <p class="pg">09 / 15</p>
+</section>
+
+<!-- placas-textura · Duas a quatro entregas ou frentes, em destaque · cabe: nome e até 15 palavras por placa -->
+<section class="sl escuro" data-modelo="placas-textura">
+  <div class="tx" style="left:0;right:0;bottom:0;height:640px"><canvas data-t data-campo="grad" data-g="14"></canvas></div>
+  <div class="b" style="left:120px;top:120px;width:1100px"><p class="rot">Entregas</p><h2 class="t1">O que fica com a sua equipe.</h2></div>
+  <div class="b g" style="left:120px;right:120px;bottom:120px;height:500px;grid-template-columns:repeat(3,1fr);gap:32px">
+    <div class="placa col entre"><span class="ic"><img src="../icones/gauge.svg" alt=""></span><div><h3 class="t2">Medição</h3><p class="ap">a linha de base do sistema, com o dado bruto aberto</p></div></div>
+    <div class="placa col entre"><span class="ic"><img src="../icones/chart-line-up.svg" alt=""></span><div><h3 class="t2">Cenários</h3><p class="ap">as alternativas comparadas sobre a mesma base</p></div></div>
+    <div class="placa col entre"><span class="ic"><img src="../icones/seal-check.svg" alt=""></span><div><h3 class="t2">Critérios</h3><p class="ap">o que precisa ser verificado antes do aceite</p></div></div>
+  </div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- placa-inteira · Escopo, o que entra e o que não entra, duas listas · cabe: até 4 linhas por lista -->
+<section class="sl escuro" data-modelo="placa-inteira">
+  <div class="tx" style="inset:0"><canvas data-t data-campo="tex" data-g="14"></canvas></div>
+  <div class="b placa" style="inset:72px;padding:72px 80px">
+    <p class="rot">Escopo e limites</p>
+    <h2 class="t1">O que entra. <span class="virada">O que fica com terceiros.</span></h2>
+    <div class="g" style="grid-template-columns:1fr 1fr;gap:80px;margin-top:64px">
+      <div><p class="rot" style="margin-bottom:20px">Incluído</p><div class="lin"><p class="p">Primeiro item, em uma linha</p><p class="p">Segundo item, em uma linha</p><p class="p">Terceiro item, em uma linha</p></div></div>
+      <div><p class="rot" style="margin-bottom:20px">Não incluído</p><div class="lin"><p class="p">Primeiro item, em uma linha</p><p class="p">Segundo item, em uma linha</p><p class="p">Terceiro item, em uma linha</p></div></div>
+    </div>
+    <p class="pg" style="right:80px;bottom:48px">12 / 15</p>
+  </div>
+</section>
+
+<!-- ilustracao-painel · Apresentar um equipamento · cabe: título de 2 linhas, até 3 linhas de dado -->
+<section class="sl gelo" data-modelo="ilustracao-painel">
+  <div class="tx raio" style="right:40px;top:40px;bottom:40px;width:860px;background:#0f1b24"></div>
+  <img class="b ilus" style="right:150px;top:220px;width:640px;height:640px" src="../ilustracao/bomba-de-calor--aquecendo-escuro-limpo.svg" alt="Bomba de calor">
+  <div class="b col entre" style="left:120px;width:800px;top:120px;bottom:130px">
+    <div><p class="rot">O equipamento</p><h2 class="t1">Bomba de calor no lugar da caldeira.</h2><p class="p">Uma frase dizendo o papel dele no sistema.</p></div>
+    <div class="lin"><p class="p">Primeira característica que importa</p><p class="p">Segunda característica</p><p class="p">Condição em que ela não serve</p></div>
+  </div>
+  <p class="pg" style="color:#a9b6bd">07 / 15</p>
+</section>
+
+<!-- ilustracao-centro · Um equipamento com pontos de atenção ou de medição em volta · cabe: 4 pontos, nome e uma linha -->
+<section class="sl claro" data-modelo="ilustracao-centro">
+  <div class="b cen col" style="left:120px;right:120px;top:100px"><p class="rot">Onde medir</p><h2 class="t1">Quatro leituras no mesmo ativo.</h2></div>
+  <img class="b ilus" style="left:680px;top:340px;width:560px;height:580px" src="../ilustracao/chiller-a-agua--solta.svg" alt="Chiller a água">
+  <div class="b col" style="left:120px;width:460px;top:400px;gap:96px;text-align:right"><div><h3 class="t2">Temperatura</h3><p class="ap">na entrada e na saída da água</p></div><div><h3 class="t2">Vazão</h3><p class="ap">sem parar a operação</p></div></div>
+  <div class="b col" style="right:120px;width:460px;top:400px;gap:96px"><div><h3 class="t2">Energia</h3><p class="ap">no quadro do equipamento</p></div><div><h3 class="t2">Horas de uso</h3><p class="ap">ao longo de toda a medição</p></div></div>
+  <p class="pg">10 / 15</p>
+</section>
+
+<!-- ilustracao-estagios · Evolução do mesmo equipamento em três estágios · cabe: nome e uma linha por estágio -->
+<section class="sl escuro" data-modelo="ilustracao-estagios">
+  <div class="b cen col" style="left:120px;right:120px;top:110px"><p class="rot">Evolução</p><h2 class="t1">O mesmo tanque, três formas de operar.</h2></div>
+  <div class="b g cen" style="left:160px;right:160px;top:380px;grid-template-columns:1fr 60px 1fr 60px 1fr;gap:32px">
+    <div><img class="ilus" style="height:360px;margin:0 auto 40px" src="../ilustracao/tanque--inativa-escuro-limpo.svg" alt=""><h3 class="t2">Sem dado</h3><p class="ap">a falha aparece quando para</p></div>
+    <span class="t1 lar" style="margin-bottom:140px">→</span>
+    <div><img class="ilus" style="height:360px;margin:0 auto 40px" src="../ilustracao/tanque--padrao-escuro-limpo.svg" alt=""><h3 class="t2">Com rotina</h3><p class="ap">a manutenção segue um plano</p></div>
+    <span class="t1 lar" style="margin-bottom:140px">→</span>
+    <div><img class="ilus" style="height:360px;margin:0 auto 40px" src="../ilustracao/tanque--aquecendo-escuro-limpo.svg" alt=""><h3 class="t2">Com medição</h3><p class="ap">a decisão parte do uso real</p></div>
+  </div>
+  <p class="pg">11 / 15</p>
+</section>
+
+<!-- foto-painel · Mostrar a instalação e explicar o que se vê · cabe: título de 3 linhas, um parágrafo -->
+<section class="sl claro" data-modelo="foto-painel">
+  <div class="foto raio" style="left:40px;top:40px;bottom:40px;width:820px"><span class="falta">[FOTO] a instalação, com luz e o equipamento no centro</span></div>
+  <div class="b col entre" style="left:960px;right:120px;top:120px;bottom:130px">
+    <div><p class="rot">A instalação</p><h2 class="t1">O que a visita mostrou na casa de máquinas.</h2></div>
+    <p class="p">Um parágrafo com o que a foto não conta: a idade, o uso, o que já foi trocado e por quê.</p>
+  </div>
+  <p class="pg">04 / 15</p>
+</section>
+
+<!-- foto-placa · Foto forte em slide inteiro, com uma ideia só · cabe: título de 3 linhas, uma frase -->
+<section class="sl escuro" data-modelo="foto-placa">
+  <div class="foto" style="inset:0"><span class="falta">[FOTO] a instalação em quadro inteiro</span></div>
+  <div class="b placa" style="left:120px;bottom:120px;width:820px;padding:56px"><p class="rot">Case · hospital</p><h2 class="t1" style="font-size:60px">Quando o invisível aparece, a decisão muda.</h2><p class="ap">Uma frase de contexto, em até duas linhas.</p></div>
+  <p class="pg aba">07 / 15</p>
+</section>
+
+<!-- foto-faixa · Abrir um case ou um capítulo com foto larga · cabe: título de 2 linhas, uma frase ao lado -->
+<section class="sl claro" data-modelo="foto-faixa">
+  <div class="foto raio" style="left:40px;right:40px;top:40px;height:620px"><span class="falta">[FOTO] foto larga da instalação</span></div>
+  <div class="b g" style="left:120px;right:120px;bottom:130px;grid-template-columns:1.3fr 1fr;gap:80px;align-items:end"><div><p class="rot">Case</p><h2 class="t1">O que a medição revelou na cobertura.</h2></div><p class="p">Uma frase com o contexto: tipo de instalação, porte e o problema que abriu o projeto.</p></div>
+  <p class="pg">07 / 15</p>
+</section>
+
+<!-- etapas-linha · Etapas em ordem, de três a cinco · cabe: nome e até 8 palavras por etapa -->
+<section class="sl gelo" data-modelo="etapas-linha">
+  <div class="b cen col" style="left:120px;right:120px;top:130px"><p class="rot">Como funciona</p><h2 class="t1">Da primeira visita à verificação.</h2></div>
+  <div class="b" style="left:120px;right:120px;top:490px"><div class="seq" style="--n:4">
+    <div><span class="passo">01</span><h3 class="t2">Levantar</h3><p class="ap">o sistema e a documentação</p></div>
+    <div><span class="passo">02</span><h3 class="t2">Medir</h3><p class="ap">o uso real, sem parar a operação</p></div>
+    <div><span class="passo">03</span><h3 class="t2">Comparar</h3><p class="ap">as alternativas na mesma base</p></div>
+    <div><span class="passo">04</span><h3 class="t2">Verificar</h3><p class="ap">se o resultado apareceu</p></div>
+  </div></div>
+  <p class="pg">10 / 15</p>
+</section>
+
+<!-- etapas-vertical · Cronograma ou etapas com prazo e descrição maior · cabe: de 3 a 5 linhas, prazo, nome e uma frase -->
+<section class="sl escuro" data-modelo="etapas-vertical">
+  <div class="tx" style="left:0;bottom:0;top:0;width:640px"><canvas data-t data-ramp="frio" data-campo="grad" data-g="14" data-gama="1.8"></canvas></div>
+  <div class="b" style="left:120px;top:120px;width:480px"><p class="rot" style="color:#fff">Cronograma</p><h2 class="t1">O que acontece em cada semana.</h2></div>
+  <div class="b col meio" style="left:760px;right:120px;top:120px;bottom:140px"><div class="lin">
+    <div class="g" style="grid-template-columns:300px 1fr;align-items:baseline"><span class="rot lar">[PRAZO]</span><div><h3 class="t2">Primeira etapa</h3><p class="ap">o que é feito e quem participa</p></div></div>
+    <div class="g" style="grid-template-columns:300px 1fr;align-items:baseline"><span class="rot lar">[PRAZO]</span><div><h3 class="t2">Segunda etapa</h3><p class="ap">o que é feito e quem participa</p></div></div>
+    <div class="g" style="grid-template-columns:300px 1fr;align-items:baseline"><span class="rot lar">[PRAZO]</span><div><h3 class="t2">Terceira etapa</h3><p class="ap">o que é feito e quem participa</p></div></div>
+    <div class="g" style="grid-template-columns:300px 1fr;align-items:baseline"><span class="rot lar">[PRAZO]</span><div><h3 class="t2">Quarta etapa</h3><p class="ap">o que fica pronto no fim</p></div></div>
+  </div></div>
+  <p class="pg">13 / 15</p>
+</section>
+
+<!-- antes-depois · Mostrar uma virada: como era e como fica · cabe: uma frase curta de cada lado -->
+<section class="sl escuro" data-modelo="antes-depois">
+  <div class="b col meio cen" style="inset:120px 200px;gap:40px">
+    <div><p class="rot">Antes</p><p class="t2" style="color:var(--apoio);margin-top:20px">“Trocar por um igual.”</p></div>
+    <span class="t1 lar" style="line-height:1">↓</span>
+    <div><p class="rot">Depois</p><p class="t0" style="font-size:108px;margin-top:24px">Trocar pelo que o uso pede.</p></div>
+  </div>
+  <p class="pg">08 / 15</p>
+</section>
+
+<!-- lado-a-lado · Duas situações ou duas opções com o mesmo peso · cabe: título curto, três linhas de cada lado -->
+<section class="sl claro" data-modelo="lado-a-lado">
+  <div class="tx raio" style="right:40px;top:40px;bottom:40px;width:900px;background:#0f1b24"></div>
+  <div class="b col entre" style="left:120px;width:740px;top:120px;bottom:150px"><div><p class="rot">Hoje</p><h2 class="t1">Cada área com a sua planilha.</h2></div><img class="ilus" style="height:340px;align-self:flex-start" src="../ilustracao/tanque--inativa-limpo.svg" alt=""><div class="lin"><p class="p">O dado chega atrasado</p><p class="p">Ninguém compara na mesma base</p></div></div>
+  <div class="b col entre escuro" style="--txt:#fff;--apoio:#a9b6bd;--fio:#2c3943;color:#fff;right:120px;width:740px;top:120px;bottom:150px"><div><p class="rot">Com medição</p><h2 class="t1">Uma base só, aberta pra todos.</h2></div><img class="ilus" style="height:340px;align-self:flex-start" src="../ilustracao/tanque--aquecendo-escuro-limpo.svg" alt=""><div class="lin"><p class="p">A leitura é contínua</p><p class="p">A comparação usa o mesmo critério</p></div></div>
+  <p class="pg" style="color:#a9b6bd">07 / 15</p>
+</section>
+
+<!-- tabela-comparativa · Opções comparadas, com a que o estudo sustenta em destaque · cabe: 2 a 3 opções, até 6 linhas -->
+<section class="sl claro" data-modelo="tabela-comparativa">
+  <div class="b" style="left:120px;top:110px;width:1240px"><p class="rot">Alternativas</p><h2 class="t1">O que muda entre as três opções.</h2></div>
+  <div class="b" style="left:120px;right:120px;top:380px"><table>
+    <tr><th></th><th>Opção A</th><th>Opção B</th><th class="rec">Opção C</th></tr>
+    <tr><td>Investimento</td><td>[VALOR]</td><td>[VALOR]</td><td class="rec">[VALOR]</td></tr>
+    <tr><td>Custo por ano</td><td>[VALOR]</td><td>[VALOR]</td><td class="rec">[VALOR]</td></tr>
+    <tr><td>Prazo de obra</td><td>[PRAZO]</td><td>[PRAZO]</td><td class="rec">[PRAZO]</td></tr>
+    <tr><td>Risco principal</td><td>em uma linha</td><td>em uma linha</td><td class="rec">em uma linha</td></tr>
+  </table></div>
+  <p class="nota">Fonte: [FONTE]</p><p class="pg">11 / 15</p>
+</section>
+
+<!-- grafico-barras · Itens comparados numa medida só · cabe: de 4 a 7 barras, conclusão no título -->
+<section class="sl claro" data-modelo="grafico-barras">
+  <div class="b" style="left:120px;top:120px;width:520px"><p class="rot">Consumo por equipamento</p><h2 class="t1">O título diz o que o gráfico mostra.</h2><p class="ap">unidade, período</p></div>
+  <div class="b g" style="left:780px;right:120px;top:160px;bottom:180px;align-content:space-between">
+    <div><p class="p" style="margin-bottom:16px">Nome do item</p><div class="g" style="grid-template-columns:1fr 160px;gap:24px;align-items:center"><div class="barra alvo" style="width:100%"></div><span class="num" style="font-size:40px">[N]</span></div></div>
+    <div><p class="p" style="margin-bottom:16px">Nome do item</p><div class="barra" style="width:62%"></div></div>
+    <div><p class="p" style="margin-bottom:16px">Nome do item</p><div class="barra" style="width:44%"></div></div>
+    <div><p class="p" style="margin-bottom:16px">Nome do item</p><div class="barra" style="width:31%"></div></div>
+    <div><p class="p" style="margin-bottom:16px">Nome do item</p><div class="barra" style="width:18%"></div></div>
+  </div>
+  <p class="nota">Fonte: [FONTE]</p><p class="pg">09 / 15</p>
+</section>
+
+<!-- grafico-linha · Uma medida ao longo do tempo, com antes e depois · cabe: até 2 linhas, conclusão no título -->
+<section class="sl escuro" data-modelo="grafico-linha">
+  <div class="b" style="left:120px;top:110px;width:1240px"><p class="rot">Consumo por mês</p><h2 class="t1">O título diz o que mudou, e quando.</h2></div>
+  <svg class="b" style="left:120px;top:380px" width="1680" height="540" viewBox="0 0 1680 540" fill="none">
+    <path d="M0 60H1680M0 200H1680M0 340H1680M0 480H1680" stroke="#2c3943" stroke-width="2"/>
+    <path d="M0 130 210 150 420 110 630 140 840 120 1050 150 1260 125 1440 140" stroke="#7f9fb3" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M0 130 210 150 420 110 630 210 840 290 1050 330 1260 350 1440 362" stroke="#ef7c3d" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="1440" cy="140" r="9" fill="#7f9fb3"/><circle cx="1440" cy="362" r="11" fill="#ef7c3d"/>
+    <g fill="#fff" font-family="DM Sans" font-size="28"><text x="1470" y="150">Sem mudança</text><text x="1470" y="372">Medido</text></g>
+    <g fill="#a9b6bd" font-family="DM Mono" font-size="24"><text x="0" y="530">[MÊS]</text><text x="690" y="530">[MÊS]</text><text x="1380" y="530">[MÊS]</text></g>
+  </svg>
+  <p class="nota">Fonte: [FONTE]</p><p class="pg">09 / 15</p>
+</section>
+
+<!-- regua-maturidade · Dizer em que nível o cliente está e onde quer chegar · cabe: título de 2 linhas, uma frase, cinco nomes de nível dados por quem pediu -->
+<section class="sl escuro" data-modelo="regua-maturidade">
+  <div class="tx" style="right:0;top:0;width:860px;height:800px"><canvas data-t data-campo="encosta" data-flip="y" data-g="14" data-gama="3"></canvas></div>
+  <div class="b" style="left:120px;top:120px;width:980px"><p class="rot">Diagnóstico · maturidade</p><h2 class="t1">A gestão está no segundo de cinco níveis.</h2><p class="p">Uma frase com o que falta pra chegar no próximo.</p></div>
+  <div class="b" style="left:120px;right:120px;bottom:150px">
+    <div class="niveis" style="margin-bottom:24px"><span></span><span class="rot lar">Hoje ↓</span></div>
+    <div class="niveis"><i style="background:#2a3f4f"></i><i style="background:#3f6077"></i><i style="background:#7f9fb3"></i><i style="background:#b4c7d3"></i><i style="background:#eef3f6"></i></div>
+    <div class="niveis" style="margin-top:28px"><p class="p">[NÍVEL 1]</p><p class="p">[NÍVEL 2]</p><p class="p">[NÍVEL 3]</p><p class="p">[NÍVEL 4]</p><p class="p">[NÍVEL 5]</p></div>
+  </div>
+  <p class="pg">07 / 15</p>
+</section>
+
+<!-- regua-temperatura · Uma faixa de temperatura, o lido contra o necessário · cabe: título de 2 linhas, dois valores -->
+<section class="sl claro" data-modelo="regua-temperatura">
+  <div class="b" style="left:120px;top:120px;width:1200px"><p class="rot">Temperatura da água</p><h2 class="t1">O sistema entrega mais calor do que o processo pede.</h2></div>
+  <div class="b" style="left:120px;right:120px;top:470px">
+    <div class="b" style="left:38%"><p class="rot">Necessário</p><p class="num" style="margin:16px 0 28px">[T] °C</p><div style="width:3px;height:56px;background:var(--txt)"></div></div>
+    <div class="b" style="left:74%"><p class="rot">Lido</p><p class="num" style="margin:16px 0 28px">[T] °C</p><div style="width:3px;height:56px;background:var(--txt)"></div></div>
+    <div style="margin-top:230px;height:36px;border-radius:99px;background:linear-gradient(90deg,#152d50,#5a3a6a,#9c3150,#ef7c3d,#f0c060)"></div>
+    <div style="display:flex;justify-content:space-between;margin-top:24px"><span class="rot">[MÍN] °C</span><span class="rot">[MÁX] °C</span></div>
+  </div>
+  <p class="nota">Fonte: [FONTE]</p><p class="pg">08 / 15</p>
+</section>
+
+<!-- case-sequencia · Case sem nome de cliente: problema, solução e resultado · cabe: título com o contexto, até 18 palavras por coluna -->
+<section class="sl gelo" data-modelo="case-sequencia">
+  <div class="b" style="left:120px;top:120px;width:1060px"><p class="rot">Case</p><h2 class="t1">Hospital, [PORTE]. Água quente e calefação.</h2></div>
+  <img class="b ilus" style="right:120px;top:90px;width:380px;height:400px" src="../ilustracao/edificio-comercial--solta.svg" alt="">
+  <div class="b g" style="left:120px;right:120px;top:540px;grid-template-columns:1fr 1fr 1.1fr;gap:48px;align-items:stretch">
+    <div style="border-top:2px solid var(--txt);padding-top:32px"><p class="rot">Problema</p><p class="p" style="margin-top:24px">O que levou o cliente a procurar ajuda, em uma ou duas frases.</p></div>
+    <div style="border-top:2px solid var(--txt);padding-top:32px"><p class="rot">Solução</p><p class="p" style="margin-top:24px">O que foi medido e qual decisão saiu dali.</p></div>
+    <div style="border-top:2px solid var(--lar);padding-top:32px"><p class="rot">Resultado</p><p class="num" style="margin:28px 0 20px">[NÚMERO]</p><p class="selo"><i class="m"></i>Medido</p><p class="ap" style="margin-top:20px">o que ele mede</p></div>
+  </div>
+  <p class="pg">12 / 15</p>
+</section>
+
+<!-- fecho-quente · Fechamento com uma chamada e o contato · cabe: título de 3 linhas, contato -->
+<section class="sl quente" data-modelo="fecho-quente">
+  <div class="tx" style="left:0;top:0;bottom:0;width:900px"><canvas data-t data-ramp="quente" data-campo="encosta" data-flip="x" data-g="14" data-gama="1.15"></canvas></div>
+  <div class="b col entre" style="left:1040px;right:120px;top:120px;bottom:120px">
+    <img class="logo" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat">
+    <div><p class="rot">Próximo passo</p><h2 class="t0" style="font-size:88px">Vamos medir antes de decidir.</h2></div>
+    <div><p class="t2">[NOME]</p><p class="ap">[CONTATO]</p></div>
+  </div>
+</section>
+
+<!-- fecho-placa · Fechamento com os próximos passos na mesma tela · cabe: título de 1 linha, três passos, contato -->
+<section class="sl quente" data-modelo="fecho-placa">
+  <div class="tx" style="left:0;right:0;bottom:0;height:640px"><canvas data-t data-ramp="quente" data-campo="grad" data-g="14"></canvas></div>
+  <div class="b cen col" style="left:120px;right:120px;top:120px"><p class="rot">Próximo passo</p><h2 class="t0" style="font-size:84px">Vamos medir antes de decidir.</h2></div>
+  <div class="b lisa" style="left:300px;right:300px;bottom:100px;padding:56px 64px 48px">
+    <div class="seq" style="--n:3"><div><span class="passo">01</span><h3 class="t2">Identificar o sistema</h3></div><div><span class="passo">02</span><h3 class="t2">Reunir a documentação</h3></div><div><span class="passo">03</span><h3 class="t2">Marcar a visita</h3></div></div>
+    <div style="display:flex;align-items:center;justify-content:center;gap:40px;border-top:1px solid var(--fio);margin-top:48px;padding-top:44px"><img class="logo" style="width:200px" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat"><p class="ap">[CONTATO]</p></div>
+  </div>
+</section>
+
+<script src="../termico.js"></script>
+</body></html>

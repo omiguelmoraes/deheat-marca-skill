@@ -1,12 +1,10 @@
 # Tabela e gráfico
 
-Status: Pronto · No guia: https://deheat-sistema.vercel.app/fundamentos/tabela-e-grafico/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/tabela-e-grafico/
 
 Como o dado aparece quando é mais de um número. Tabela sem caixa, gráfico com uma série em destaque.
 
-Tabela e gráfico seguem a mesma ordem de [O número](https://deheat-sistema.vercel.app/fundamentos/o-numero/): primeiro a conclusão, depois o dado que sustenta. O título diz o que o leitor deve ver. O desenho só confirma.
-
-> **Por quê:** Engenheiro confia em tabela e gráfico, e desconfia de enfeite. Fio fino, número em mono e uma cor de destaque deixam o material com cara de instrumento, que é a mesma lógica da régua e do número em destaque.
+Tabela e gráfico seguem a mesma ordem de [O número](fundamentos-o-numero.md): primeiro a conclusão, depois o dado que sustenta. O título diz o que o leitor deve ver. O desenho só confirma.
 
 ## Antes de desenhar
 
@@ -25,8 +23,6 @@ Se o gráfico tem menos de quatro valores, ele vira número. Quando quem pediu a
 
 ## Tabela de dados
 
-- Exemplo no guia: Uma linha em destaque, total com fio forte
-
 | Regra | Como é |
 | --- | --- |
 | Caixa | não tem. Sem borda em volta, sem fio vertical e sem linha zebrada |
@@ -37,13 +33,11 @@ Se o gráfico tem menos de quatro valores, ele vira número. Quando quem pediu a
 | Texto | DM Sans, alinhado à esquerda. A primeira coluna leva o peso médio |
 | Destaque | uma linha, com fundo azul 50 e um fio laranja na borda. Nunca texto colorido |
 | Vazio | travessão, nunca zero nem célula em branco |
-| Maturidade | o nível vai no bloco da [régua de maturidade](https://deheat-sistema.vercel.app/fundamentos/cor/), não escrito por extenso |
+| Maturidade | o nível vai no bloco da [régua de maturidade](fundamentos-cor.md), não escrito por extenso |
 
 ## Tabela comparativa
 
 Quando a tabela compara opções, cada opção é uma coluna e a recomendada leva o fundo azul 50 de cima a baixo.
-
-- Exemplo no guia: A coluna recomendada em destaque
 
 A DeHeat apresenta as opções e o custo real de cada uma. A tabela mostra todas com o mesmo peso de texto, e o destaque só marca qual delas o estudo sustenta.
 
@@ -51,21 +45,9 @@ A DeHeat apresenta as opções e o custo real de cada uma. A tabela mostra todas
 
 Matriz de responsabilidade, de risco ou de prioridade. A letra vai num quadrado, e o peso do quadrado segue o peso do papel.
 
-- Exemplo no guia: Matriz de responsabilidade
-
-- Exemplo no guia: A mesma matriz em fundo escuro
-
 ## Gráfico
 
 Uma série leva o destaque e o resto recua. O título é a conclusão, escrita em frase.
-
-- Exemplo no guia: Barras deitadas, uma em destaque
-
-- Exemplo no guia: Colunas, o pico em destaque
-
-- Exemplo no guia: Antes e depois
-
-- Exemplo no guia: Em fundo escuro
 
 ### Cores do gráfico
 
@@ -98,16 +80,14 @@ No máximo três séries com cor. A quarta em diante vira contexto, ou o gráfic
 | Eixo | DM Mono pequeno, na cor de apoio. A unidade vai no subtítulo |
 | Rótulo | o nome vai junto da série, sem caixa de legenda. Valor escrito só no destaque e no último ponto |
 | Texto | sempre na cor de texto. Quem leva a cor é a barra ou a linha |
-| Fonte | embaixo, dizendo se o dado é [medido ou estimado](https://deheat-sistema.vercel.app/fundamentos/o-numero/) |
+| Fonte | embaixo, dizendo se o dado é [medido ou estimado](fundamentos-o-numero.md) |
 
 ### Cada régua no seu assunto
 
-A [régua de temperatura](https://deheat-sistema.vercel.app/fundamentos/cor/) só colore gráfico em que a medida é temperatura. Maturidade usa os blocos da régua de maturidade. Nos outros casos valem as cores do gráfico, acima.
+A [régua de temperatura](fundamentos-cor.md) só colore gráfico em que a medida é temperatura. Maturidade usa os blocos da régua de maturidade. Nos outros casos valem as cores do gráfico, acima.
 
 **Faz · Redesenhar**
-O gráfico que sai do software de simulação é redesenhado com estas regras antes de entrar em slide, proposta ou post.
+O gráfico que vem de software, planilha ou outro material é refeito com os dados e com estas regras. Sem os dados, a peça leva só a conclusão em texto e o número principal, e a figura é avisada como pendência, nunca como caixa na peça.
 
 **Não faz · Colar o print**
 Print de planilha ou de software, pizza, rosca, 3D, sombra, degradê na barra, dois eixos verticais no mesmo gráfico.
-
-> **Em decisão (proposta atual, pode mudar):** Os dados dos exemplos são fictícios.

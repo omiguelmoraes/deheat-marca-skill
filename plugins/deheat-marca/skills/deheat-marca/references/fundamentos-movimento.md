@@ -1,6 +1,6 @@
 # Movimento
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/fundamentos/movimento/
+Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/fundamentos/movimento/
 
 Como a marca se move no site e em vídeo. O calor sobe, o pixel fica nítido, uma coisa de cada vez.
 
@@ -64,22 +64,5 @@ Deck e página em HTML podem ter o mesmo movimento. O arquivo [`deheat-motion.js
 
 Vale o mesmo movimento, nos mesmos tempos: vinheta, cartela, crédito de fala e reel usam as cenas desta página. Se o vídeo é montado a partir de HTML gravado, use as mesmas marcações `data-m`. No editor de vídeo (Premiere, After Effects, CapCut), reproduza à mão: entrada de baixo pra cima, desacelerando, uma coisa por vez, sem os efeitos prontos do editor.
 
-## Tempos
-
-| Elemento | Duração | Como entra |
-| --- | --- | --- |
-| Textura | 1,6 s | sobe 28% da altura e aparece |
-| Linha de título | 0,7 s, 0,12 s entre linhas | sobe de trás de uma máscara |
-| Palavra, em reel | 0,5 s, 0,14 a 0,16 s entre palavras | sobe de trás de uma máscara |
-| Texto de apoio, selo e rótulo | 0,6 s | sobe um pouco e aparece, sempre depois do título |
-| Número | 1,4 s | conta do zero ao valor, desacelerando |
-| Fio e régua | 1,6 a 2,2 s | cresce da esquerda |
-| Card | 0,6 s, 0,14 s entre cards | sobe um pouco e aparece |
-| Cortina de pixel | 1,2 s | sobe até cobrir e abre |
-
-A curva é sempre de desaceleração: rápido no começo, suave no fim. Depois da entrada, só a textura continua se movendo, no [pulso](https://deheat-sistema.vercel.app/fundamentos/texturas/#movimento) da rampa.
-
 **Não faz · O que não entra**
 Giro, quique, zoom rápido, texto digitado letra a letra, brilho, sombra animada e transição de lado. Também não entra movimento em material de leitura: proposta, relatório e tabela ficam parados.
-
-> **Em decisão (proposta atual, pode mudar):** Falta testar os reels em vídeo no Instagram e medir o peso das cenas num site real antes de fechar os tempos.

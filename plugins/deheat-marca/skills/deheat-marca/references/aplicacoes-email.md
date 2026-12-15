@@ -1,6 +1,6 @@
 # E-mail e newsletter
 
-Status: Em decisão · No guia: https://deheat-sistema.vercel.app/aplicacoes/email/
+Atualizado em 10/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/aplicacoes/email/
 
 Newsletter, e-mail de campanha e assinatura, dentro do que o programa de e-mail mostra.
 
@@ -12,12 +12,12 @@ E-mail é o formato com menos recurso: o Gmail e o Outlook não carregam fonte d
 | --- | --- |
 | Topo | imagem com a textura e o logo branco, 600 × 150 na tela (arquivo em 1200 × 300). É o único logo do e-mail |
 | Abertura | rótulo, título e um parágrafo curto |
-| Número | número grande em mono, o selo embaixo e a linha que explica, como em [O número](https://deheat-sistema.vercel.app/fundamentos/o-numero/) |
+| Número | número grande em mono, o selo embaixo e a linha que explica, como em [O número](fundamentos-o-numero.md) |
 | Corpo | uma coluna, parágrafos de até 4 linhas, um intertítulo por assunto |
 | Botão | um por e-mail, azul `#2c4e64`, texto branco, 48 px de altura, raio 4 |
-| Rodapé | site, LinkedIn e quem envia, como em [Contatos](https://deheat-sistema.vercel.app/marca/contatos/), mais o link de descadastro. Sem repetir o logo |
+| Rodapé | site, LinkedIn e quem envia, como em [Contatos](marca-contatos.md), mais o link de descadastro. Sem repetir o logo |
 
-Largura de 600 px, fundo branco, margem de 32 px (24 no celular). A escala de texto está em [Tipografia](https://deheat-sistema.vercel.app/fundamentos/tipografia/#escala-por-formato).
+Largura de 600 px, fundo branco, margem de 32 px (24 no celular). A escala de texto está em [Tipografia](fundamentos-tipografia.md).
 
 ## Fonte
 
@@ -36,5 +36,3 @@ Sem imagem nem CSS, o selo é um caractere antes da palavra: `■ MEDIDO`, `▦ 
 ## Assinatura
 
 Nome em DM Sans 500, cargo e e-mail em 400 na cor de apoio, site embaixo. Sem logo em imagem, sem ícone, sem frase motivacional.
-
-> **Em decisão (proposta atual, pode mudar):** Em definição: se a newsletter tem nome próprio e entra em [Submarcas](https://deheat-sistema.vercel.app/marca/submarcas/).
