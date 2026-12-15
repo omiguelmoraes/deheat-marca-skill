@@ -5,7 +5,7 @@ description: Aplica a identidade visual e o tom da DeHeat em apresentações, pr
 
 # DeHeat · marca
 
-Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app), gerado em 14/12/2026. O guia online é a fonte. Se o usuário disser que uma regra mudou, vale o que ele disser e o guia online.
+Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app), gerado em 15/12/2026. O guia online é a fonte. Se o usuário disser que uma regra mudou, vale o que ele disser e o guia online.
 
 ## Como trabalhar
 

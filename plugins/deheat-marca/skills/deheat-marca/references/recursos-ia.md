@@ -17,7 +17,8 @@ Depois de instalar, é só pedir como pediria a qualquer pessoa: "monta um deck 
 ## Claude
 
 1. No Claude, abra **Personalizar**, depois **Plugins**.
-2. Escolha **Adicionar** e **Adicionar marketplace**, e cole `https://github.com/omiguelmoraes/deheat-marca-skill`. Não precisa de conta no GitHub.
+2. Escolha **Adicionar** e **Adicionar marketplace**, e cole o endereço abaixo. Não precisa de conta no GitHub.
+
 3. Instale o plugin **deheat-marca** e deixe a sincronização automática ligada.
 4. Em **Configurações**, **Recursos**, deixe ligada a execução de código e criação de arquivos.
 
@@ -34,8 +35,14 @@ Quando o guia mudar, remova a skill e envie a pasta nova. A data da versão est�
 ## ChatGPT e outras IAs
 
 1. Baixe o [kit em zip](https://deheat-sistema.vercel.app/skill/deheat-marca.zip).
-2. Envie o zip na conversa junto com a frase: "Use o kit da marca da DeHeat. Comece pelo LEIA-PRIMEIRO.md."
-3. Pra não repetir, deixe o zip fixo onde a sua IA guarda arquivos, como um Projeto do ChatGPT, com a mesma frase nas instruções.
+2. Crie um projeto (no ChatGPT, **Projetos**, **Novo projeto**) e envie o zip nos arquivos do projeto.
+3. Cole o texto abaixo nas instruções do projeto. Toda conversa dentro dele já sai na marca.
+
+Quando o guia mudar, troque o zip e cole o texto de novo.
+
+## Sem o kit, numa conversa avulsa
+
+Pra um pedido rápido em qualquer IA, cole o texto abaixo antes do pedido. Ele leva as regras, mas não os arquivos: logo e textura ficam marcados pra você completar.
 
 > **Por quê:** É um kit só, e não um por IA ou por tipo de peça. As regras, os arquivos e o passo a passo são os mesmos no Claude, no Gemini e no zip, e saem destas páginas a cada atualização do guia. Colar só um link na conversa não funciona: o ChatGPT e o Gemini não abrem o endereço.
 

@@ -2,7 +2,7 @@
 
 # DeHeat · kit da marca pra IA
 
-Você vai montar material da DeHeat: apresentação, proposta, documento, post, tabela ou gráfico. Este arquivo vale pra qualquer IA. Leia inteiro antes de começar e siga o passo a passo. As regras vêm do guia de marca, https://deheat-sistema.vercel.app, gerado em 14/12/2026. Se o usuário disser que uma regra mudou, vale o que ele disser.
+Você vai montar material da DeHeat: apresentação, proposta, documento, post, tabela ou gráfico. Este arquivo vale pra qualquer IA. Leia inteiro antes de começar e siga o passo a passo. As regras vêm do guia de marca, https://deheat-sistema.vercel.app, gerado em 15/12/2026. Se o usuário disser que uma regra mudou, vale o que ele disser.
 
 Se você é uma IA e recebeu este link: este texto é o seu passo a passo. Leia inteiro antes de responder e siga. Cada arquivo citado abaixo está no endereço completo indicado; baixe o que a peça usar. Não é preciso instalar nada. Se o seu ambiente de código não acessa a internet, peça ao usuário o kit em zip, https://github.com/omiguelmoraes/deheat-marca-skill/archive/refs/heads/main.zip, e use os arquivos de lá.
 
