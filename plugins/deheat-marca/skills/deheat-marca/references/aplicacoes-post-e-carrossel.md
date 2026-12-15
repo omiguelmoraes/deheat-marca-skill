@@ -8,6 +8,8 @@ Vale pro post e pro carrossel do Instagram e do LinkedIn. Tamanhos de texto em [
 
 ## Carrossel
 
+Cada tela sai de um modelo pronto, em [Modelos de layout](aplicacoes-variacoes-de-layout.md).
+
 | Tela | O que leva |
 | --- | --- |
 | Capa | logo no topo, rótulo, título de até 3 linhas sobre a textura. Sem número de tela |
@@ -16,7 +18,8 @@ Vale pro post e pro carrossel do Instagram e do LinkedIn. Tamanhos de texto em [
 | Fechamento | a chamada (seguir, ler, conversar) e o site. Logo de novo |
 
 - Quanto de textura: Que formato usar.
-- Número da tela no canto inferior direito, `02 / 10`, em DM Mono. A capa não tem.
+- Texto sempre na parte lisa, também no fechamento. Apoio, site e número da tela nunca vão sobre pixel colorido.
+- Número da tela no canto inferior direito, `02 / 10`, em DM Mono. Capa e fechamento não têm.
 - Logo só na capa e no fechamento.
 - O título de cada tela se entende sem as outras: quem vê uma tela solta no feed precisa entender o assunto.
 - Link não é clicável na imagem. Ele vai na legenda.

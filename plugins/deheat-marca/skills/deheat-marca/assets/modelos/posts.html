@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>DeHeat · modelos de post</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="slide.css">
+<style>body{margin:0;background:#8b959b}.sl{margin:0 auto 40px}</style></head><body>
+
+<!-- post-capa-base · Capa de carrossel, no frio. O padrão · cabe: título de até 4 linhas -->
+<section class="sl post escuro" data-modelo="post-capa-base">
+  <div class="tx" style="left:0;right:0;bottom:0;height:820px"><canvas data-t data-ramp="frio" data-campo="grad" data-g="20" data-gama="1.7"></canvas></div>
+  <img class="b logo" style="left:72px;top:72px" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat">
+  <div class="b" style="left:72px;right:72px;top:236px"><p class="rot">Assunto</p><h2 class="t0">Por que medir antes de trocar a caldeira.</h2></div>
+</section>
+
+<!-- post-capa-teto · Capa ou post único, com o título embaixo · cabe: título de até 4 linhas -->
+<section class="sl post escuro" data-modelo="post-capa-teto">
+  <div class="tx" style="left:0;right:0;top:0;height:760px"><canvas data-t data-campo="encosta" data-flip="y" data-g="20" data-gama="3.4"></canvas></div>
+  <div class="b" style="left:72px;right:72px;bottom:190px"><p class="rot">Assunto</p><h2 class="t0">O custo inicial domina a conversa.</h2></div>
+  <img class="b logo" style="left:72px;bottom:72px" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat">
+</section>
+
+<!-- post-capa-placa · Título longo, que precisa de fundo liso · cabe: título de até 5 linhas, uma frase -->
+<section class="sl post escuro" data-modelo="post-capa-placa">
+  <div class="tx" style="inset:0"><canvas data-t data-campo="tex" data-z="1.5" data-g="20"></canvas></div>
+  <img class="b logo" style="left:72px;top:72px" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat">
+  <div class="b placa" style="left:72px;right:72px;bottom:72px;padding:56px"><p class="rot">Assunto</p><h2 class="t1">Engenharia que dialoga com a operação e com a diretoria.</h2><p class="ap" style="margin-top:28px">Uma frase de apoio, se o título pedir.</p></div>
+</section>
+
+<!-- post-capa-foto · Capa ou post único com foto real · cabe: título de até 3 linhas -->
+<section class="sl post claro" data-modelo="post-capa-foto">
+  <div class="foto raio" style="left:32px;right:32px;top:32px;height:760px"><span class="falta">[FOTO] a instalação ou a equipe</span></div>
+  <div class="b" style="left:72px;right:72px;top:848px"><p class="rot">Assunto</p><h2 class="t1">O que a visita mostrou na casa de máquinas.</h2></div>
+  <img class="b logo" style="left:72px;bottom:72px" src="../logo/logo-horizontal-rente.svg" alt="DeHeat">
+</section>
+
+<!-- post-capa-ilustracao · Capa ou post único sobre um equipamento · cabe: título de até 3 linhas -->
+<section class="sl post gelo" data-modelo="post-capa-ilustracao">
+  <img class="b logo" style="left:72px;top:72px" src="../logo/logo-horizontal-rente.svg" alt="DeHeat">
+  <div class="b" style="left:72px;right:72px;top:236px"><p class="rot">Equipamento</p><h2 class="t0">O que olhar numa bomba de calor.</h2></div>
+  <img class="b ilus" style="left:230px;bottom:72px;width:620px;height:620px" src="../ilustracao/bomba-de-calor--aquecendo-limpo.svg" alt="Bomba de calor">
+</section>
+
+<!-- post-argumento · Um argumento, só com texto · cabe: título de até 4 linhas, apoio de até 3 linhas -->
+<section class="sl post claro" data-modelo="post-argumento">
+  <div class="b col meio" style="left:72px;right:72px;top:72px;bottom:160px"><p class="rot">O risco</p><h2 class="t0">A caldeira é uma peça. <span class="virada" style="display:block">A conta é do sistema.</span></h2><p class="p" style="margin-top:40px">O apoio explica o título em até três linhas, e a tela se entende sem as outras.</p></div>
+  <p class="pg">02 / 06</p>
+</section>
+
+<!-- post-ilustracao · Um argumento com o equipamento de que ele fala · cabe: título de até 3 linhas, apoio de 2 linhas -->
+<section class="sl post claro" data-modelo="post-ilustracao">
+  <div class="b" style="left:72px;right:72px;top:72px"><p class="rot">Onde medir</p><h2 class="t1">A leitura começa no equipamento.</h2><p class="p">Duas linhas dizendo o que se mede nele e por quê.</p></div>
+  <div class="tx raio" style="left:32px;right:32px;bottom:32px;height:760px;background:#0f1b24"></div>
+  <img class="b ilus" style="left:260px;bottom:130px;width:560px;height:560px" src="../ilustracao/trocador-de-placas--em-operacao-escuro-limpo.svg" alt="Trocador de placas">
+  <p class="pg" style="color:#a9b6bd">03 / 06</p>
+</section>
+
+<!-- post-lista · Três ou quatro pontos paralelos, com ícone que faz sentido · cabe: nome e uma linha por ponto -->
+<section class="sl post gelo" data-modelo="post-lista">
+  <div class="b" style="left:72px;right:72px;top:72px"><p class="rot">O que medir</p><h2 class="t1">Três leituras antes de decidir.</h2></div>
+  <div class="b lin" style="left:72px;right:72px;top:430px">
+    <div class="g" style="grid-template-columns:96px 1fr;gap:36px;align-items:center"><span class="ic"><img src="../icones/gauge.svg" alt=""></span><div><h3 class="t2">Carga real</h3><p class="ap">quanto calor o processo pede</p></div></div>
+    <div class="g" style="grid-template-columns:96px 1fr;gap:36px;align-items:center"><span class="ic"><img src="../icones/thermometer-hot.svg" alt=""></span><div><h3 class="t2">Temperatura</h3><p class="ap">em que condição o sistema trabalha</p></div></div>
+    <div class="g" style="grid-template-columns:96px 1fr;gap:36px;align-items:center"><span class="ic"><img src="../icones/clock.svg" alt=""></span><div><h3 class="t2">Horas de uso</h3><p class="ap">quando o calor é usado no dia</p></div></div>
+  </div>
+  <p class="pg">03 / 06</p>
+</section>
+
+<!-- post-passos · Etapas em ordem, de três a quatro · cabe: nome e uma linha por etapa -->
+<section class="sl post escuro" data-modelo="post-passos">
+  <div class="b" style="left:72px;right:72px;top:72px"><p class="rot">Como fazer</p><h2 class="t1">Do levantamento à verificação.</h2></div>
+  <div class="b" style="left:119px;top:470px;width:2px;height:600px;background:var(--lar)"></div>
+  <div class="b col" style="left:72px;right:72px;top:420px;gap:104px">
+    <div class="g" style="grid-template-columns:96px 1fr;gap:36px;align-items:center"><span class="passo" style="width:96px;height:96px;margin:0">01</span><div><h3 class="t2">Levantar</h3><p class="ap">o sistema e a documentação</p></div></div>
+    <div class="g" style="grid-template-columns:96px 1fr;gap:36px;align-items:center"><span class="passo" style="width:96px;height:96px;margin:0">02</span><div><h3 class="t2">Medir</h3><p class="ap">o uso real, sem parar a operação</p></div></div>
+    <div class="g" style="grid-template-columns:96px 1fr;gap:36px;align-items:center"><span class="passo" style="width:96px;height:96px;margin:0">03</span><div><h3 class="t2">Comparar</h3><p class="ap">as alternativas na mesma base</p></div></div>
+    <div class="g" style="grid-template-columns:96px 1fr;gap:36px;align-items:center"><span class="passo" style="width:96px;height:96px;margin:0">04</span><div><h3 class="t2">Verificar</h3><p class="ap">se o resultado apareceu</p></div></div>
+  </div>
+  <p class="pg">04 / 06</p>
+</section>
+
+<!-- post-comparacao · Antes e depois, ou duas formas de fazer · cabe: rótulo e título de até 3 linhas em cada metade -->
+<section class="sl post claro" data-modelo="post-comparacao">
+  <div class="tx" style="left:0;right:0;bottom:0;height:675px;background:#0f1b24"></div>
+  <div class="b col meio" style="left:72px;right:72px;top:0;height:675px"><p class="rot">Sem medição</p><h2 class="t1" style="color:var(--apoio)">Troca por um igual, e repete o que já não servia.</h2></div>
+  <div class="b col meio" style="left:72px;right:72px;bottom:0;height:675px;--apoio:#a9b6bd;color:#fff"><p class="rot">Com medição</p><h2 class="t1">Troca pelo que o uso pede.</h2></div>
+  <p class="pg" style="color:#a9b6bd">04 / 06</p>
+</section>
+
+<!-- post-frase · Uma frase de respiro no meio do carrossel · cabe: frase de até 4 linhas -->
+<section class="sl post escuro" data-modelo="post-frase">
+  <div class="tx" style="left:0;right:0;bottom:0;height:620px"><canvas data-t data-campo="grad" data-g="20" data-gama="1.9"></canvas></div>
+  <div class="b" style="left:72px;right:72px;top:150px"><h2 class="t0" style="font-size:100px">O equipamento certo depende do uso, e o uso só aparece medindo.</h2></div>
+  <p class="pg aba">04 / 06</p>
+</section>
+
+<!-- post-foto · Mostrar a instalação, um detalhe ou a equipe · cabe: uma frase de até 3 linhas -->
+<section class="sl post escuro" data-modelo="post-foto">
+  <div class="foto" style="left:0;right:0;top:0;height:880px"><span class="falta">[FOTO] a instalação, um detalhe ou a equipe</span></div>
+  <div class="b" style="left:72px;right:72px;top:950px"><p class="rot">Em campo</p><p class="t2" style="margin-top:24px;font-size:48px">O que a foto mostra e a pessoa não perceberia sozinha.</p></div>
+  <p class="pg">03 / 06</p>
+</section>
+
+<!-- post-numero-vale · Um resultado é o assunto · cabe: número de até 7 caracteres, apoio de 3 linhas -->
+<section class="sl post escuro" data-modelo="post-numero-vale">
+  <div class="tx" style="inset:0"><canvas data-t data-campo="vale" data-g="20" data-gama="1.9"></canvas></div>
+  <div class="b col cen" style="left:72px;right:72px;top:300px"><p class="selo"><i class="m"></i>Medido</p><p class="num g" style="margin:48px 0 40px">[NÚMERO]</p><p class="p" style="width:760px">Uma frase dizendo o que o número mede, onde e em quanto tempo.</p></div>
+  <p class="pg aba">03 / 06</p>
+</section>
+
+<!-- post-numero-claro · Um resultado em tela clara, entre telas escuras · cabe: número de até 7 caracteres, apoio de 2 linhas -->
+<section class="sl post claro" data-modelo="post-numero-claro">
+  <div class="b" style="left:72px;right:72px;top:80px"><p class="selo"><i class="s"></i>Simulado</p><p class="num g" style="margin:48px 0 32px">[NÚMERO]</p><p class="p">Duas linhas dizendo o que o número mede e de onde ele saiu.</p></div>
+  <div class="tx raio" style="left:32px;right:32px;bottom:32px;height:680px"><canvas data-t data-campo="encosta" data-g="20"></canvas></div>
+  <p class="pg aba" style="right:32px;bottom:80px">03 / 06</p>
+</section>
+
+<!-- post-dois-numeros · Dois ou três números do mesmo projeto · cabe: uma linha por número -->
+<section class="sl post escuro" data-modelo="post-dois-numeros">
+  <div class="tx" style="right:0;top:0;bottom:0;width:300px"><canvas data-t data-campo="lateral" data-g="20"></canvas></div>
+  <div class="b" style="left:72px;top:72px;width:660px"><p class="rot">Hospital</p><h2 class="t2" style="margin-top:20px">O que mudou depois de medir.</h2></div>
+  <div class="b col" style="left:72px;width:680px;bottom:170px;gap:88px"><div><p class="selo"><i class="m"></i>Medido</p><p class="num" style="margin:28px 0 20px">[NÚMERO]</p><p class="ap">o que ele mede</p></div><div><p class="selo"><i class="s"></i>Simulado</p><p class="num" style="margin:28px 0 20px">[NÚMERO]</p><p class="ap">o que ele mede</p></div></div>
+  <p class="pg aba">04 / 06</p>
+</section>
+
+<!-- post-barras · Itens comparados numa medida só · cabe: de 4 a 5 barras, conclusão no título -->
+<section class="sl post claro" data-modelo="post-barras">
+  <div class="b" style="left:72px;right:72px;top:72px"><p class="rot">Unidade, período</p><h2 class="t1">O título diz o que o gráfico mostra.</h2></div>
+  <div class="b col" style="left:72px;right:72px;top:440px;gap:60px">
+    <div><p class="ap" style="margin-bottom:16px;color:var(--txt)">Nome do item</p><div class="g" style="grid-template-columns:1fr 130px;gap:24px;align-items:center"><div class="barra alvo"></div><span class="num" style="font-size:44px">[N]</span></div></div>
+    <div><p class="ap" style="margin-bottom:16px;color:var(--txt)">Nome do item</p><div class="barra" style="width:60%"></div></div>
+    <div><p class="ap" style="margin-bottom:16px;color:var(--txt)">Nome do item</p><div class="barra" style="width:42%"></div></div>
+    <div><p class="ap" style="margin-bottom:16px;color:var(--txt)">Nome do item</p><div class="barra" style="width:24%"></div></div>
+  </div>
+  <p class="nota">Fonte: [FONTE]</p><p class="pg">04 / 06</p>
+</section>
+
+<!-- post-evento · Evento, aula ou palestra · cabe: título de até 3 linhas, data, hora e lugar -->
+<section class="sl post claro" data-modelo="post-evento">
+  <div class="tx raio" style="left:32px;right:32px;top:32px;height:520px"><canvas data-t data-ramp="gelo" data-campo="mancha" data-g="20"></canvas></div>
+  <div class="b" style="left:72px;right:72px;top:620px"><p class="rot">Palestra</p><h2 class="t1">Como decidir a troca de um ativo térmico.</h2></div>
+  <div class="b g" style="left:72px;right:72px;bottom:176px;grid-template-columns:1fr 1fr;gap:40px;border-top:1px solid var(--fio);padding-top:36px"><div><p class="num" style="font-size:52px">[DATA]</p><p class="ap" style="margin-top:12px">[HORA]</p></div><div><p class="t2">[LUGAR]</p><p class="ap" style="margin-top:8px">[CIDADE]</p></div></div>
+  <img class="b logo" style="left:72px;bottom:72px" src="../logo/logo-horizontal-rente.svg" alt="DeHeat">
+</section>
+
+<!-- post-fecho-base · Última tela do carrossel, com a chamada. O padrão · cabe: chamada de até 4 linhas, uma linha de apoio, site -->
+<section class="sl post quente" data-modelo="post-fecho-base">
+  <div class="tx" style="left:0;right:0;bottom:0;height:740px"><canvas data-t data-ramp="quente" data-campo="grad" data-g="20" data-gama="1.6"></canvas></div>
+  <img class="b logo" style="left:72px;top:72px" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat">
+  <div class="b" style="left:72px;right:72px;top:236px"><p class="rot">Próximo passo</p><h2 class="t0">Com a medição na mão, a decisão é sua.</h2><p class="p" style="margin-top:36px">deheat.com.br</p></div>
+</section>
+
+<!-- post-fecho-placa · Última tela com a textura inteira e a chamada na placa · cabe: chamada de até 3 linhas, site -->
+<section class="sl post quente" data-modelo="post-fecho-placa">
+  <div class="tx" style="inset:0"><canvas data-t data-ramp="quente" data-campo="tex" data-z="1.5" data-g="20"></canvas></div>
+  <div class="b lisa" style="left:72px;right:72px;bottom:72px;padding:56px"><img class="logo" src="../logo/logo-horizontal-branco-rente.svg" alt="DeHeat"><h2 class="t1" style="margin-top:72px">Quer olhar o seu caso? Fale com a gente.</h2><p class="p" style="margin-top:28px">deheat.com.br</p></div>
+</section>
+
+<script src="../termico.js"></script>
+</body></html>

@@ -9,10 +9,10 @@ Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app)
 
 ## Como trabalhar
 
-1. **Objetivo antes de formato.** Liste cada slide, página ou post com uma linha dizendo o que ele precisa comunicar. Em apresentação, ponha ao lado o modelo de cada slide. Em peça com mais de três partes, mostre essa lista e espere o ok antes de montar.
+1. **Objetivo antes de formato.** Liste cada slide, página ou post com uma linha dizendo o que ele precisa comunicar. Em apresentação e carrossel, ponha ao lado o modelo de cada um. Em peça com mais de três partes, mostre essa lista e espere o ok antes de montar.
 2. **Escolha o elemento** de cada parte pela tabela "Que formato usar". Caixa com texto dentro é o último recurso, não o padrão.
 3. **Leia as referências da peça**, pela tabela "O que ler". Só elas.
-4. **Monte com os arquivos de `assets/`.** Slide sai de um modelo pronto, como em "Modelos de slide". Logo, textura, ícone e ilustração vêm sempre do arquivo, nunca desenhados.
+4. **Monte com os arquivos de `assets/`.** Slide e tela de post saem de um modelo pronto, como em "Modelos prontos". Logo, textura, ícone e ilustração vêm sempre do arquivo, nunca desenhados.
 5. **Confira** pelo checklist e diga ao usuário o que ficou marcado pra ele preencher.
 
 ## O que não se decide aqui
@@ -75,7 +75,7 @@ Seta liga uma etapa à seguinte ou mostra o sentido de um fluxo. Ela não aponta
 | Peça em que você escreve o texto, e não só diagrama | `references/marca-personalidade-e-tom.md`, `references/marca-palavras-proibidas.md` |
 | Apresentação, mesmo de proposta (16:9) | `references/aplicacoes-variacoes-de-layout.md`, `references/aplicacoes-montagem-de-slide.md`, e depois `assets/modelos/slides.html` |
 | Proposta, relatório e documento pra ler ou imprimir (A4) | `references/aplicacoes-proposta.md`, `references/fundamentos-grid-e-composicao.md` |
-| Post e carrossel | `references/aplicacoes-post-e-carrossel.md`, `references/fundamentos-texturas.md` |
+| Post e carrossel | `references/aplicacoes-variacoes-de-layout.md`, `references/aplicacoes-post-e-carrossel.md`, e depois `assets/modelos/posts.html` |
 | Peça com resultado em número | `references/fundamentos-o-numero.md` |
 | Peça com tabela ou gráfico | `references/fundamentos-tabela-e-grafico.md` |
 | Outro formato | a referência com o nome dele, no índice |
@@ -89,9 +89,9 @@ Seta liga uma etapa à seguinte ou mostra o sentido de um fluxo. Ela não aponta
 - Maturidade, cinco níveis em blocos, do mais baixo ao mais alto: `#dfe7ec #b4c7d3 #7f9fb3 #2c4e64 #0f1b24`.
 - DM Sans em título (500) e texto (400). DM Mono (500) só em número, unidade e no rótulo curto em caixa alta acima do título. Reais sem espaço: `R$678 mil`.
 
-## Modelos de slide
+## Modelos prontos
 
-`assets/modelos/slides.html` tem os modelos prontos em 1920 × 1080, uma `<section class="sl">` por modelo, e `assets/modelos/slide.css` tem o estilo deles. O catálogo, com quando usar e quanto cabe, e as regras de variedade estão em `references/aplicacoes-variacoes-de-layout.md`.
+`assets/modelos/slides.html` tem os modelos de slide em 1920 × 1080 e `assets/modelos/posts.html` os de post em 1080 × 1350, uma `<section class="sl">` por modelo. O estilo dos dois é `assets/modelos/slide.css`. O catálogo, com quando usar e quanto cabe, e as regras de variedade estão em `references/aplicacoes-variacoes-de-layout.md`.
 
 1. Ligue o `slide.css` e o `termico.js` na peça, ou cole os dois dentro dela.
 2. Copie a `<section>` inteira de cada modelo escolhido, com o `data-modelo`, e troque o conteúdo. Corrija o `../` dos caminhos pro lugar onde está a pasta `assets/`.
@@ -106,7 +106,7 @@ Em PowerPoint, use os modelos como planta: as mesmas posições, medidas e cores
 
 | Pasta | O que tem |
 | --- | --- |
-| `assets/modelos/` | os modelos de slide e o estilo deles |
+| `assets/modelos/` | os modelos de slide e de post, e o estilo deles |
 | `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
 | `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
 | `assets/texturas/` | o fundo térmico pronto em PNG, por formato e cor: `temp` (padrão), `frio`, `quente`. Só pra PowerPoint, Word, PDF e imagem, recortado (cover). Em HTML, use o script |

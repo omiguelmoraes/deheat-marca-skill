@@ -4,13 +4,15 @@ Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto
 
 Os modelos de slide e de post, prontos pra copiar, e como combinar sem repetir.
 
-Cada modelo de slide já vem com fonte, cor, margem, logo e textura no lugar. Quem monta troca o conteúdo e gasta o tempo com a história. O elemento certo pra cada objetivo está em Que formato usar.
+Cada modelo já vem com fonte, cor, margem, logo e textura no lugar. Quem monta troca o conteúdo e gasta o tempo com a história. O elemento certo pra cada objetivo está em Que formato usar.
 
 ## Como combinar
 
+Vale pra deck e pra carrossel.
+
 - **Escolha o modelo antes de escrever o slide.** Uma linha por slide: o que ele comunica e qual modelo usa. É nessa lista que se troca, antes de montar.
 - **Modelo não repete em sequência.** No deck inteiro, o mesmo modelo aparece no máximo duas vezes, e na segunda muda o lado, o fundo ou a imagem.
-- **O fundo alterna.** No máximo dois slides seguidos com o mesmo fundo.
+- **O fundo alterna.** No máximo dois slides ou duas telas seguidas com o mesmo fundo.
 - **A imagem varia.** A cada cinco slides entram pelo menos três tipos diferentes entre textura, ilustração, foto, ícone, número e gráfico.
 - **Denso e leve se alternam.** Depois de tabela, gráfico ou texto longo vem uma frase, um número ou uma imagem.
 - **Se o conteúdo não cabe, troque de modelo ou divida em dois slides.** Não diminua a fonte.
@@ -124,10 +126,56 @@ No quente, com o próximo passo e o contato na parte lisa.
 | `fecho-quente` | Fechamento com uma chamada e o contato | título de 3 linhas, contato | textura | quente |
 | `fecho-placa` | Fechamento com os próximos passos na mesma tela | título de 1 linha, três passos, contato | textura | quente |
 
-## Post 4:5 · dado
+## Post 4:5 · capa
 
-No post o número ocupa a largura. A textura muda de cor, de forma e de lugar pra série não repetir.
+Primeira tela do carrossel ou post único. Logo e título na parte lisa, textura grande.
 
-## Post 4:5 · título, do curto ao longo
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `post-capa-base` | Capa de carrossel, no frio. O padrão | título de até 4 linhas | textura | escuro |
+| `post-capa-teto` | Capa ou post único, com o título embaixo | título de até 4 linhas | textura | escuro |
+| `post-capa-placa` | Título longo, que precisa de fundo liso | título de até 5 linhas, uma frase | textura | escuro |
+| `post-capa-foto` | Capa ou post único com foto real | título de até 3 linhas | foto | claro |
+| `post-capa-ilustracao` | Capa ou post único sobre um equipamento | título de até 3 linhas | ilustração | gelo |
 
-Título curto, textura grande. Título longo, textura pequena ou nenhuma.
+## Post 4:5 · miolo
+
+Uma ideia por tela, em fundo liso. No máximo uma ou duas levam textura.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `post-argumento` | Um argumento, só com texto | título de até 4 linhas, apoio de até 3 linhas | nenhuma | claro |
+| `post-ilustracao` | Um argumento com o equipamento de que ele fala | título de até 3 linhas, apoio de 2 linhas | ilustração | claro |
+| `post-lista` | Três ou quatro pontos paralelos, com ícone que faz sentido | nome e uma linha por ponto | ícone | gelo |
+| `post-passos` | Etapas em ordem, de três a quatro | nome e uma linha por etapa | nenhuma | escuro |
+| `post-comparacao` | Antes e depois, ou duas formas de fazer | rótulo e título de até 3 linhas em cada metade | nenhuma | claro |
+| `post-frase` | Uma frase de respiro no meio do carrossel | frase de até 4 linhas | textura | escuro |
+| `post-foto` | Mostrar a instalação, um detalhe ou a equipe | uma frase de até 3 linhas | foto | escuro |
+
+## Post 4:5 · número e gráfico
+
+O número ocupa a largura, e o apoio diz o que ele mede.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `post-numero-vale` | Um resultado é o assunto | número de até 7 caracteres, apoio de 3 linhas | textura | escuro |
+| `post-numero-claro` | Um resultado em tela clara, entre telas escuras | número de até 7 caracteres, apoio de 2 linhas | textura | claro |
+| `post-dois-numeros` | Dois ou três números do mesmo projeto | uma linha por número | textura | escuro |
+| `post-barras` | Itens comparados numa medida só | de 4 a 5 barras, conclusão no título | nenhuma | claro |
+
+## Post 4:5 · evento
+
+Data e lugar em destaque, com a textura clara em cima.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `post-evento` | Evento, aula ou palestra | título de até 3 linhas, data, hora e lugar | textura | claro |
+
+## Post 4:5 · fecho
+
+A chamada e o site, sempre na parte lisa. A textura quente fica embaixo ou atrás da placa.
+
+| Modelo | Quando usar | Quanto cabe | Imagem | Fundo |
+| --- | --- | --- | --- | --- |
+| `post-fecho-base` | Última tela do carrossel, com a chamada. O padrão | chamada de até 4 linhas, uma linha de apoio, site | textura | quente |
+| `post-fecho-placa` | Última tela com a textura inteira e a chamada na placa | chamada de até 3 linhas, site | textura | quente |
