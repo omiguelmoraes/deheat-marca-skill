@@ -87,3 +87,31 @@
 .sl.post .ic{width:96px;height:96px}.sl.post .ic img{width:56px;height:56px}
 .sl.post .lin>*{padding:36px 0}
 .sl.post .foto img{object-position:50% 15%}
+/* documento A4 em pé: proposta, relatório, diagnóstico. Medidas em mm e pt, sai em PDF no tamanho certo. Margem de 18 mm */
+.sl.folha{width:210mm;height:297mm;page:folha;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page folha{size:A4 portrait;margin:0}
+@media print{.sl.folha{margin:0!important;break-inside:avoid;break-after:page}.sl.folha:last-of-type{break-after:auto}}
+.sl.folha .corpo{position:absolute;left:18mm;right:18mm;top:26mm;bottom:22mm}
+.sl.folha .cab{position:absolute;left:18mm;right:18mm;top:9mm;display:flex;justify-content:space-between;font:500 7pt/1 "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--apoio)}
+.sl.folha .pg{right:18mm;bottom:9mm;font-size:7.5pt}
+.sl.folha .raio{border-radius:3mm}
+.sl.folha .rot,.sl.folha .selo,.sl.folha th{font-size:7.5pt}
+.sl.folha .selo{gap:1.6mm}.sl.folha .selo i{width:2.6mm;height:2.6mm}.sl.folha .selo .e{box-shadow:inset 0 0 0 .4mm currentColor}
+.sl.folha .t0{font-size:38pt}.sl.folha .t1{font-size:25pt;line-height:1.1}.sl.folha .t2{font-size:12.5pt;line-height:1.25;letter-spacing:-.01em}
+.sl.folha .p{font-size:10.5pt;line-height:1.5}.sl.folha .ap{font-size:9.5pt;line-height:1.45}.sl.folha .peq{font-size:8pt;line-height:1.4;color:var(--apoio)}
+.sl.folha .rot+.t0,.sl.folha .rot+.t1{margin-top:3.5mm}
+.sl.folha .t1+.p,.sl.folha .t0+.p,.sl.folha .t1+.ap,.sl.folha .t0+.ap{margin-top:5mm}
+.sl.folha .t2+.ap,.sl.folha .t2+.p{margin-top:1.2mm}
+.sl.folha .num{font-size:30pt}.sl.folha .num.m{font-size:22pt}.sl.folha .num.g{font-size:60pt}.sl.folha .num.gg{font-size:84pt}
+.sl.folha .logo{width:44mm}
+.sl.folha .pills{gap:2mm;margin-top:7mm}.sl.folha .pill{font-size:8.5pt;gap:1.6mm;padding:1.8mm 3.4mm}.sl.folha .pill::before{width:1.4mm;height:1.4mm}
+.sl.folha .lin>*{padding:3.6mm 0}.sl.folha .lin.forte>:first-child{border-top-color:var(--txt)}
+.sl.folha .lin>.g{align-items:baseline}.sl.folha .par{display:grid;grid-template-columns:45mm 1fr;gap:8mm;align-items:baseline}
+.sl.folha .seq{gap:5mm}.sl.folha .seq::before{top:4.9mm;height:.3mm}
+.sl.folha .passo{width:10mm;height:10mm;margin:0 auto 4mm;border-radius:2mm;font-size:9pt}
+.sl.folha table th{padding:3mm 3mm;border-top-width:.4mm;font-size:7.5pt}.sl.folha table td{padding:3mm 3mm;font-size:9.5pt;line-height:1.4}
+.sl.folha table tr:last-child td{border-bottom-width:.4mm}
+.sl.folha .barra{height:4mm;border-radius:0 1mm 1mm 0}
+.sl.folha .lisa,.sl.folha .placa{border-radius:2mm;padding:7mm}
+.sl.folha .caixa{background:#eef3f6;border-radius:2mm;padding:6mm 7mm}
+.sl.folha .foto .falta{font-size:9pt;padding:6mm}

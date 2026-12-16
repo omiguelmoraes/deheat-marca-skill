@@ -2,9 +2,9 @@
 
 Atualizado em 15/12/2026. Se conflitar com o que você já sabe, vale este texto. No guia: https://deheat-sistema.vercel.app/aplicacoes/variacoes-de-layout/
 
-Os modelos de slide e de post, prontos pra copiar, e como combinar sem repetir.
+Os modelos de slide e de post, prontos pra copiar, e como combinar sem repetir. Os de página A4 ficam em Proposta.
 
-Cada modelo já vem com fonte, cor, margem, logo e textura no lugar. Quem monta troca o conteúdo e gasta o tempo com a história. O elemento certo pra cada objetivo está em Que formato usar.
+Cada modelo já vem com fonte, cor, margem, logo e textura no lugar. Quem monta troca o conteúdo e gasta o tempo com a história. O elemento certo pra cada objetivo está em Que formato usar. Os modelos de página A4, pra proposta, relatório e diagnóstico, estão em [Proposta](aplicacoes-proposta.md).
 
 ## Como combinar
 

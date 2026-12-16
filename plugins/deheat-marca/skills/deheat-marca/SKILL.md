@@ -5,14 +5,14 @@ description: Aplica a identidade visual e o tom da DeHeat em apresentações, pr
 
 # DeHeat · marca
 
-Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app), gerado em 15/12/2026. Se algo aqui conflitar com o que você já sabe, vale este texto. Se o usuário disser que uma regra mudou, vale o que ele disser.
+Esta skill carrega o guia de marca da DeHeat (https://deheat-sistema.vercel.app), gerado em 16/12/2026. Se algo aqui conflitar com o que você já sabe, vale este texto. Se o usuário disser que uma regra mudou, vale o que ele disser.
 
 ## Como trabalhar
 
-1. **Objetivo antes de formato.** Liste cada slide, página ou post com uma linha dizendo o que ele precisa comunicar. Em apresentação e carrossel, ponha ao lado o modelo de cada um. Em peça com mais de três partes, mostre essa lista e espere o ok antes de montar.
+1. **Objetivo antes de formato.** Liste cada slide, página ou post com uma linha dizendo o que ele precisa comunicar. Em apresentação, carrossel e documento, ponha ao lado o modelo de cada um. Em peça com mais de três partes, mostre essa lista e espere o ok antes de montar.
 2. **Escolha o elemento** de cada parte pela tabela "Que formato usar". Caixa com texto dentro é o último recurso, não o padrão.
 3. **Leia as referências da peça**, pela tabela "O que ler". Só elas.
-4. **Monte com os arquivos de `assets/`.** Slide e tela de post saem de um modelo pronto, como em "Modelos prontos". Logo, textura, ícone e ilustração vêm sempre do arquivo, nunca desenhados.
+4. **Monte com os arquivos de `assets/`.** Slide, tela de post e página A4 saem de um modelo pronto, como em "Modelos prontos". Logo, textura, ícone e ilustração vêm sempre do arquivo, nunca desenhados.
 5. **Confira** pelo checklist e diga ao usuário o que ficou marcado pra ele preencher.
 
 ## O que não se decide aqui
@@ -74,7 +74,7 @@ Seta liga uma etapa à seguinte ou mostra o sentido de um fluxo. Ela não aponta
 | Toda peça, uma vez por conversa | `references/fundamentos-cor.md`, `references/fundamentos-tipografia.md` |
 | Peça em que você escreve o texto, e não só diagrama | `references/marca-personalidade-e-tom.md`, `references/marca-palavras-proibidas.md` |
 | Apresentação, mesmo de proposta (16:9) | `references/aplicacoes-variacoes-de-layout.md`, `references/aplicacoes-montagem-de-slide.md`, e depois `assets/modelos/slides.html` |
-| Proposta, relatório e documento pra ler ou imprimir (A4) | `references/aplicacoes-proposta.md`, `references/fundamentos-grid-e-composicao.md` |
+| Proposta, relatório e documento pra ler ou imprimir (A4) | `references/aplicacoes-proposta.md`, e depois `assets/modelos/folhas.html` |
 | Post e carrossel | `references/aplicacoes-variacoes-de-layout.md`, `references/aplicacoes-post-e-carrossel.md`, e depois `assets/modelos/posts.html` |
 | Peça com resultado em número | `references/fundamentos-o-numero.md` |
 | Peça com tabela ou gráfico | `references/fundamentos-tabela-e-grafico.md` |
@@ -91,14 +91,16 @@ Seta liga uma etapa à seguinte ou mostra o sentido de um fluxo. Ela não aponta
 
 ## Modelos prontos
 
-`assets/modelos/slides.html` tem os modelos de slide em 1920 × 1080 e `assets/modelos/posts.html` os de post em 1080 × 1350, uma `<section class="sl">` por modelo. O estilo dos dois é `assets/modelos/slide.css`. O catálogo, com quando usar e quanto cabe, e as regras de variedade estão em `references/aplicacoes-variacoes-de-layout.md`.
+`assets/modelos/slides.html` tem os modelos de slide em 1920 × 1080, `assets/modelos/posts.html` os de post em 1080 × 1350 e `assets/modelos/folhas.html` os de página A4 em pé, uma `<section class="sl">` por modelo. O estilo de todos é `assets/modelos/slide.css`. O catálogo, com quando usar e quanto cabe, e as regras de variedade estão em `references/aplicacoes-variacoes-de-layout.md`. O das páginas A4 está em `references/aplicacoes-proposta.md`.
 
 1. Ligue o `slide.css` e o `termico.js` na peça, ou cole os dois dentro dela.
 2. Copie a `<section>` inteira de cada modelo escolhido, com o `data-modelo`, e troque o conteúdo. Corrija o `../` dos caminhos pro lugar onde está a pasta `assets/`.
 3. O texto do modelo é exemplo e mostra o tamanho que cabe. Nenhuma frase dele fica na peça sem ter sido pensada pro pedido, e rótulo, selo, ícone e número de página também mudam.
 4. Mantenha a imagem do modelo: textura, ilustração e ícone fazem parte dele. As quatro lentes já vêm nomeadas em `colunas-icone`.
-5. Varie como a página manda: sem repetir modelo em sequência, com fundo e tipo de imagem alternados.
+5. Em slide e post, varie como a página manda: sem repetir modelo em sequência, com fundo e tipo de imagem alternados.
 6. Sem foto enviada pelo usuário, escolha um modelo de ilustração, ícone ou textura no lugar dos de foto.
+
+Documento A4 sai em PDF pelo próprio HTML: as medidas da página já estão no `slide.css`. Se você não puder gerar o PDF, entregue o HTML e diga pra abrir no navegador e usar Imprimir, Salvar como PDF, com a opção de gráficos de segundo plano ligada.
 
 Em PowerPoint, use os modelos como planta: as mesmas posições, medidas e cores, com texto editável e a textura em PNG.
 
@@ -106,7 +108,7 @@ Em PowerPoint, use os modelos como planta: as mesmas posições, medidas e cores
 
 | Pasta | O que tem |
 | --- | --- |
-| `assets/modelos/` | os modelos de slide e de post, e o estilo deles |
+| `assets/modelos/` | os modelos de slide, de post e de página A4, e o estilo deles |
 | `assets/tokens.json` | todas as cores, rampas, réguas e a tipografia. É a fonte dos valores |
 | `assets/logo/` | logo e símbolo em SVG e PNG. `-rente` é recortado na borda, `-protegido` já traz a área livre. Azul em fundo claro, branco em fundo escuro, textura e foto |
 | `assets/texturas/` | o fundo térmico pronto em PNG, por formato e cor: `temp` (padrão), `frio`, `quente`. Só pra PowerPoint, Word, PDF e imagem, recortado (cover). Em HTML, use o script |
@@ -161,9 +163,9 @@ O fundo térmico é em pixel. Nunca desenhe à mão nem imite com gradiente. Nos
 
 **Aplicações**
 
-- `references/aplicacoes-variacoes-de-layout.md` · Modelos de layout. Os modelos de slide e de post, prontos pra copiar, e como combinar sem repetir.
+- `references/aplicacoes-variacoes-de-layout.md` · Modelos de layout. Os modelos de slide e de post, prontos pra copiar, e como combinar sem repetir. Os de página A4 ficam em Proposta.
 - `references/aplicacoes-montagem-de-slide.md` · Montagem de slide. Deck comercial e qualquer apresentação. As regras que valem pra todo slide, do alinhamento ao número da página.
-- `references/aplicacoes-proposta.md` · Proposta. A proposta em A4, da capa ao fechamento. As partes, o que se repete em cada página e as medidas.
+- `references/aplicacoes-proposta.md` · Proposta. A proposta em A4, da capa ao fechamento. Os modelos de página, o que se repete em cada uma e as medidas.
 - `references/aplicacoes-feira-e-evento.md` · Feira e evento. Banner, testeira, roll-up e material de mesa.
 - `references/aplicacoes-post-e-carrossel.md` · Post e carrossel. Post, carrossel e capa da página, no LinkedIn e no Instagram.
 - `references/aplicacoes-video-e-curso.md` · Vídeo e curso. Abertura, crédito de fala, cartela de dado e encerramento.
